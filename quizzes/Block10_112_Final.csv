@@ -11,10 +11,34 @@ d. 澳洲精神科醫師John Cade 在 1949 年證明了 Lithium 對躁症（Bipo
 (B) 強制鑑定應自緊急安置之日起三日內完成
 (D) 其延長期間，每次以六十日為限",精神疾病之歷史演進和ICD及DSM診斷系統介紹,顏正芳,
 6,某位90 歲罹患有巴金森症和路易氏體失智症(dementia with Lewy bodies)的老年人，不配合家人的餵食，因此常常被家人毆打，某次因為進食時嗆到導致吸入性肺炎而到醫院求診，請問依據DSM-5 的診斷觀念，以下何者需放入診斷？,路易氏體失智症,巴金森症,被虐待,吸入性肺炎,D,所有問題都是需要被列入考慮和診斷的,精神疾病之歷史演進和ICD及DSM診斷系統介紹,顏正芳,根據DSM-5的診斷觀念，所有提到的問題，包括路易氏體失智症、巴金森症、被虐待和吸入性肺炎，都需要被考慮在內，因此正確答案是D。
-7,下列有關GABAA 受體的調控機制類型，下列何者正確？,屬於 Voltage-gated ion channel type,屬於 Ligand-gated ion channel type,屬於Metabotropic receptor type,以上皆是,B,,鎮靜安眠類藥物,葉竹來,GABAA受體是一種配體門控離子通道，因此正確答案是B。
-8,下列何者鎮靜安眠藥物不具有抗癲癇活性anticonvulsant activity？,Diazepam,Nitrazepam,Phenobarbital,Zaleplon,D,,鎮靜安眠類藥物,葉竹來,Zaleplon不具有抗癲癇活性，因此正確答案是D。
-9,下列何者benzodiazepines 藥物的代謝，不會轉變成 Desmethyldiazepam？,Alprazolam,Chlordiazepoxide,Clorazepate,Demoxepam,A,除了 Alprazolam 是轉變成 alpha-hydroxy metabolites 其餘都會代謝轉變成 Desmethyldiazepam,鎮靜安眠類藥物,葉竹來,Alprazolam的代謝途徑不同於其他benzodiazepines，因此正確答案是A。
-10,下列安眠藥物Suvorexant 的敘述，何者錯誤？,只用於治療難以入眠型失眠,阻止食慾素 A/B 對食慾素受體 1/2 的結合,每晚睡前口服投與,主要經由 CYP3A4 代謝,A,,鎮靜安眠類藥物,葉竹來,Suvorexant不僅用於治療難以入眠型失眠，因此選項A是錯誤的，正確答案是A。
+7,下列有關GABAA 受體的調控機制類型，下列何者正確？,屬於 Voltage-gated ion channel type,屬於 Ligand-gated ion channel type,屬於Metabotropic receptor type,以上皆是,B,,鎮靜安眠類藥物,葉竹來,"【核心考點】GABAA 受體屬於配體門控離子通道（Ligand-gated ion channel / Ionotropic receptor），由五聚體組成 Cl- 通道，對應筆記「GABAA Receptor 個論」。
+【逐項解析】
+(A) Voltage-gated ion channel type（電位門控離子通道）：錯誤。GABAA 受體是靠神經傳導物質（配體 GABA）結合而開啟，而非直接由膜電位變化開啟。
+(B) Ligand-gated ion channel type（配體門控離子通道，正確）：GABAA 為離子通道型受體，最常見結構為 α1β2γ2（2：2：1）五聚體；GABA 結合於 α 與 β 次單元之間後開啟 Cl- 通道，使 Cl- 內流造成細胞膜過極化，產生快速短暫的 IPSP。
+(C) Metabotropic receptor type（代謝型受體）：錯誤。代謝型 GPCR 為 GABAB 受體的類型（透過 Gi/o 蛋白間接調控 Ca2+ 與 K+ 通道）。
+(D) 以上皆是：錯誤。
+【筆記速記】GABA 受體類型秒記：GABAA、GABAC＝離子通道型（Ligand-gated Cl- channel）；GABAB＝代謝型（Metabotropic GPCR）。"
+8,下列何者鎮靜安眠藥物不具有抗癲癇活性anticonvulsant activity？,Diazepam,Nitrazepam,Phenobarbital,Zaleplon,D,,鎮靜安眠類藥物,葉竹來,"【核心考點】Non-BZD（Z-drugs，包含 Zaleplon、Zolpidem、Eszopiclone）高選擇性結合 GABAA 的 ω1（BZ1／α1）受體，僅保留鎮靜助眠作用，幾乎不具抗癲癇（抗痙攣）與肌肉鬆弛活性，對應筆記「Non-BZD Z-drugs 個論」。
+【逐項解析】
+(A) Diazepam：長效型 BZD，具備抗焦慮、鎮靜催眠、肌肉鬆弛、抗癲癇四大作用，更是癲癇重積狀態（Status epilepticus）第一線急救首選。
+(B) Nitrazepam：屬於 BZD 類鎮靜安眠藥，作用於 GABAA 受體各亞型，同樣具有抗癲癇／抗痙攣活性（臨床可用於肌陣攣發作或嬰兒點頭痙攣）。
+(C) Phenobarbital：長效型 Barbiturate，在巴比妥鹽中獨具選擇性抗癲癇作用，用於全身性強直－陣攣大發作、子癇症及兒童熱性痙攣。
+(D) Zaleplon（正確）：Pyrazolopyrimidine 類 Non-BZD，高選擇性結合 ω1（BZ1）受體，不具有抗痙攣與肌肉鬆弛作用；半衰期極短（約 1 小時，經乙醛脫氫酶代謝），專用於入睡困難。
+【筆記速記】BZD 四大作用全包（抗焦慮、鎮靜、肌鬆、抗癲癇）；Z-drugs 只留鎮靜助眠，幾乎無抗癲癇與肌鬆作用，且較不破壞正常睡眠週期。"
+9,下列何者benzodiazepines 藥物的代謝，不會轉變成 Desmethyldiazepam？,Alprazolam,Chlordiazepoxide,Clorazepate,Demoxepam,A,除了 Alprazolam 是轉變成 alpha-hydroxy metabolites 其餘都會代謝轉變成 Desmethyldiazepam,鎮靜安眠類藥物,葉竹來,"【核心考點】Alprazolam 屬於三唑環 BZD，經肝臟氧化轉變為 α-羥基代謝物（α-hydroxyalprazolam），不會代謝成 Desmethyldiazepam（Nordazepam），對應筆記「BZD 代謝路徑與長效型個論」。
+【逐項解析】
+(A) Alprazolam（正確）：中效型三唑環 BZD（Triazolobenzodiazepine），經 CYP3A4 氧化形成 α-hydroxyalprazolam 等 α-羥基代謝物，隨後進行葡萄糖醛酸結合排出，不會轉變成 Desmethyldiazepam。
+(B) Chlordiazepoxide：長效型 BZD，經肝臟 Phase I 代謝依序轉變為 Demoxepam → Desmethyldiazepam（Nordazepam）→ Oxazepam，因此具多種長效活性代謝物。
+(C) Clorazepate：本身為無活性前驅藥（Prodrug），口服後於胃部經胃酸水解（Acid hydrolysis）脫羧直接轉化為活性形式 Desmethyldiazepam。
+(D) Demoxepam：本身即為 Chlordiazepoxide 的活性中間代謝物，後續同樣會繼續代謝轉變為 Desmethyldiazepam。
+【筆記速記】會轉變成共通長效活性代謝物 Desmethyldiazepam（Nordazepam）的典型藥物：Diazepam、Chlordiazepoxide（經 Demoxepam）、Clorazepate（胃酸水解）；Alprazolam 與 Triazolam 則走 α-hydroxylation 路徑。"
+10,下列安眠藥物Suvorexant 的敘述，何者錯誤？,只用於治療難以入眠型失眠,阻止食慾素 A/B 對食慾素受體 1/2 的結合,每晚睡前口服投與,主要經由 CYP3A4 代謝,A,,鎮靜安眠類藥物,葉竹來,"【核心考點】Suvorexant 屬於雙重食慾素受體拮抗劑（DORA），FDA 核准同時治療「入睡困難型」與「睡眠維持困難型」兩種失眠，而非僅治難以入眠，對應筆記「食慾素受體拮抗劑個論」。
+【逐項解析】
+(A) 只用於治療難以入眠型失眠（錯誤，為本題答案）：不同於 Ramelteon 僅用於入睡困難，Suvorexant 可同時縮短入睡時間（提早 5–10 分鐘）並延長總睡眠時間（增加 15–25 分鐘），FDA 核准同時治療入睡困難型（Sleep-onset）與睡眠維持困難型（Sleep-maintenance）失眠。
+(B) 阻止食慾素 A/B 對食慾素受體 1/2 的結合（正確）：競爭性拮抗 OX1R（只結合 Orexin-A）與 OX2R（結合 Orexin-A 與 B），關閉大腦清醒維持系統而自然誘導睡眠，與 GABA 系統完全無關。
+(C) 每晚睡前口服投與（正確）：於每晚睡前口服使用（最常見副作用為隔天嗜睡 Next-day somnolence）。
+(D) 主要經由 CYP3A4 代謝（正確）：主要透過肝臟 CYP3A4 代謝，須注意併用 CYP3A4 強抑制劑時的藥物交互作用。
+【筆記速記】新世代助眠藥適應症必考對比：Ramelteon（MT1/MT2 agonist）只治「入睡困難」；Suvorexant／Lemborexant（DORA）同時治「入睡＋維持困難」。"
 11,下列關於兒童青少年藥物治療的原則何者錯誤？,孩童與成人對於藥物的反應不同，因此用藥須密切觀察藥物相關副作用,孩童常常有多種疾病共存，導致藥物在臨床反應上的差異性大,治療前的評估很重要，需要參考父母、老師或其他照顧者的觀察與資訊，並能直接取代臨床會談與治療者的直接觀察,孩童與青少年對於精神疾病的治療，除了使用精神藥物之外，還需要結合多種模式的治療（例如：行為治療、認知行為治療）,C,(C) 治療前的評估很重要，需要參考父母、老師或其他照顧者的觀察與資訊，不能直接取代臨床會談與治療者的直接觀察,兒童精神醫學簡介,許茵茵,治療前的評估不能取代臨床會談，因此選項C是錯誤的，正確答案是C。
 12,下列關於兒童青少年家庭評估的敘述何者錯誤？,需要評估主要照顧者的特質，像是其對於孩子照護的敏感度與負責任程度,父母親的婚姻狀況完全不會影響孩童發展，但若父母親照顧孩子的壓力過大時，則可能影響孩童身心理發展,父母親本身若有精神疾病，也是需要考量的重點之一,若父母的養育方式是疏離、干涉過多、不穩定的或是拒絕性時，孩子可能發展出不安全依附,B,父母的婚姻狀況會影響孩童發展。,兒童精神醫學簡介,許茵茵,父母的婚姻狀況確實會影響孩童的發展，因此選項B是錯誤的，正確答案是B。
 13,下列何者非路易氏體失智症(Dementia with Lewy Bodies)的核心特徵(core features)？,結構且有系統的妄想(systematized delusions),清楚而具體的視幻覺(visual hallucination)且反覆發生,認知波動合併有顯著的注意力(attention) 和警覺力(alertness)改變,認知退化進展後，發生自發性巴金森氏的特徵(Parkinsonian features),A,,認知疾患暨老年精神醫學,黃美鳳,結構且有系統的妄想並不是路易氏體失智症的核心特徵，因此正確答案是A。
@@ -25,28 +49,180 @@ d. 澳洲精神科醫師John Cade 在 1949 年證明了 Lithium 對躁症（Bipo
 18,會談中一個憂鬱症個案說：「我心情還是很不好，每天都想哭。我覺得吃這些藥根本就都沒有用」。下列幾種回應內容，何者屬於「高層次」同理性回應(high level empathic response) ?,「聽起來你覺得很難過沮喪」,「藥物要發揮效果是需要時間的，你要有耐心，慢慢會改善的」,「你是不是會覺得自己好不起來了，治療也不會改善，未來沒有希望」,「聽起來你覺得吃藥沒有效」,C,高層次同理心：「你是不是覺得...」,溝通技巧和精神病史詢問,葉怡君,
 19,依據以下對話，此病患最適合的症狀描述為何?,Auditory hallucination(聽幻覺),Illusion (錯覺),Disorganized speech (解構的語言),Delusion of reference (關係妄想),D,關係妄想是把和自己無關的事情想成和自己有關，題幹中病患把與自己無關的喇叭聲妄想成針對他的聲音，即為關係妄想,溝通技巧和精神病史詢問,葉怡君,
 20,關於 JOMAC的評估，下列何者正確?,“J” 的評估方法可以請病患做摺紙的動作,“O” 的評估方法可以請病患畫圖,“M” 的評估方法可以請病患記憶三樣東西，之後詢問測試,“A” 的評估方法可以請病患唸一段文章,C,,溝通技巧和精神病史詢問,葉怡君,
-21,邊緣性人格障礙症病人在治療關係中，常出現過度理想化或過度貶抑醫師與醫療團隊的情形，如何描述這種狀況？,冷漠無情，不在乎傷害他人,以二分法（全好或全壞）的觀點看待人際關係,不知悔恨，合理化對他人造成的傷害,認為自己很重要，希望他人自動順從自己的意願,B,邊緣型人格障礙症患者會將人際關係極端化，不是過度理想化，就是完全貶抑，這正是典型的二分法思維模式,人格和人格障礙,李聖玉,
-22,江小姐今年28 歲，自訴國中起就經常覺得憂鬱，認為自己被同學排擠、霸凌、針對；高中失戀後，常因反覆自傷以及作態性自殺，進出急診與精神科急性病房住院，左手前臂佈滿割傷的疤痕。她有著多段短暫的關係，總滿懷希望開始一段濃烈、過度理想化的感情，會做出許多脫序誇張的試探，測試男友會否拋棄她，最後關係總在過度否定中結束。同上，她的人際關係也非常不穩定，她總認為，朋友最終也是會拋棄她而離開的。依據 DSM5，盧小姐可能屬於下列何種人格疾患診斷？,邊緣性人格障礙症（borderline personality disorder）,反社會型人格障礙症(Antisocial personality disorder),依賴性人格障礙症（dependent personality disorder）,孤僻型人格障礙症 (Schizoid personality disorder),A,根據上文，可得知病人有「憂鬱」、「反覆自傷以及作態性自殺」、「希望開始一段濃烈、過度理想化的感情」、「人際關係也非常不穩定」的狀況與人格特質，而這即是邊緣性人格障礙症的表現。,人格和人格障礙,李聖玉,
-23,安先生，48 歲，目前在工地打零工，最近安先生騎車紅燈右轉，被警察攔下臨檢時，發現持有海洛英，回警局驗尿後亦發現尿液呈現海洛英陽性，地檢署判其緩起訴，安排至本院的替代療門診進行醫療處遇。回顧安先生病史，他在國中時曾因好奇，加入幫派，翹課、後來霸凌同學、嗆老師，開始抽菸，因好奇吸食安非他命、後又接觸到海洛英，高二肄業後，因搶劫，槍砲案件，已多次進出監所。本院緩起訴治療期間，安先生常常無法遵守治療規範，門診與心理治療會遲到，大聲斥責醫師及心理師不願意加班等他。治療者在他身上看到以下特質:做事衝動，無法做長遠的打算，重複說謊、易怒、魯莽，常常合理化自己對別人造成的傷害。下列何種人格障礙症最可能符合其診斷？,自戀型人格障礙症（Narcissistic personality disorder）。,畏避型人格障礙症（Avoidant personality disorder）。,反社會型人格障礙症 (Antisocial personality disorder)。,孤僻型人格障礙症(Schizoid personality disorder)。,C,根據上文，可得知病人有「常無法遵守治療規範」、「做事衝動」、「無法做長遠的打算」、「重複說謊」、「易怒」、魯莽」、「合理化自己對別人造成的傷害」的狀況與人格特質，而這即是典型反社會人格障礙症的表現。,人格和人格障礙,李聖玉,
-24,根據美國精神醫學會之精神疾病診斷準則(DSM5)手冊中，有關反社會型人格障礙症(Antisocial Personality Disorder)的敘述，下列何者錯誤?,無法遵守社會規範對守法的要求,不知悔恨、少內疚感，常常以合理化對他人造成的傷害,經常地不負責任，例如無法維持工作，或是亂開支票,專注於無止境的成功、權力、美貌等幻想中。,D,(D) 為自戀型人格的敘述,人格和人格障礙,李聖玉,
+21,邊緣性人格障礙症病人在治療關係中，常出現過度理想化或過度貶抑醫師與醫療團隊的情形，如何描述這種狀況？,冷漠無情，不在乎傷害他人,以二分法（全好或全壞）的觀點看待人際關係,不知悔恨，合理化對他人造成的傷害,認為自己很重要，希望他人自動順從自己的意願,B,邊緣型人格障礙症患者會將人際關係極端化，不是過度理想化，就是完全貶抑，這正是典型的二分法思維模式,人格和人格障礙,李聖玉,"【核心考點】本題正確答案為 (B) 以二分法（全好或全壞）的觀點看待人際關係，描寫邊緣性人格障礙症（BPD）在治療關係中常見的分裂機轉（Splitting）（對應筆記考點二）。
+
+【逐項解析】
+(A) 冷漠無情，不在乎傷害他人：偏向反社會型人格障礙症（ASPD）漠視他人權益與缺乏同理心的特質。
+(B) 以二分法（全好或全壞）的觀點看待人際關係：正確。BPD 患者因童年不一致的照護經驗，無法整合客體的好與壞，沒有中間灰色地帶，因此對醫師與醫療團隊容易在「過度理想化（全好）」與「過度貶抑（全壞）」兩極間急劇切換。
+(C) 不知悔恨，合理化對他人造成的傷害：為反社會型人格障礙症（ASPD）Criterion A 之準則。
+(D) 認為自己很重要，希望他人自動順從自己的意願：為自戀型人格障礙症（Narcissistic PD）的誇大感與特權感。
+
+【筆記速記】看到 BPD「過度理想化／過度貶抑」直接秒選「二分法（全好或全壞、Splitting）」；臨床上面對病人過度理想化或貶抑同業時，應保持灰階思考、不硬碰硬、不單獨解釋病情以免被挑撥離間。"
+22,江小姐今年28 歲，自訴國中起就經常覺得憂鬱，認為自己被同學排擠、霸凌、針對；高中失戀後，常因反覆自傷以及作態性自殺，進出急診與精神科急性病房住院，左手前臂佈滿割傷的疤痕。她有著多段短暫的關係，總滿懷希望開始一段濃烈、過度理想化的感情，會做出許多脫序誇張的試探，測試男友會否拋棄她，最後關係總在過度否定中結束。同上，她的人際關係也非常不穩定，她總認為，朋友最終也是會拋棄她而離開的。依據 DSM5，盧小姐可能屬於下列何種人格疾患診斷？,邊緣性人格障礙症（borderline personality disorder）,反社會型人格障礙症(Antisocial personality disorder),依賴性人格障礙症（dependent personality disorder）,孤僻型人格障礙症 (Schizoid personality disorder),A,根據上文，可得知病人有「憂鬱」、「反覆自傷以及作態性自殺」、「希望開始一段濃烈、過度理想化的感情」、「人際關係也非常不穩定」的狀況與人格特質，而這即是邊緣性人格障礙症的表現。,人格和人格障礙,李聖玉,"【核心考點】本題正確答案為 (A) 邊緣性人格障礙症（Borderline Personality Disorder, BPD），個案呈現反覆自傷、作態性自殺、對被拋棄的極度恐懼，以及在過度理想化與過度否定間擺盪的人際模式（對應筆記考點二）。
+
+【逐項解析】
+(A) 邊緣性人格障礙症（BPD）：正確。個案 28 歲女性，符合多項 DSM-5 準則（9 項須 >= 5 項）：情感不穩定與憂鬱起伏、反覆自傷與作態性自殺（左手前臂滿佈割傷疤痕）、瘋狂逃避被拋棄（誇張試探測試男友會否拋棄她、深信朋友終將離去），以及在濃烈過度理想化與過度否定之間擺盪的不穩定人際關係。
+(B) 反社會型人格障礙症（ASPD）：核心為 15 歲起長期漠視侵犯他人權益、違法、說謊、攻擊、無內疚感，且須有 15 歲前行為規範障礙症病史，與本題不符。
+(C) 依賴性人格障礙症（Dependent PD）：屬 Cluster C，以過度依賴順從、缺乏自信與無法獨立做決定為主，而非劇烈理想化／貶抑衝突與反覆割腕自傷。
+(D) 孤僻型人格障礙症（Schizoid PD）：屬 Cluster A，表現為情感淡漠、缺乏親密關係意願與獨來獨往，與個案渴望濃烈感情相反。
+
+【筆記速記】BPD 臨床上為精神科最常見、最不易治療且常伴隨自殺威脅之人格障礙症；成人早期（20 多歲）症狀與自殺風險最高，30 至 40 歲後多逐步趨穩；首選心理治療為辯證式行為治療（DBT）。"
+23,安先生，48 歲，目前在工地打零工，最近安先生騎車紅燈右轉，被警察攔下臨檢時，發現持有海洛英，回警局驗尿後亦發現尿液呈現海洛英陽性，地檢署判其緩起訴，安排至本院的替代療門診進行醫療處遇。回顧安先生病史，他在國中時曾因好奇，加入幫派，翹課、後來霸凌同學、嗆老師，開始抽菸，因好奇吸食安非他命、後又接觸到海洛英，高二肄業後，因搶劫，槍砲案件，已多次進出監所。本院緩起訴治療期間，安先生常常無法遵守治療規範，門診與心理治療會遲到，大聲斥責醫師及心理師不願意加班等他。治療者在他身上看到以下特質:做事衝動，無法做長遠的打算，重複說謊、易怒、魯莽，常常合理化自己對別人造成的傷害。下列何種人格障礙症最可能符合其診斷？,自戀型人格障礙症（Narcissistic personality disorder）。,畏避型人格障礙症（Avoidant personality disorder）。,反社會型人格障礙症 (Antisocial personality disorder)。,孤僻型人格障礙症(Schizoid personality disorder)。,C,根據上文，可得知病人有「常無法遵守治療規範」、「做事衝動」、「無法做長遠的打算」、「重複說謊」、「易怒」、魯莽」、「合理化自己對別人造成的傷害」的狀況與人格特質，而這即是典型反社會人格障礙症的表現。,人格和人格障礙,李聖玉,"【核心考點】本題正確答案為 (C) 反社會型人格障礙症（Antisocial Personality Disorder, ASPD），個案完整呈現成年年齡門檻、15 歲前行為規範障礙症病史及多項漠視侵犯他人權益之長期行為模式（對應筆記考點一）。
+
+【逐項解析】
+(A) 自戀型人格障礙症（Narcissistic PD）：以誇大自我、渴望讚美、幻想無止境成功權力為主，雖有特權感，但非以反覆刑事犯罪、說謊詐欺及童年幫派霸凌為核心。
+(B) 畏避型人格障礙症（Avoidant PD）：屬 Cluster C，因極度害怕批評與拒絕而逃避社交，與本題大聲斥責、易怒魯莽與違法行徑相反。
+(C) 反社會型人格障礙症（ASPD）：正確。個案 48 歲符合 Criterion B（>= 18 歲）；國中時（< 15 歲）加入幫派、翹課、霸凌同學、嗆老師，符合 Criterion C（15 歲前行為規範障礙症 Conduct Disorder）；成年後符合多項 Criterion A（>= 3/7 項）：反覆違法進出監所（搶劫、槍砲、持有與施用海洛英）、無法遵守規範與維持穩定工作（經常不負責任）、衝動無法做長遠打算、重複說謊、易怒、魯莽，以及合理化自己對他人造成的傷害（缺乏悔恨）。
+(D) 孤僻型人格障礙症（Schizoid PD）：屬 Cluster A，以社交疏離、冷漠少情緒表達為特徵，與本題不符。
+
+【筆記速記】ASPD 盛行率男：女 ＝ 3：1（社區男 3%、女 1%），監所／臨床族群高達 3–30%，常共病物質使用（如安非他命、海洛英）；須注意單純 ASPD 不受台灣刑法第 19 條第 1 項減免刑責保護。"
+24,根據美國精神醫學會之精神疾病診斷準則(DSM5)手冊中，有關反社會型人格障礙症(Antisocial Personality Disorder)的敘述，下列何者錯誤?,無法遵守社會規範對守法的要求,不知悔恨、少內疚感，常常以合理化對他人造成的傷害,經常地不負責任，例如無法維持工作，或是亂開支票,專注於無止境的成功、權力、美貌等幻想中。,D,(D) 為自戀型人格的敘述,人格和人格障礙,李聖玉,"【核心考點】本題正確答案為 (D)，「專注於無止境的成功、權力、美貌等幻想中」為自戀型人格障礙症（Narcissistic PD）的診斷準則，非反社會型人格障礙症（ASPD）（對應筆記考點一防錯陷阱）。
+
+【逐項解析】
+(A) 正確，屬 ASPD Criterion A：無法遵守社會規範對守法的要求，反覆從事足以遭逮捕的違法行為。
+(B) 正確，屬 ASPD Criterion A：不知悔恨、少內疚感，常以無動於衷或合理化看待對他人的傷害、虐待或偷竊。
+(C) 正確，屬 ASPD Criterion A：經常地不負責任，例如反覆無法維持穩定工作或履行財務義務（亂開支票、欠債）。
+(D) 錯誤（本題答案）：「專注於無止境的成功、權力、才華、美貌等幻想中」屬於 DSM-5 自戀型人格障礙症（Narcissistic PD）的標準敘述，並非 ASPD。
+
+【筆記速記】考試最愛將同屬 Cluster B 的四種人格障礙症準則混考：ASPD 考「違法、說謊、衝動、易怒攻擊、魯莽、不負責任、無悔恨合理化」；看到「無止境成功權力美貌幻想」即為自戀型 PD。"
 25,"下列關於自閉症類群障礙症(Autism spectrum disorder, ASD)的描述，何者正確？",ASD 在美國為最常見的兒童精神疾病,ASD 的兩大核心症狀包括社交溝通及互動缺損、狹隘的興趣或行為，個體間差異不大,語言及認知能力為 ASD 預後的重要指標,抗精神病藥物可改善ASD 的核心症狀,C,最常見的是ADHD。個體間差異大。目前無改善ASD核心症狀的藥物。,神經發展疾患,劉黛玲,
 26,"下列關於注意力不足過動症(Attention Deficit/Hyperactivity Disorder, ADHD)的描述何者正確？",盛行率男女比例差不多,最常見類型為過動/衝動主顯型，不專心型次之，複合型少見,美國的統計資料顯示，最常見的共病為學習障礙及妥瑞氏症,目前常用的藥物 (CNS stimulants) 可改善 ADHD 不專心、過動衝動的核心症狀,D,(A)男: 女 = 2-5:1 (B)複合型最多，不專心型次之，過動/衝動主顯型最少 (C )以Behavioral及conduct problems最常見 (D)正確,神經發展疾患,劉黛玲,選項 D 是正確的，因為目前常用的藥物 (CNS stimulants) 確實能改善 ADHD 的核心症狀，包括不專心和過動衝動。
-27,關於電痙攣治療(Electroconvulsive Therapy)的療效及副作用，下列敘述何者錯誤？,治療機轉主要由外部電流引起腦部內部的癲癇反應。,孕婦憂鬱症患者並非絕對禁忌症(absolute contraindication)。,腦部影像學發現治療後可以減少腦部血液流量(Cerebral blood flow)。,重度憂鬱症為常見的適應症(indication)。,C,(C) 腦部影像學發現治療後可以增加腦部血液流量(Cerebral blood flow)。,精神科藥物學與其他生物治療,周緯柏,選項 C 是錯誤的，因為腦部影像學研究顯示，電痙攣治療後腦部血液流量實際上是增加的，而不是減少的。
-28,有關情緒穩定劑 (mood stabilizers)，下列敘述何者為非？,HLA-B-1502 基因為陽性的病人，之後發生 Stevens-Johnson syndrome 之危險較高。,Lamotrigine 主要針對躁症治療。,使用 Carbamazepine 患者應定期監測藥物濃度。,Valporic acid 雖是抗癲癇藥物，但臨床上可以用在第一型雙相情緒障礙症。,B,lamotrigine主要用在鬱症治療,精神科藥物學與其他生物治療,周緯柏,選項 B 是錯誤的，因為 Lamotrigine 主要用於治療抑鬱症，而不是躁症。
-29,於急診，若有一懷疑苯二氮平類安眠藥物(Benzodiazepine)中毒病人，使用哪種針劑藥物可幫忙做鑑別診斷?,Diazepam 針劑,Lorazepam 針劑,Flumazenil 針劑,propofol 針劑,C,Flumazenil 是 BZD 中毒的解毒劑，可用來診斷病患是否為 BZD 中毒,精神科藥物學與其他生物治療,周緯柏,選項 C 是正確的，因為 Flumazenil 是用於苯二氮平類中毒的解毒劑，能幫助鑑別診斷。
-30,使用 carbamazepine 於成人精神疾患的治療，有關副作用的描述以及實驗室監測的原則，以下何者為非？,"在使用的基準點，應該進行一般血液 (CBC) 及肝指數 (bilirubin, AST, ALT) 的檢查。",對於躁症治療的血中濃度，目前尚未確認。但是一般的原則是若血中濃度未達 4-12μg/ml，則不應該認為此藥無效。,有造成 Steven Jonson syndrome 的可能性,"掉髮(Hair loss)是常見副作用, 若發生可以改以Lithium 治療",D,(C)Carbamazepine副作用 未提及掉髮 (D)Lithium會有hair loss副作用,精神科藥物學與其他生物治療,周緯柏,選項 D 是錯誤的，因為掉髮並不是 Carbamazepine 的常見副作用，且 Lithium 也可能導致掉髮。
-31,SSRI (Selective serotonin reuptake inhibitor)為常見抗憂鬱藥物，下列敘述何者錯誤？,青少年患者使用時須注意有增加自殺想法的風險,主要作用為減少血清素(Serotonin)在突觸間隙(Synaptic cleft)回收進而增加突觸的濃度,"會有腸胃道副作用如噁心, 嘔吐, 拉肚子, 便秘",男性患者可以有增強性功能的效果,D,"(D) 會出現性慾減低, 性功能障礙的情形",精神科藥物學與其他生物治療,周緯柏,選項 D 是錯誤的，因為 SSRI 可能導致性功能障礙，而不是增強性功能。
-32,關於精神科藥物引起的副作用，下列敘述何者錯誤？,Haloperidol 容易造成椎體外症候群,"Clozapine 會有1%的人有 Leukopenia 或agranulocytosis, 使用的前六個月應進行白血球數目監測","Ziprasidone 是精神科藥物副作用中, 體重增加副作用最嚴重的藥物","相較於 olanzapine, Amisulpride 更容易增加血液中泌乳激素(Prolactin) 的濃度",C,,精神科藥物學與其他生物治療,周緯柏,選項 C 是錯誤的，因為 Ziprasidone 的體重增加副作用並不如 Olanzapine 明顯。
-33,下列何項是創傷後壓力症候群(Posttraumatic stress disorder)之良好預後因子 ?,不佳的病前功能(premorbid functioning),良好的社會支持(social supports),緩慢且漸進式的發病(onset of the symptoms),症狀持續時間(duration of the symptoms)大於 6 個月,B,(A)良好的病前功能​ (B)正確​ (C)快速發病​ (D)症狀持續時間小於6個月​,創傷與壓力相關障礙症與解離性疾患,林貝芸,選項 B 是正確的，因為良好的社會支持被認為是創傷後壓力症候群的良好預後因子。
-34,下列哪個疾病不是創傷後壓力症候群（PTSD）常見的共病疾患？,憂鬱症(depressive disorders),注意力不足過動症(attention deficit hyperactivity disorder),物質使用疾患(Substance-related disorders),焦慮症(Anxiety disorders),B,,創傷與壓力相關障礙症與解離性疾患,林貝芸,選項 B 是正確的，因為注意力不足過動症並不是創傷後壓力症候群的常見共病疾患。
-35,有關思覺失調症(schizophrenia)之診斷何者正確?,認知功能障礙，如記憶退化是思覺失調症的診斷準則之一。,負向症狀為思覺失調症之核心症狀，並且為必要之診斷準則之一。,自閉症出現負向症狀與整體混亂的行為超過一個月，應額外下思覺失調症的診斷。,思覺失調症之症狀持續的時間至少要有六個月，且符合criteria A 的症狀至少持續一個月，才符合criteria C 的標準。,D,(A)(B)只要符合criteria A即可，不需一定有認知障礙或負向症狀，且負向症狀並非必要之診斷準則之一，必要診斷準則為妄想、幻覺、語言混亂。 (C)除了必要症狀外，應是出現妄想或幻覺至少一個月，才額外下診斷,思覺失調症與其他精神病,柯志鴻,選項 D 是正確的，因為思覺失調症的診斷需要症狀持續至少六個月，並且符合特定的診斷標準。
-36,有關情感性思覺失調症(Schizo-affective disorder)之描述以下何者為誤？,至少兩週在此沒有明顯的情感障礙症狀下，患者出現了妄想與幻覺。,在整個疾病過程中，情感障礙症狀（憂鬱或躁狂）佔據了大部分的時間。,其盛行率超過 1%。,情感性思覺失調症(Schizo-affective disorder)雙極型(Bipolar Type)，男性與女性的盛行率比約1:1。,C,less than 1%,思覺失調症與其他精神病,柯志鴻,
-37,以下有關思覺失調症的病程(course of schizophrenia)與預後何者正確?,男性發作的時間多在 25 歲之後。,女性初次發作的時間多在 25-35 歲之間。,女性病患之預後較男性差。,晚發型思覺失調症指超過 60 歲初次發病之思覺失調症。,B,(A)男性為10-25 y/o​ (C)女性預後較佳​ (D)45歲之後發作為晚發型思覺失調症​,思覺失調症與其他精神病,柯志鴻,
-38,有關思覺失調症(schizophrenia)之預後不良的危險因子，以下何者為非?,年輕發病。,具有思覺失調症家族病史。,單身。,具有情緒疾患(Mood disorders)之家族史。,D,(D)具有情緒疾患(Mood disorders)之家族史為思覺失調症預後良好的因子,思覺失調症與其他精神病,柯志鴻,
-39,下列有關暴食症(Bulimia Nervosa) 的敘述，何者正確？,Most are sexually inactive,Most Bulimia Nervosas are within their normal weight range,Studies have found that rapid symptom reduction predicts worse treatment,More common in men,B,(B)正確 (A) Most are sexually active (C) Studies have found that rapid symptom reduction predicts better treatment (D) More common in women,飲食疾患,黃俊仁,
-40,下列何項是厭食症(Anorexia Nervosa) 不良結果的指標(Indicators for a poor outcome)？,maintain their weight in the first month after discharge,full weight-restoration on an inpatient unit,consume a diet that is high in variety and energy density before Discharge,lower BMI at discharge,D,(A)應改為lower their weight (B)、(C)講義都沒提到 (D)正確,飲食疾患,黃俊仁,
-41,下列有關嗜食症(Binge Eating Disorder)的敘述，何者不正確？,"Individuals with binge-eating disorder engage in frequent binges, often independent of feeling hungry",fewer than one-fifth of the sample still had clinically significant eating disorder symptoms,The most common eating disorder,Antidepressant medication for both weight loss and reduction of binge episodes,D,,飲食疾患,黃俊仁,
-42,下列有關厭食症(Anorexia Nervosa)的敘述，何者不正確？,Pharmacotherapy-No identified medication,30 percent below their expected weight require psychiatric Hospitalization,Young girls may have a low serum cholesterol level,Onset between ages of 10 and 30 years,C,(C) Young girls may have a high serum cholesterol level,飲食疾患,黃俊仁,
+27,關於電痙攣治療(Electroconvulsive Therapy)的療效及副作用，下列敘述何者錯誤？,治療機轉主要由外部電流引起腦部內部的癲癇反應。,孕婦憂鬱症患者並非絕對禁忌症(absolute contraindication)。,腦部影像學發現治療後可以減少腦部血液流量(Cerebral blood flow)。,重度憂鬱症為常見的適應症(indication)。,C,(C) 腦部影像學發現治療後可以增加腦部血液流量(Cerebral blood flow)。,精神科藥物學與其他生物治療,周緯柏,"【核心考點】電痙攣治療（ECT）期間的腦部 PET 影像顯示腦部血流量（CBF）是「增加」而非減少（對應筆記第六章「電痙攣治療」）。
+
+【逐項解析】
+(A) 正確：ECT 透過外部電極通電誘發腦部雙側全身性大癲癇（放電時間控制在 25–40 秒），使全腦神經元同步放電後進入過極化，達到治療效果。
+(B) 正確：ECT 沒有絕對禁忌症，孕婦憂鬱症患者並非禁忌症，且對胎兒安全無影響。
+(C) 錯誤（本題答案）：PET 腦部影像學發現 ECT 治療期間呈現三大「增加」——腦部血流量（Cerebral blood flow）增加、葡萄糖與氧氣代謝增加、血腦屏障（BBB）通透性增加，而非減少腦血流。
+(D) 正確：重度憂鬱症（MDD）是 ECT 最常見的臨床適應症，起效快速（約 2–3 週即明顯改善），對藥物無效之難治型憂鬱症有效率高達 70%。
+
+【筆記速記】ECT 術中三寶：淺層全身麻醉（Methohexital / Thiopental）＋ Atropine（減分泌物、防迷走神經性心搏過緩）＋ Succinylcholine（肌鬆劑防骨折）；PET 三上升為 CBF、糖氧代謝、BBB 通透性。"
+28,有關情緒穩定劑 (mood stabilizers)，下列敘述何者為非？,HLA-B-1502 基因為陽性的病人，之後發生 Stevens-Johnson syndrome 之危險較高。,Lamotrigine 主要針對躁症治療。,使用 Carbamazepine 患者應定期監測藥物濃度。,Valporic acid 雖是抗癲癇藥物，但臨床上可以用在第一型雙相情緒障礙症。,B,lamotrigine主要用在鬱症治療,精神科藥物學與其他生物治療,周緯柏,"【核心考點】Lamotrigine 屬於偏鬱症治療（Depression-minded）的情緒穩定劑，抗鬱效果遠大於抗躁效果，並非主要針對躁症治療（對應筆記第三章「情緒穩定劑」）。
+
+【逐項解析】
+(A) 正確：台灣漢人 HLA-B*1502 帶原率高，此基因陽性者使用 Carbamazepine 後發生史蒂芬強森症候群（SJS / TEN）風險大幅升高，開藥前必先篩檢。
+(B) 錯誤（本題答案）：Lamotrigine 透過阻斷電壓門控 Na+ 通道並減少 Glutamate 釋放，是雙相鬱期預防與治療的首選（Stabilize from below），幾乎沒有抗躁效果，且須緩慢調升劑量防皮疹，急性躁期不考慮使用。
+(C) 正確：Carbamazepine 治療血中濃度為 4–12 μg/mL，且為強效 CYP450 誘導劑會產生自身代謝誘導（Autoinduction），用藥數週後須定期監測血中濃度以調整劑量。
+(D) 正確：Valproic acid（Valproate）雖原為抗癲癇藥物，但對第一型雙相情緒障礙症之急性躁期治療與預防（Mania-minded）療效極佳，為一線情緒穩定劑。
+
+【筆記速記】三大情緒穩定劑治療血中濃度必背：Lithium 0.6–1.2 mEq/L、Valproate 50–100 μg/mL、Carbamazepine 4–12 μg/mL；Lamotrigine 則不靠血中濃度而須「緩慢調量」防 SJS，併用 Valproate 時劑量須減半。"
+29,於急診，若有一懷疑苯二氮平類安眠藥物(Benzodiazepine)中毒病人，使用哪種針劑藥物可幫忙做鑑別診斷?,Diazepam 針劑,Lorazepam 針劑,Flumazenil 針劑,propofol 針劑,C,Flumazenil 是 BZD 中毒的解毒劑，可用來診斷病患是否為 BZD 中毒,精神科藥物學與其他生物治療,周緯柏,"【核心考點】Flumazenil 為 BZD 受體競爭性拮抗劑，急診靜脈給予可迅速逆轉 BZD 過量導致之昏迷，是鑑別診斷與解毒的標準針劑（對應筆記第五章「BZD、Z-drug 與 Flumazenil」）。
+
+【逐項解析】
+(A) 錯誤：Diazepam 為長效 BZD 類藥物，給予會加重中樞抑制與中毒症狀。
+(B) 錯誤：Lorazepam 同為 BZD 類藥物，無法拮抗 BZD 中毒。
+(C) 正確：Flumazenil（Anexate）為專一性 BZD 受體競爭性拮抗劑，可逆轉 BZD 與 Z-drug（對巴比妥類、酒精、鴉片類無效），靜脈注射後病患快速清醒即可幫忙鑑別是否為 BZD 中毒。
+(D) 錯誤：Propofol 為靜脈全身麻醉劑，同樣作用於 GABA 系統增強中樞抑制，會加深昏迷。
+
+【筆記速記】Flumazenil 半衰期極短（5–10 分鐘至 1 小時），病患短暫清醒後會因體內 BZD 尚未代謝完而再度昏迷，必須密切觀察並反覆或點滴給予；長期依賴 BZD 者慎防誘發戒斷性癲癇。"
+30,使用 carbamazepine 於成人精神疾患的治療，有關副作用的描述以及實驗室監測的原則，以下何者為非？,"在使用的基準點，應該進行一般血液 (CBC) 及肝指數 (bilirubin, AST, ALT) 的檢查。",對於躁症治療的血中濃度，目前尚未確認。但是一般的原則是若血中濃度未達 4-12μg/ml，則不應該認為此藥無效。,有造成 Steven Jonson syndrome 的可能性,"掉髮(Hair loss)是常見副作用, 若發生可以改以Lithium 治療",D,(C)Carbamazepine副作用 未提及掉髮 (D)Lithium會有hair loss副作用,精神科藥物學與其他生物治療,周緯柏,"【核心考點】掉髮（Hair loss）並非 Carbamazepine 的典型常見副作用，而是 Lithium 與 Valproate 的常見副作用，因此不可改以 Lithium 處理掉髮（對應筆記第三章「情緒穩定劑」）。
+
+【逐項解析】
+(A) 正確：Carbamazepine 有引發嚴重血液學抑制（顆粒性白血球缺乏症、再生不良性貧血）及肝功能異常／肝衰竭之風險，因此在用藥基準點應先檢測 CBC 與肝功能（bilirubin, AST, ALT）。
+(B) 正確：Carbamazepine 治療躁症的參考血中濃度為 4–12 μg/mL，且因其會誘導自身肝臟 CYP450 代謝（Autoinduction），若血中濃度尚未達 4–12 μg/mL，不應貿然判定此藥無效。
+(C) 正確：Carbamazepine 有引發史蒂芬強森症候群（SJS / TEN）的重大風險，台灣開藥前須檢驗 HLA-B*1502 基因。
+(D) 錯誤（本題答案）：掉髮（Hair loss）常見於 Lithium 與 Valproate，並非 Carbamazepine 的常見副作用（CBZ 劑量相關副作用以複視、眩暈、腸胃不適為主）；且 Lithium 本身即會導致掉髮，改用 Lithium 無法解決掉髮問題。
+
+【筆記速記】情緒穩定劑招牌副作用區辨：Lithium（掉髮、青春痘、震顫、甲狀腺低下、腎傷）、Valproate（掉髮、增重、PCOS、神經管缺損、高血氨肝毒性）、Carbamazepine（HLA-B*1502 / SJS、血球低下、CYP450 自身誘導）。"
+31,SSRI (Selective serotonin reuptake inhibitor)為常見抗憂鬱藥物，下列敘述何者錯誤？,青少年患者使用時須注意有增加自殺想法的風險,主要作用為減少血清素(Serotonin)在突觸間隙(Synaptic cleft)回收進而增加突觸的濃度,"會有腸胃道副作用如噁心, 嘔吐, 拉肚子, 便秘",男性患者可以有增強性功能的效果,D,"(D) 會出現性慾減低, 性功能障礙的情形",精神科藥物學與其他生物治療,周緯柏,"【核心考點】SSRI 抑制 SERT 提升突觸間隙 5-HT 後，刺激 5-HT2A / 5-HT2C 受體反而會導致性功能障礙，不會增強男性性功能（對應筆記第四章「抗憂鬱劑」）。
+
+【逐項解析】
+(A) 正確：兒童、青少年與年輕成人使用抗憂鬱劑初期須密切監測自殺意念（Suicidal thoughts）增加之黑框警語風險。
+(B) 正確：SSRI 選擇性抑制突觸前 SERT（Serotonin transporter），減少突觸間隙 5-HT 再回收，進而提高突觸間隙血清素濃度並透過 5-HT1A 發揮抗鬱抗焦慮作用。
+(C) 正確：血清素刺激腸胃道 5-HT3 受體會造成噁心、嘔吐、腹瀉（前 1–2 週較明顯）；具 M1 抗膽鹼作用者（如 Paroxetine）則易引起便秘。
+(D) 錯誤（本題答案）：SSRI 刺激 5-HT2A / 5-HT2C 受體常引發性功能障礙（性慾減退、勃起困難、高潮延遲），屬於常見且不易耐受的副作用，並非增強性功能。
+
+【筆記速記】若病患使用 SSRI 出現明顯性功能障礙，臨床首選換用或併用 Bupropion（NDRI，僅抑制 NET 與 DAT，完全不作用於 5-HT，幾乎無性功能障礙，但癲癇與厭食／暴食症禁用）。"
+32,關於精神科藥物引起的副作用，下列敘述何者錯誤？,Haloperidol 容易造成椎體外症候群,"Clozapine 會有1%的人有 Leukopenia 或agranulocytosis, 使用的前六個月應進行白血球數目監測","Ziprasidone 是精神科藥物副作用中, 體重增加副作用最嚴重的藥物","相較於 olanzapine, Amisulpride 更容易增加血液中泌乳激素(Prolactin) 的濃度",C,,精神科藥物學與其他生物治療,周緯柏,"【核心考點】Ziprasidone 代謝安全性極佳，幾乎不會增加體重（招牌風險為 QTc 延長）；體重增加最嚴重的抗精神病藥為 Clozapine 與 Olanzapine（對應筆記第二章「抗精神病藥」與考前速查表）。
+
+【逐項解析】
+(A) 正確：Haloperidol 為高效價第一代抗精神病藥（FGA），對 D2 受體親和力極高，最容易引起錐體外症候群（EPS）與高泌乳激素血症。
+(B) 正確：Clozapine 約有 1% 發生顆粒性白血球缺乏症（Agranulocytosis / Leukopenia），致命性高，用藥期間（尤以前六個月高風險期）必須嚴格定期抽血監測白血球（WBC）與絕對嗜中性白血球計數（ANC）。
+(C) 錯誤（本題答案）：Ziprasidone（SDA 類）幾乎不會增加體重（Almost no weight gain）也不升高泌乳激素，是代謝最友善的 SGA 之一（其招牌風險為 QTc 間隔延長，且須隨餐服用）；體重增加與代謝症候群最嚴重的藥物為 Clozapine 與 Olanzapine。
+(D) 正確：Amisulpride 為專一性 D2/D3 拮抗劑，幾乎不阻斷 5-HT2A，高劑量時表現接近傳統 FGA，極易造成明顯高泌乳激素血症；相較之下，Olanzapine 較少升高泌乳激素（主副作用為體重增加與代謝症候群）。
+
+【筆記速記】SGA 招牌考點速記：體重增加最嚴重＝Clozapine、Olanzapine；幾乎不增重＝Ziprasidone、Aripiprazole；最易高泌乳激素＝Risperidone/Paliperidone、Amisulpride；QTc 延長＝Ziprasidone、Amisulpride。"
+33,下列何項是創傷後壓力症候群(Posttraumatic stress disorder)之良好預後因子 ?,不佳的病前功能(premorbid functioning),良好的社會支持(social supports),緩慢且漸進式的發病(onset of the symptoms),症狀持續時間(duration of the symptoms)大於 6 個月,B,(A)良好的病前功能​ (B)正確​ (C)快速發病​ (D)症狀持續時間小於6個月​,創傷與壓力相關障礙症與解離性疾患,林貝芸,"【核心考點】本題正確答案為 (B) 良好的社會支持（social supports）。根據標準精神醫學教科書（Kaplan & Sadock），PTSD 的良好預後因子包括：快速發病、症狀持續時間短（小於 6 個月）、良好的病前功能、強而有力的社會支持，以及無其他精神科、內科或物質相關共病。
+
+【逐項解析】
+(A) 不佳的病前功能（premorbid functioning）：錯誤。這是不良預後因子；「良好的」病前功能才是良好預後因子。
+(B) 良好的社會支持（social supports）：正確。家庭、親友與社區給予的穩定支持與安全感，能顯著降低創傷後的持續壓力反應並促進復原，是 PTSD 最關鍵的良好預後因子之一。
+(C) 緩慢且漸進式的發病（onset of the symptoms）：錯誤。延遲或緩慢漸進式發病預後較差；「快速發病（rapid onset）」反而與較佳的預後相關。
+(D) 症狀持續時間（duration of the symptoms）大於 6 個月：錯誤。症狀持續時間「小於 6 個月」預後較佳；若超過 6 個月則容易轉為慢性化，預後較差。
+
+【筆記速記】PTSD 良好預後五大因子：發病快（rapid onset）、病程短（< 6 個月）、病前功能佳、社會支持好、無精神/內科/物質共病；反之則易慢性化。"
+34,下列哪個疾病不是創傷後壓力症候群（PTSD）常見的共病疾患？,憂鬱症(depressive disorders),注意力不足過動症(attention deficit hyperactivity disorder),物質使用疾患(Substance-related disorders),焦慮症(Anxiety disorders),B,,創傷與壓力相關障礙症與解離性疾患,林貝芸,"【核心考點】本題正確答案為 (B) 注意力不足過動症（ADHD）。PTSD 患者極常共病情緒障礙症（憂鬱症、雙相情緒障礙症）、焦慮症與物質使用疾患；ADHD 屬於神經發展障礙症，不屬於 PTSD 的典型常見共病疾患。
+
+【逐項解析】
+(A) 憂鬱症（depressive disorders）：屬於 PTSD 最常見的共病疾患之一，與創傷後的無望感、罪惡感及快感缺失密切相關。
+(B) 注意力不足過動症（ADHD）：正確（非常見共病）。ADHD 屬神經發展障礙症，於 12 歲前起病，並非創傷事件後 PTSD 的典型共病族群。
+(C) 物質使用疾患（Substance-related disorders）：屬於 PTSD 常見共病，許多患者會藉由酒精、鎮靜劑或其他物質進行「自我療癒（self-medication）」以壓抑闖入性記憶、惡夢或過度警覺。
+(D) 焦慮症（Anxiety disorders）：屬於 PTSD 常見共病（如恐慌症、廣泛性焦慮症、畏懼症等），皆涉及焦慮與過度警覺神經迴路的失調。
+
+【筆記速記】此題與 111 學年考古題互為正反考法！熟記 PTSD 四大常見共病為憂鬱症、焦慮症、物質使用疾患、躁鬱症；遇到 ADHD、自閉症、思覺失調症等神經發展或原發性精神病性疾患即可直接排除。"
+35,有關思覺失調症(schizophrenia)之診斷何者正確?,認知功能障礙，如記憶退化是思覺失調症的診斷準則之一。,負向症狀為思覺失調症之核心症狀，並且為必要之診斷準則之一。,自閉症出現負向症狀與整體混亂的行為超過一個月，應額外下思覺失調症的診斷。,思覺失調症之症狀持續的時間至少要有六個月，且符合criteria A 的症狀至少持續一個月，才符合criteria C 的標準。,D,(A)(B)只要符合criteria A即可，不需一定有認知障礙或負向症狀，且負向症狀並非必要之診斷準則之一，必要診斷準則為妄想、幻覺、語言混亂。 (C)除了必要症狀外，應是出現妄想或幻覺至少一個月，才額外下診斷,思覺失調症與其他精神病,柯志鴻,"【核心考點】思覺失調症 DSM-5 診斷準則（Criteria A、C、F）之核心細節，正確選項為 (D)。
+
+【逐項解析】
+(A) 錯誤：認知功能障礙（如執行功能不佳、注意力不集中、工作記憶缺損）雖屬於思覺失調症三大臨床症狀群之一，但並未納入 DSM-5 診斷準則中。
+(B) 錯誤：負向症狀屬於 Criterion A 五項症狀之一，但並非必要之診斷準則；必要條件是 5 項中至少符合 2 項，且至少 1 項必須為「妄想、幻覺或解構的語言」之一。
+(C) 錯誤：依 Criterion F，自閉症患者本身即可能表現出解構語言、混亂行為與負向症狀，因此必須額外出現顯著的「妄想」或「幻覺」至少 1 個月，才可額外下思覺失調症的診斷。
+(D) 正確：依 Criterion C，疾病持續性跡象至少要有 6 個月，且其中符合 Criterion A 的活動期症狀至少持續 1 個月。
+
+【筆記速記】認知功能障礙是重要臨床症狀但不在 DSM-5 診斷條文中；有自閉症病史要加診思覺失調症，必看「妄想或幻覺 >= 1 個月」。"
+36,有關情感性思覺失調症(Schizo-affective disorder)之描述以下何者為誤？,至少兩週在此沒有明顯的情感障礙症狀下，患者出現了妄想與幻覺。,在整個疾病過程中，情感障礙症狀（憂鬱或躁狂）佔據了大部分的時間。,其盛行率超過 1%。,情感性思覺失調症(Schizo-affective disorder)雙極型(Bipolar Type)，男性與女性的盛行率比約1:1。,C,less than 1%,思覺失調症與其他精神病,柯志鴻,"【核心考點】情感思覺失調症（Schizoaffective Disorder）之 DSM-5 診斷準則與流行病學特徵，錯誤選項為 (C)。
+
+【逐項解析】
+(A) 正確：依 Criterion B，在整個終生病程中，妄想或幻覺必須在「沒有重度情緒發作（既無躁症也無鬱症）」的情況下獨立持續至少 2 週，此點用以區分「伴隨精神病特徵之情緒障礙症」。
+(B) 正確：依 Criterion C，符合重度情緒發作（憂鬱、躁症或混合發作）的症狀必須在整個活動期與殘留期總時間中佔大多數（Majority，> 50%），此點用以區分「思覺失調症」。
+(C) 錯誤（本題答案）：情感思覺失調症的終生盛行率小於 1%（約 0.5–0.8%），而非超過 1%。
+(D) 正確：情感思覺失調症雙極型（Bipolar type）男女盛行率比約 1：1，好發於年輕成人；憂鬱型（Depressive type）則為女：男約 2：1，較常見於年長族群。
+
+【筆記速記】情感思覺失調症兩大時間門檻：「無情緒發作時妄想幻覺獨立 >= 2 週」＋「情緒發作佔總病程 > 50%」；終生盛行率 < 1%（0.5–0.8%）。"
+37,以下有關思覺失調症的病程(course of schizophrenia)與預後何者正確?,男性發作的時間多在 25 歲之後。,女性初次發作的時間多在 25-35 歲之間。,女性病患之預後較男性差。,晚發型思覺失調症指超過 60 歲初次發病之思覺失調症。,B,(A)男性為10-25 y/o​ (C)女性預後較佳​ (D)45歲之後發作為晚發型思覺失調症​,思覺失調症與其他精神病,柯志鴻,"【核心考點】思覺失調症的發病高峰年齡、性別預後差異與晚發型定義，正確選項為 (B)。
+
+【逐項解析】
+(A) 錯誤：男性發病高峰年齡多在 10–25 歲，而非 25 歲之後。
+(B) 正確：女性初次發病高峰多在 25–35 歲之間，且在中年有第二個發病高峰（3–10% 於 40 歲後發病）。
+(C) 錯誤：女性的社會功能與整體預後皆較男性佳；男性因發病早、負向症狀較多，預後較差。
+(D) 錯誤：晚發型思覺失調症（Late-onset schizophrenia）的定義為超過 45 歲以後發病者，而非 60 歲（60 歲是「父親生育高齡」會增加子女罹病風險的門檻）。
+
+【筆記速記】年齡數字別搞混：男性高峰 10–25 歲、女性高峰 25–35 歲、晚發型定義 > 45 歲、高齡父親風險 > 60 歲。"
+38,有關思覺失調症(schizophrenia)之預後不良的危險因子，以下何者為非?,年輕發病。,具有思覺失調症家族病史。,單身。,具有情緒疾患(Mood disorders)之家族史。,D,(D)具有情緒疾患(Mood disorders)之家族史為思覺失調症預後良好的因子,思覺失調症與其他精神病,柯志鴻,"【核心考點】思覺失調症良好預後與不良預後因子之區辨，非預後不良因子者為 (D)。
+
+【逐項解析】
+(A) 屬預後不良因子：兒童期、青春期等年輕發病（大腦發育尚未成熟即受損）為不良預後因子；發病年齡較晚者預後較佳。
+(B) 屬預後不良因子：具有思覺失調症家族史代表較強之遺傳易感性，屬預後不良因子。
+(C) 屬預後不良因子：單身（未婚、病前人際與社會支持相對不足）屬預後不良因子。
+(D) 非預後不良因子（本題答案）：依標準精神醫學教材（Kaplan & Sadock），具有情緒疾患（Mood disorders）之家族史反而屬於思覺失調症的「良好預後因子」（反映較多情感性成分與較佳之功能恢復潛力），與具思覺失調症家族史正好相反。
+
+【筆記速記】不良預後因子記「隱匿起病、年輕發病、男性、單身、病前功能差、認知缺損、思覺失調症家族史」；若為「情緒疾患家族史」反而是良好預後因子。"
+39,下列有關暴食症(Bulimia Nervosa) 的敘述，何者正確？,Most are sexually inactive,Most Bulimia Nervosas are within their normal weight range,Studies have found that rapid symptom reduction predicts worse treatment,More common in men,B,(B)正確 (A) Most are sexually active (C) Studies have found that rapid symptom reduction predicts better treatment (D) More common in women,飲食疾患,黃俊仁,"【核心考點】本題正確答案為 (B)。神經性暴食症（BN）患者追求的是「符合社會期待的苗條程度」，因此體重多半維持在正常範圍內（對應筆記三-1 核心特徵、三-4 流行病學與預後）。
+【逐項解析】
+(A) 多數性生活不活躍（Most are sexually inactive）：錯誤。多數 BN 患者性生活較活躍（sexually active）；相較之下，AN 患者因嚴重營養不良與荷爾蒙低下，才通常對性不感興趣。
+(B) 多數暴食症患者體重在正常範圍內（within their normal weight range）：正確。BN 雖害怕變胖，但不會像 AN 無止盡追求骨感，體重多維持在正常範圍（僅少數過輕或過重）。
+(C) 研究發現症狀快速減輕預測較差的治療結果：錯誤。治療初期症狀快速減輕預測的是「較佳（better）」的治療預後。
+(D) 較常見於男性（More common in men）：錯誤。BN 明顯較常見於女性（女性終生盛行率約 2%）。
+【筆記速記】AN vs. BN 快速對比：AN 體重顯著過低、對性沒興趣、藥物無明確療效；BN 體重多正常、性生活活躍、CBT 合併 Fluoxetine 效果最佳。"
+40,下列何項是厭食症(Anorexia Nervosa) 不良結果的指標(Indicators for a poor outcome)？,maintain their weight in the first month after discharge,full weight-restoration on an inpatient unit,consume a diet that is high in variety and energy density before Discharge,lower BMI at discharge,D,(A)應改為lower their weight (B)、(C)講義都沒提到 (D)正確,飲食疾患,黃俊仁,"【核心考點】本題正確答案為 (D)。出院時 BMI 仍較低（lower BMI at discharge）是厭食症（AN）預後不良的明確指標（對應筆記二-5 預後指標）。
+【逐項解析】
+(A) 出院後第一個月維持體重（maintain their weight in the first month after discharge）：屬於良好預後指標（若為體重持續下降才是不良預後指標）。
+(B) 住院期間體重完全恢復（full weight-restoration on an inpatient unit）：屬於良好預後指標。
+(C) 出院前攝取多樣化且高能量密度的飲食（consume a diet that is high in variety and energy density before discharge）：屬於良好預後指標。
+(D) 出院時 BMI 較低（lower BMI at discharge）：正確，與治療／出院後第一個月體重下降同為 AN 的兩大不良預後指標。
+【筆記速記】AN 預後指標為歷年高頻考古題：出院時 BMI 過低、出院後第一個月體重掉＝不良；病程短、住院恢復體重、出院前飲食多樣高能量、出院首月穩住體重＝良好。"
+41,下列有關嗜食症(Binge Eating Disorder)的敘述，何者不正確？,"Individuals with binge-eating disorder engage in frequent binges, often independent of feeling hungry",fewer than one-fifth of the sample still had clinically significant eating disorder symptoms,The most common eating disorder,Antidepressant medication for both weight loss and reduction of binge episodes,D,,飲食疾患,黃俊仁,"【核心考點】本題正確答案為 (D)。抗憂鬱劑（如 SSRIs）對嗜食症（BED）雖可減少暴食發作，但無法帶來持續性體重下降；能同時減暴食兼減重的是 Lisdexamfetamine 與抗癲癇藥 Topiramate／Zonisamide（對應筆記四-1、四-2、四-3、四-4 BED 治療對照表）。
+【逐項解析】
+(A) 嗜食症患者經常暴食，且往往與飢餓感無關：正確。BED 的特色是「為了吃而吃」，常在身體並不飢餓時吃下大量高熱量食物。
+(B) 追蹤研究顯示不到五分之一的樣本仍具臨床顯著飲食疾患症狀：正確。社區女性追蹤 5 年研究顯示，僅不到 1/5（< 20%）仍符合診斷，是三大飲食疾患中預後最好者。
+(C) 最常見的飲食疾患：正確。BED 盛行率高於 AN 與 BN，且性別差異最小。
+(D) 抗憂鬱藥物可同時用於減重與減少暴食發作：不正確，為本題答案。抗憂鬱劑（如 SSRIs）與 CBT 皆可減少暴食發作，但對體重下降均無持續明顯幫助；若要兼顧減暴食與減重，應選用 FDA 核准的 Lisdexamfetamine 或抗癲癇藥物 Topiramate、Zonisamide。
+【筆記速記】BED 治療「減暴食 vs 減重」對照：CBT、抗憂鬱劑（SSRI）＝減暴食（O）、減重（X）；Lisdexamfetamine、Topiramate／Zonisamide＝減暴食（O）、減重（O）。"
+42,下列有關厭食症(Anorexia Nervosa)的敘述，何者不正確？,Pharmacotherapy-No identified medication,30 percent below their expected weight require psychiatric Hospitalization,Young girls may have a low serum cholesterol level,Onset between ages of 10 and 30 years,C,(C) Young girls may have a high serum cholesterol level,飲食疾患,黃俊仁,"【核心考點】本題正確答案為 (C)。年輕女性厭食症（AN）患者因飢餓造成代謝異常，可能出現的是「高」血清膽固醇（high serum cholesterol level），而非低膽固醇（對應筆記二-3 內科併發症、二-5 流行病學、二-6 治療策略）。
+【逐項解析】
+(A) 藥物治療目前無明確核准有效藥物（No identified medication）：正確。AN 以營養重建與心理治療（CBT、家族治療）為主，目前無任何 FDA 核准或具明確實證療效的藥物可治療 AN 本身。
+(B) 低於預期體重 30% 須住進精神科病房：正確。體重低於預期體重 20% 須住院治療，低於 30% 須住進精神科病房。
+(C) 年輕女性可能出現低血清膽固醇：不正確，為本題答案。AN 患者因代謝異常反而常見年輕女性出現「高血清膽固醇（high serum cholesterol）」。
+(D) 好發年齡介於 10 至 30 歲之間：正確。AN 好發於 10–30 歲，女性為男性 10 倍，芭蕾舞者、模特兒、男同性戀者為高風險族群。
+【筆記速記】AN 必考內科併發症：低體溫（可至 35°C）、低白蛋白致下肢水腫、心跳慢與低血壓、低血鉀代謝鹼中毒（催吐）、胎毛（Lanugo）、高膽固醇血症、停經（常早於體重明顯下降）、ECG 呈現 T 波扁平／倒置與 ST 下降及 QT 延長。"
 43,下列關於特定場所畏懼症(agoraphobia)的說明，何者正確?,患者必須合併出現恐慌症(panic disorder)才符合診斷,除了藥物治療外，行為治療(Behavior therapy)也會有幫助,"臨床上第一線治療藥物是苯二氮平類(Benzodiazepine, BZD)",患者只會在開放空間(open space)如橋梁，感到極度恐懼或焦慮,B,(A)不一定會合併恐慌症​ (B)正確​ (C)第一線用藥為SSRI，BZD有鎮靜作用但不作為第一線治療​ (D)DSM-5-TR準則中除了開放空間外，共有五項場所其中至少需符合兩項​,焦慮相關疾患,顏如佑,
 44,有關廣泛性焦慮疾患(Generalized anxiety disorder)的敘述，何者正確?,心理治療(psychotherapy)效果不佳，非治療選項,通常在 65 歲以上才發病,"除了藥物外，常需要合併電痙攣治療(Electroconvulsive therapy, ECT)","目前認為第一線治療的藥物包括選擇性血清素再回收抑制劑(Selective serotonin receptor inhibitors, SSRIs)如 Sertraline",D,A: B: D: ECT（Electroconvulsive Therapy）治療：MDD、Bipolar Disorder、Schizophrenia、Catatonia,焦慮相關疾患,顏如佑,
 45,下列關於恐慌症(panic disorder)的敘述，何者正確?,患者需要每週至少出現三次以上未預期的恐慌發作(unexpected panic attacks)，且持續至少六個月以上才符合診斷,患者均會合併懼曠症(agoraphobia),可能出現哽塞(chocking)的感覺、呼吸急促(shortness of breath)感覺、感覺異常(paresthesias)等症狀,目前認為第一線治療為非典型抗精神病藥(Atypical Antipsychotics)如 Quetiapine,C,,焦慮相關疾患,顏如佑,
@@ -57,26 +233,106 @@ d. 澳洲精神科醫師John Cade 在 1949 年證明了 Lithium 對躁症（Bipo
 47,下列何者因抑制N 型鈣離子通道而產生止痛作用，可用於嚴重慢性疼痛且 morphine 治療無效者?,ibuprofen,ziconotide,tramadol,buprenorphine,B,"(A)NSAID
 (B)opioid 藥物會影響兩種 pathway，GPCRs pathway抑制鈣離子通道(Gi/o-mediated calciumchannel)並活化鉀離子通道達到止痛效果以及β-arrestin pathway 造成副作用。ziconotide屬於calcium channel blocker，可抑制N-type 鈣離子通道，其止痛作用為嗎啡的一千倍。
 (C)tramadol具weak μ agonist & 阻斷 serotonin 的再吸收 & 阻止 norepinephrine transporter 的作用，有止痛及抗憂鬱的效果。
-(D)buprenorphine是opioid 藥物的替代療法（Methadone&Buprenorphine)",鴉片類藥物及拮抗劑,羅怡卿,
+(D)buprenorphine是opioid 藥物的替代療法（Methadone&Buprenorphine)",鴉片類藥物及拮抗劑,羅怡卿,"【核心考點】正確答案為 (B)。Ziconotide 萃取自僧袍芋螺，為 N 型鈣離子通道阻斷劑，專用於傳統鴉片類藥物（如 Morphine）止痛效果不佳之重度慢性疼痛（對應筆記第七章「Ziconotide」）。
+
+【逐項解析】
+(A) 錯誤。Ibuprofen 為非類固醇消炎止痛藥（NSAID），機轉為抑制 COX 減少前列腺素合成，並非鈣離子通道阻斷劑，亦不足以處理嗎啡無效的頑固重度疼痛。
+(B) 正確。Ziconotide 為強效 N-type calcium channel blocker，可阻斷脊髓背角突觸前疼痛傳導物質（如 Substance P、Glutamate）釋放；因分子大無法通過血腦屏障，須以鞘內注射（Intrathecal route）給藥，專用於 Morphine 治療無效的嚴重慢性疼痛。
+(C) 錯誤。Tramadol 為雙重機轉骨科常用中度止痛藥，機轉為低親和力 μ 受體致效劑加上抑制 5-HT 與 NE 再吸收，並非 N 型鈣離子通道阻斷劑。
+(D) 錯誤。Buprenorphine 為長效部分 μ 受體致效劑（合併 δ/κ 拮抗與 ORL-1 致效），用於中重度疼痛及鴉片成癮替代維持療法，非 N 型鈣離子通道阻斷劑。
+
+【筆記速記】Ziconotide（芋螺毒素）三大關鍵字：N-type Ca2+ 通道阻斷、無法過 BBB 須鞘內注射（Intrathecal）、專治嗎啡無效的重度慢性疼痛（精神病史者慎用）。"
 48,下列敘述何者正確?,naloxone 為opioid mu-receptor 的antagonist，用於治療鴉片類藥物戒斷症狀,nalorphine 為opioid mu-receptor 的agonist，用於診斷嗎啡中毒,methadone 為 opioid mu-receptor 的agonist，用於治療鴉片類藥物急性中毒,naloxegol 為 opioid mu-receptor 的antagonist，用於治療 opioid-induced constipation,D,"(A) naloxone 為opioid mu-receptor 的antagonist，用於治療鴉片類藥物急性中毒
 (B) nalorphine 為opioid mu-receptor 的antagonist，用於診斷嗎啡中毒
-(C) methadone 為 opioid mu-receptor 的agonist，用於治療鴉片類藥物戒斷症狀",鴉片類藥物及拮抗劑,羅怡卿,
+(C) methadone 為 opioid mu-receptor 的agonist，用於治療鴉片類藥物戒斷症狀",鴉片類藥物及拮抗劑,羅怡卿,"【核心考點】正確答案為 (D)。Naloxegol 為周邊腸道 μ 受體拮抗劑（PAMORA），專用於治療鴉片類藥物引起之便秘（OIC）（對應筆記第六章、第四章 Nalorphine 及第二章 Methadone）。
+
+【逐項解析】
+(A) 錯誤。Naloxone 為中樞型純 μ 受體拮抗劑，臨床用於「急性鴉片類藥物中毒急救」（迅速逆轉呼吸抑制與昏迷），絕不可用於治療戒斷症狀，否則會誘發更嚴重的急性戒斷症候群。
+(B) 錯誤。Nalorphine 為「μ 受體拮抗劑」（合併 κ 部分致效與 σ 致效），並非 μ 致效劑；歷史上利用其 μ 拮抗特性進行 Nalline test 診斷嗎啡中毒（使針狀瞳孔轉為擴瞳）。
+(C) 錯誤。Methadone 雖為強效 μ 受體致效劑，但臨床用於「長期戒毒替代維持療法（緩解戒斷症狀）」，絕不可用於急性中毒急救，否則會加重致命性呼吸抑制。
+(D) 正確。Naloxegol 屬周邊腸道 μ 受體拮抗劑，極難進入中樞，可專一性阻斷腸道 μ 受體以治療 OIC，且不影響中樞止痛效果。
+
+【筆記速記】急性中毒找拮抗劑（Naloxone，短效 IV）；平時戒毒維持找長效致效劑（Methadone）或部分致效劑（Buprenorphine）；治鴉片便秘找周邊拮抗劑（Naloxegol 等 PAMORAs）。"
 49,下列敘述何者錯誤?,瞳孔縮小為鴉片類藥物高度耐受性症狀,流淚（lacrimation）屬於長期吸食鴉片類藥物的戒斷現象,鴉片類藥物經長期使用後，鎮痛(analgesia)作用會逐漸產生耐受性,可待因（codeine）容易出現便秘之副作用,A,"(A) 瞳孔縮小為鴉片類藥物低度或無耐受性症狀
 (B)正確
 (C) 正確
-(D) 正確",鴉片類藥物及拮抗劑,羅怡卿,
-50,下列敘述何者錯誤?,fentanyl 因為活化 opioid mu-receptor 而產生呼吸抑制作用,鴉片類藥物作用於脊髓可以阻斷周邊神經之傷害性疼痛 (nociceptive pain),morphine-3-glucuronide accumulation 會產生中樞抑制作用,Mu opioid receptors 是 Gi/o protein-coupled receptors,C,(C) morphine-3-glucuronide accumulation 會產生中樞興奮作用,鴉片類藥物及拮抗劑,羅怡卿,
+(D) 正確",鴉片類藥物及拮抗劑,羅怡卿,"【核心考點】正確答案為 (A)。瞳孔縮小（縮瞳、針狀瞳孔）屬於鴉片類藥物「極低或無耐受性」症狀，而非高度耐受性（對應筆記第一章「耐受性高低分化」及第三章 Codeine）。
+
+【逐項解析】
+(A) 錯誤。長期使用鴉片類藥物時，縮瞳（Miosis）、便秘（Constipation）與代謝物累積引起的痙攣（Convulsion）幾乎不產生耐受性（極低或無耐受性），因此針狀瞳孔在慢性用藥者與急性中毒者身上皆會持續出現。
+(B) 正確。鴉片類戒斷時會出現中樞去甲腎上腺素與自律神經反彈性亢進，典型症狀包含流淚（Lacrimation）、流鼻水、盜汗、焦慮、腹瀉與發燒等。
+(C) 正確。鎮痛（Analgesia）、呼吸抑制、鎮靜、欣快、噁心嘔吐與止咳皆屬於「高耐受性」作用，長期使用需不斷加量才能維持相同止痛效果。
+(D) 正確。Codeine 屬於輕至中度 μ 受體致效劑，會減緩腸胃蠕動並增加水分吸收，仍具有成癮性與明顯的便秘副作用。
+
+【筆記速記】高耐受性（越用越無感）：止痛、呼吸抑制、鎮靜、欣快；無耐受性（一直都在）：縮瞳、便秘、痙攣。"
+50,下列敘述何者錯誤?,fentanyl 因為活化 opioid mu-receptor 而產生呼吸抑制作用,鴉片類藥物作用於脊髓可以阻斷周邊神經之傷害性疼痛 (nociceptive pain),morphine-3-glucuronide accumulation 會產生中樞抑制作用,Mu opioid receptors 是 Gi/o protein-coupled receptors,C,(C) morphine-3-glucuronide accumulation 會產生中樞興奮作用,鴉片類藥物及拮抗劑,羅怡卿,"【核心考點】正確答案為 (C)。Morphine-3-glucuronide（M3G）在腎功能不全病人體內累積時會誘發「中樞神經興奮與抽搐/痙攣」，而非中樞抑制作用（對應筆記第一章受體機轉及第二章 Morphine 與 Fentanyl）。
+
+【逐項解析】
+(A) 正確。Fentanyl 為極強效且高選擇性的 μ 受體致效劑（效價約為 Morphine 的 80 至 100 倍），因強烈活化 μ 受體，其呼吸抑制作用遠比 Morphine 更強烈。
+(B) 正確。鴉片類藥物兼具脊髓與脊髓上雙重止痛機轉，作用於脊髓背角可直接阻斷周邊神經傳入的傷害性疼痛（Nociceptive pain）訊號。
+(C) 錯誤。M3G 無止痛活性，累積時會引發「中樞神經興奮作用（CNS excitation / Seizures）」；會延長類鴉片止痛與中樞抑制（如呼吸抑制）的是 Morphine-6-glucuronide（M6G）。
+(D) 正確。μ 鴉片受體屬於 Gi/o 蛋白偶聯受體（GPCR），活化後可抑制突觸前 Ca2+ 通道並開啟突觸後 K+ 通道產生止痛。
+
+【筆記速記】這題再次驗證高頻必考點：M3G 累積＝中樞興奮/抽筋；M6G 累積＝延長止痛/呼吸抑制，千萬不可搞混。"
 51,有關酒精使用引起之症狀與影響，下列敘述何者錯誤？,血中酒精濃度大於 30 mg/dL，大約是吐氣酒精濃度 0.15 mg/L，即可能減慢動作與思考反應，依「道路交通安全規則」規定，不得駕車,若在高濃度時（如 150 mg/dL 或是 0.15%以上），仍無動作或情緒不穩問題，則可能表示對酒精已出現耐受性,血中酒精濃度愈高，平衡受損（incoordination）、情緒不穩，甚而認知缺損的情況愈更明顯,酒精中毒會影響情緒行為或動作、認知，並不會有死亡風險,D,由講義可知，酒精中毒不僅會影響情緒行為或動作、認知，亦會造成死亡風險,物質相關疾患,林晏如,
 52,中樞神經興奮劑（stimulant）誘發精神相關疾病與其症狀，下列敘述何者最不適當？,誘發的幻覺以幻聽為主，而視幻覺及觸幻覺較不常見,安非他命誘發的焦慮症以及精神疾病，皆須長期接受抗精神病藥物或抗焦慮劑治療，至少一年,中毒會產生失眠及睡眠剝奪（sleep deprivation），戒斷時期會產生嗜睡及夢魘（nightmare）,誘發焦慮症狀，可發生在中毒期及戒斷期,B,,物質相關疾患,林晏如,
 53,有關K 他命（ketamine）濫用，下列敘述何者最適當？,使用後可能會產生幻覺和身體與現實解離狀態（dissociative state）,濫用途徑只能用注射或口服，不能用鼻吸入,不會導致如思覺失調症之精神病態,藥理機轉與安非他命相似，主要作用在多巴胺（dopamine）系統上,A,,物質相關疾患,林晏如,
 54,有關酒精戒斷（alcohol withdrawal）之敘述，下列何者正確?,戒斷症狀常於停止或減少飲酒後 1-2 小時開始出現,酒精戒斷譫妄可能於停止使用酒精後72 小時內出現，嚴重度較輕、致死率低,可能出現疲倦、憂鬱、過度嗜睡等情形,Benzodiazepine 藥物可作為酒精戒斷的藥物，控制癲癇、緩解焦慮,D,"A 6-8小時後會出現
 B 嚴重度高，且有可能致命
 C 應該是會比較亢奮",物質相關疾患,林晏如,
-55,根據精神疾病診斷準則手冊 DSM-5-TR，關於鬱症(major depressive disorder)的診斷標準下列何者為非?,”失去興趣/喜悅感”(loss of interest or pleasure)為核心症狀之一。,上述核心症狀持續時間必須符合幾乎一整天、幾乎每天、且持續超過兩周。,失眠與食慾下降為常見症狀，但也有可能出現嗜睡或體重增加的症狀。,若個案出現精神病症狀如幻聽或妄想，則不能下鬱症之診斷。,D,(D)改成不能有過躁症或輕躁症發作，否則要考慮診斷為bipolar disorder相關;另外，憂鬱症可能感到不適當的罪惡感(可能是妄想的),情緒相關疾患,廖揮原,
-56,關於鬱症(major depressive disorder)的流行病學與共病，下列何者為非?,終生盛行率約為 10.8%，平均發病年紀為 40 歲,男性個案盛行率較女性高，其可能跟生物、心理、社會文化等因素相關,高風險族群包含無親密人際關係、離婚、分居，但社經地位高低未證實跟鬱症有關連性,常見共病包含酒精濫用/依賴、恐慌症、強迫症及社交恐懼症,B,(A)(C)(D)正確 (B)女性個案盛行率比男性高,情緒相關疾患,廖揮原,選項B是正確答案，因為研究顯示女性的鬱症盛行率高於男性，這與生物、心理和社會文化因素有關。其他選項均為正確的描述。
-57,根據精神疾病診斷準則手冊 DSM-5-TR，關於雙相情緒障礙症(bipolar disorder)的診斷標準下列何者為非?,躁症發作的核心症狀為高昂情緒(elevated mood)、膨脹情緒(expansive mood)、或易怒情緒(irritable mood)，且有不正常持續目標導向活動增加或能量上升，上述情境幾乎整天、幾乎每天、持續超過1 周。,要下第一型雙相情緒障礙症的診斷，至少需要一次躁症發作，不需曾有過鬱症發作。,第二型雙相情緒障礙症的個案雖然有類似躁症的症狀，但不會出現明確的功能改變。,甲狀腺亢進的個案，也可能會出現類似躁症的症狀。,C,"Bipolar II disorder 的病人會有hypomanic episode還有major depressive episode, 其中hypomanic episode診斷的條件有包括明確的功能改變。",情緒相關疾患,廖揮原,選項C是正確答案，因為第二型雙相情緒障礙症的患者會有明確的功能改變，這與選項的描述不符。其他選項均為正確的診斷標準。
-58,關於雙相情緒障礙症(bipolar disorder) 鬱期的治療，下列何者為非?,可單獨使用 Fluoxetine 來做治療，要有明顯療效需經過4-8 周的時間。,Quetiapine 和 Lurasidone 這兩種抗精神病藥物(antipsychotics)也具有療效。,Lamotrigine 可用於預防雙相情緒障礙症鬱期的復發，需注意個案是否出現皮疹的副作用，因其可能會進展為Steven Johnson syndrome。,難治型或合併高自殺風險的個案，可以考慮使用電痙攣治療(electroconvulsive therapy)。,A,要olanzapine and fluoxetine，不能單獨使用Fluoxetine,情緒相關疾患,廖揮原,選項A是正確答案，因為Fluoxetine不應單獨使用於雙相情緒障礙症的鬱期治療，應與其他藥物如olanzapine合併使用。其他選項均為正確的治療方法。
-59,Benzodiazepine 過量時，可以用下列何種藥物加以逆轉(reversed)?,Deferroxamone,Dopamine,Naloxone,Flumazenil,D,,成癮物質之藥理學,李建興,選項D是正確答案，因為Flumazenil是專門用來逆轉Benzodiazepine過量的藥物。其他選項並不具備此功能。
-60,關於嗜酒症（alcoholism）治療藥物之敘述，下列何者錯誤？,給予fomepizole，可抑制代謝乙醇的 alcohol dehydrogenase 酵素活性,給予 naltrexone，可抑制 opioid receptor,給予 acamprosate，可抑制 NMDA receptor 及活化 GABAA receptor,給予disulfiram，可抑制代謝乙醛的 aldehyde dehydrogenase 的酵素活性,A,,成癮物質之藥理學,李建興,選項A是正確答案，因為fomepizole主要用於甲醇或乙二醇中毒的治療，而不是用於嗜酒症的治療。其他選項均為正確的嗜酒症治療藥物的描述。
-61,下列對於毒品搖頭丸之敘述，何者最不適當？,可抑制血清素之再回收,可能引起高熱症,結構類似安非他命,英文簡稱 NMDA,B,(A)(B)(C)(D),成癮物質之藥理學,李建興,選項B是正確答案，因為毒品搖頭丸不會直接引起高熱症，這是其他藥物的副作用。其他選項均為正確的描述。
-62,下列何者不屬於類鴉片藥物戒斷症候群？,噁心、嘔吐,顫抖,體溫過低,流鼻涕,C,(C) 應更改為發燒,成癮物質之藥理學,李建興,選項C是正確答案，因為類鴉片藥物戒斷症候群通常會引起發燒而非體溫過低。其他選項均為戒斷症狀。
+55,根據精神疾病診斷準則手冊 DSM-5-TR，關於鬱症(major depressive disorder)的診斷標準下列何者為非?,”失去興趣/喜悅感”(loss of interest or pleasure)為核心症狀之一。,上述核心症狀持續時間必須符合幾乎一整天、幾乎每天、且持續超過兩周。,失眠與食慾下降為常見症狀，但也有可能出現嗜睡或體重增加的症狀。,若個案出現精神病症狀如幻聽或妄想，則不能下鬱症之診斷。,D,(D)改成不能有過躁症或輕躁症發作，否則要考慮診斷為bipolar disorder相關;另外，憂鬱症可能感到不適當的罪惡感(可能是妄想的),情緒相關疾患,廖揮原,"【核心考點】重鬱症（MDD）患者仍可合併幻聽或妄想等精神病症狀，此時應在 MDD 診斷下加註「合併精神病特徵」之特定描述，並非不能診斷 MDD。
+【逐項解析】
+(A) 正確：MDD 的兩大核心症狀為「憂鬱情緒」與「失去興趣或樂趣（loss of interest or pleasure）」，兩者至少須符合其一。
+(B) 正確：核心症狀必須幾乎每天、幾乎一整天出現，且至少持續兩週（超過兩週亦符合）。
+(C) 正確：典型憂鬱常見失眠與食慾／體重下降，但過度嗜睡（Hypersomnia）與食慾／體重增加屬於非典型特徵（With atypical features），同樣包含於 MDD 的診斷症狀清單中。
+(D) 錯誤（本題答案）：MDD 患者可以出現精神病症狀（例如罪惡妄想、貧窮妄想、疾病妄想或幻聽），DSM-5-TR 設有「合併與情緒相符的精神病特徵（With mood-congruent psychotic features）」及「合併與情緒不相符的精神病特徵（With mood-incongruent psychotic features）」等特定描述（Specifiers）。唯有當精神病症狀更適合以思覺失調類群疾患解釋（Criteria D），或過去曾有躁症／輕躁症發作（Criteria E）時，才排除 MDD。
+【筆記速記】MDD 的罪惡感嚴重時可達妄想程度；與 MDD 真正互斥的是思覺失調類群疾患（Criteria D）與躁症／輕躁症病史（Criteria E）。"
+56,關於鬱症(major depressive disorder)的流行病學與共病，下列何者為非?,終生盛行率約為 10.8%，平均發病年紀為 40 歲,男性個案盛行率較女性高，其可能跟生物、心理、社會文化等因素相關,高風險族群包含無親密人際關係、離婚、分居，但社經地位高低未證實跟鬱症有關連性,常見共病包含酒精濫用/依賴、恐慌症、強迫症及社交恐懼症,B,(A)(C)(D)正確 (B)女性個案盛行率比男性高,情緒相關疾患,廖揮原,"【核心考點】重鬱症（MDD）的盛行率為女性明顯高於男性（約 14.4% vs. 11.5%），而非男性高於女性。
+【逐項解析】
+(A) 正確：依筆記流行病學數據，MDD 終生盛行率約 10.8%（時點盛行率 12.9%、一年盛行率 7.2%），平均發病年齡約 40 歲（50% 發病於 20–50 歲之間）。
+(B) 錯誤（本題答案）：MDD 盛行率為女性明顯高於男性（國際統合分析：女性 14.4% vs. 男性 11.5%），成因涵蓋女性月經與孕產期荷爾蒙波動及傳統社會角色壓力等因素。（註：男性雖盛行率較低，但在預後評估上屬於不良預後因子之一。）
+(C) 正確：缺乏親密人際關係、離婚或分居者為 MDD 高風險族群；目前無證據顯示社經地位高低與 MDD 有關聯性（高社經地位較常見的是雙相情緒障礙症）。
+(D) 正確：MDD 常見共病包括酒精濫用／依賴、恐慌症（Panic disorder）、強迫症（OCD）與社交畏懼症（Social anxiety disorder）。
+【筆記速記】MDD 與雙相流行病學對比：MDD 女性較高、平均 40 歲發病、與社經地位無關；雙相男女約 1:1、平均 30 歲發病、較常見於高社經地位。"
+57,根據精神疾病診斷準則手冊 DSM-5-TR，關於雙相情緒障礙症(bipolar disorder)的診斷標準下列何者為非?,躁症發作的核心症狀為高昂情緒(elevated mood)、膨脹情緒(expansive mood)、或易怒情緒(irritable mood)，且有不正常持續目標導向活動增加或能量上升，上述情境幾乎整天、幾乎每天、持續超過1 周。,要下第一型雙相情緒障礙症的診斷，至少需要一次躁症發作，不需曾有過鬱症發作。,第二型雙相情緒障礙症的個案雖然有類似躁症的症狀，但不會出現明確的功能改變。,甲狀腺亢進的個案，也可能會出現類似躁症的症狀。,C,"Bipolar II disorder 的病人會有hypomanic episode還有major depressive episode, 其中hypomanic episode診斷的條件有包括明確的功能改變。",情緒相關疾患,廖揮原,"【核心考點】輕躁期（Hypomanic episode）雖然未達顯著功能缺損、不需住院且無精神病特徵，但依 DSM-5-TR 定義仍必須有「明確的功能改變（Unequivocal change）」且為旁人可觀察到。
+【逐項解析】
+(A) 正確：躁期（Manic episode）核心症狀（Criteria A）須同時具備高昂、膨脹或易怒情緒，加上異常且持續的目標導向活動或精力增加，幾乎每天、幾乎整天，持續至少 1 週（若嚴重到需住院則不受 7 天限制）。
+(B) 正確：第一型雙相情緒障礙症（Bipolar I）僅須一生中至少有一次完整躁症發作即可診斷，不一定要曾有鬱症發作（約 10–20% 患者終生只有躁症）。
+(C) 錯誤（本題答案）：第二型雙相情緒障礙症（Bipolar II）須同時曾有輕躁期（Hypomanic episode）與重鬱發作（MDE）。輕躁期與躁期的差異在於持續時間（至少 4 天 vs. 至少 7 天）與嚴重度，輕躁期雖未達顯著功能缺損、不需住院且絕無精神病特徵，但仍必定出現「明確的功能改變」且可被旁人觀察到。
+(D) 正確：甲狀腺機能亢進等內分泌疾病可引發類似躁症之亢奮、易怒、活動量增加等表現，因此診斷雙相情緒障礙症前須依 Criteria C 排除其他身體病況之生理效應。
+【筆記速記】躁期 vs. 輕躁期三差異：時間（>=7天 vs. >=4天）、功能（顯著減損 vs. 明確改變但未顯著減損）、住院與精神病特徵（若有其一即直接升級為躁期）。"
+58,關於雙相情緒障礙症(bipolar disorder) 鬱期的治療，下列何者為非?,可單獨使用 Fluoxetine 來做治療，要有明顯療效需經過4-8 周的時間。,Quetiapine 和 Lurasidone 這兩種抗精神病藥物(antipsychotics)也具有療效。,Lamotrigine 可用於預防雙相情緒障礙症鬱期的復發，需注意個案是否出現皮疹的副作用，因其可能會進展為Steven Johnson syndrome。,難治型或合併高自殺風險的個案，可以考慮使用電痙攣治療(electroconvulsive therapy)。,A,要olanzapine and fluoxetine，不能單獨使用Fluoxetine,情緒相關疾患,廖揮原,"【核心考點】雙相情緒障礙症進入鬱期時，最高臨床鐵律是「絕不可單獨使用抗憂鬱劑（如單用 Fluoxetine）」，因極易誘發轉躁（Switch）或快速循環。
+【逐項解析】
+(A) 錯誤（本題答案）：雙相鬱期不可單獨使用 Fluoxetine 等抗憂鬱劑，以免誘發躁症、輕躁症或快速循環（Rapid cycling）；若須使用 Fluoxetine，僅能以 Olanzapine + Fluoxetine 的固定複方形式合併使用。
+(B) 正確：Quetiapine 與 Lurasidone 均為國內與 FDA 核准用於急性雙相鬱期治療的第一線非典型抗精神病藥物。
+(C) 正確：情緒穩定劑 Lamotrigine 具有急性抗憂鬱與預防雙相鬱期復發的效果（但無抗躁功能，不可用於急性躁期）；給藥期間須密切觀察皮膚紅疹，因可能進展為致命性史蒂芬強森症候群（Stevens-Johnson syndrome, SJS），一旦出現紅疹應立即停藥。
+(D) 正確：對於藥物無反應（難治型）或合併高度自殺風險的雙相鬱期患者，可考慮使用電痙攣治療（ECT）。
+【筆記速記】雙相鬱期第一線三主力：Quetiapine、Lurasidone、Lamotrigine（或 Olanzapine+Fluoxetine 複方）；禁忌是單用抗憂鬱劑。"
+59,Benzodiazepine 過量時，可以用下列何種藥物加以逆轉(reversed)?,Deferroxamone,Dopamine,Naloxone,Flumazenil,D,,成癮物質之藥理學,李建興,"【核心考點】本題正確答案為 (D)。Flumazenil 為 GABAA 受體競爭性拮抗劑，是逆轉 Benzodiazepine（BZD）麻醉鎮靜或過量中毒的專一解毒劑（對應筆記三、2. Benzodiazepines）。
+【逐項解析】
+(A) 錯誤：Deferoxamine（題幹誤植為 Deferroxamone）為鐵離子螯合劑，用於急性鐵中毒或慢性鐵負荷過重，與 BZD 無關。
+(B) 錯誤：Dopamine 為擬交感神經藥物，用於治療休克或低血壓，非 BZD 解毒劑。
+(C) 錯誤：Naloxone 為短效 μ-opioid receptor 競爭性拮抗劑，專用於逆轉鴉片類藥物（Opioids）過量造成的呼吸抑制與昏迷。
+(D) 正確：Flumazenil 可競爭性拮抗 GABAA 受體上的 BZD 結合位點，專一逆轉 BZD 過量中毒。
+【筆記速記】三大中毒解毒劑考點辨析：BZD 過量用 Flumazenil（注意拼字非 FM2 之 Flunitrazepam）；Opioid 過量用短效 Naloxone（30–90 分鐘）；Opioid 復原期維持與戒酒用長效 Naltrexone（24–72 小時）。"
+60,關於嗜酒症（alcoholism）治療藥物之敘述，下列何者錯誤？,給予fomepizole，可抑制代謝乙醇的 alcohol dehydrogenase 酵素活性,給予 naltrexone，可抑制 opioid receptor,給予 acamprosate，可抑制 NMDA receptor 及活化 GABAA receptor,給予disulfiram，可抑制代謝乙醛的 aldehyde dehydrogenase 的酵素活性,A,,成癮物質之藥理學,李建興,"【核心考點】本題正確答案為 (A)。Fomepizole 雖為酒精去氫酶（Alcohol dehydrogenase, ADH）抑制劑，但臨床上是「甲醇或乙二醇中毒」的解毒劑，並非用於治療嗜酒症（對應筆記三、4. Alcohol 戒酒藥物治療）。
+【逐項解析】
+(A) 錯誤（本題所選）：Fomepizole 抑制 ADH 的目的在於阻斷甲醇或乙二醇代謝成有毒酸類（甲酸、草酸），並非 FDA 核准之嗜酒症（Alcoholism）治療藥物。
+(B) 正確：Naltrexone 為 μ-opioid receptor antagonist，可阻斷飲酒所誘發的內生性腦內啡獎賞效應，降低對酒精的渴望（Craving）。
+(C) 正確：Acamprosate 可抑制/調節過度興奮的 NMDA（麩胺酸）受體並增強 GABA（GABAA）抑制性傳遞，協助維持戒酒狀態。
+(D) 正確：Disulfiram 抑制乙醛去氫酶（Acetaldehyde dehydrogenase），使飲酒後有毒乙醛大量堆積，引發劇烈臉紅、搏動性頭痛、噁心嘔吐與心悸等厭惡反應以達到戒酒目的。
+【筆記速記】FDA 核准長期戒酒三藥：Naltrexone（阻斷 μ 受體降渴望，注意肝毒性）、Disulfiram（抑乙醛去氫酶，乙醛堆積厭惡療法）、Acamprosate（調控 NMDA/GABA，腎臟原型排除）；戒斷急性期用 BZD（肝差選 Oxazepam、Lorazepam）。"
+61,下列對於毒品搖頭丸之敘述，何者最不適當？,可抑制血清素之再回收,可能引起高熱症,結構類似安非他命,英文簡稱 NMDA,B,(A)(B)(C)(D),成癮物質之藥理學,李建興,"【核心考點】題庫登錄答案為 (B)，但依藥理學標準事實與共筆內容，本題最不適當的敘述實為 (D)（搖頭丸英文簡稱為 MDMA，並非 NMDA），研判 (B) 屬題庫答案鍵誤植，作答與複習時請務必以正確醫學知識為準（對應筆記四、3. MDMA 搖頭丸）。
+【逐項解析】
+(A) 敘述正確：MDMA 主要高選擇性抑制血清素轉運體（SERT）並促進 5-HT 釋放，使突觸間隙血清素濃度大幅上升。
+(B) 敘述正確（但題庫登錄為此選項）：MDMA 最致命的急性毒性正是血清素症候群與「致命性高體溫（Hyperthermia / 高熱症）」及嚴重脫水，進而誘發橫紋肌溶解症與急性腎損傷。
+(C) 敘述正確：MDMA（Methylenedioxymethamphetamine）是以安非他命（Amphetamine）為骨架開發的人工合成衍生物。
+(D) 敘述錯誤（醫學上最不適當之選項）：搖頭丸的英文簡稱為「MDMA」，而「NMDA」是中樞神經的麩胺酸受體（Ketamine 與 PCP 的作用標的），兩者切勿混淆。
+【筆記速記】MDMA（搖頭丸）必背三大考點：英文是 MDMA 非 NMDA；主要抑制 SERT 使 5-HT 飆升；致命急性毒性為血清素症候群、高體溫（高熱症）、橫紋肌溶解與急性腎損傷。"
+62,下列何者不屬於類鴉片藥物戒斷症候群？,噁心、嘔吐,顫抖,體溫過低,流鼻涕,C,(C) 應更改為發燒,成癮物質之藥理學,李建興,"【核心考點】本題正確答案為 (C)。類鴉片藥物戒斷症候群的表現與急性中毒相反，體溫方面會出現「發燒（Fever）」，而非體溫過低（對應筆記二、1. Opioids 戒斷症候群）。
+【逐項解析】
+(A) 屬於戒斷症候群：鴉片類戒斷常出現明顯腸胃道亢進症狀，包括噁心、嘔吐與腹瀉。
+(B) 屬於戒斷症候群：戒斷期間因交感神經反彈性亢奮與中樞不穩，會伴隨焦躁、肌肉痠痛、痙攣與顫抖等表現。
+(C) 不屬於（本題所選）：類鴉片戒斷會引起自主神經亢進與「發燒（體溫上升）」，而非體溫過低。
+(D) 屬於戒斷症候群：流鼻水（Rhinorrhea）、流淚（Lacrimation）、打呵欠（Yawning）、出汗與豎毛（Piloerection）皆為鴉片類戒斷極具代表性的症狀。
+【筆記速記】鴉片類中毒 vs. 戒斷對比：中毒三特徵為縮瞳（Miosis）、呼吸抑制、昏迷；戒斷相反，為散瞳（Mydriasis）、發燒、流淚流鼻水、打呵欠、豎毛、出汗、噁心嘔吐腹瀉與嚴重煩躁不安。"
