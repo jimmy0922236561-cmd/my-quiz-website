@@ -1077,6 +1077,7 @@ const FALLBACK_CATALOG = [
     {
         block: "Block10",
         exams: [
+            { quiz_name: "Block10_M112_Mid", year_code: "M112_Mid", year_label: "M112 期中考" },
             { quiz_name: "Block10_113_Final", year_code: "113_Final", year_label: "113年 期末考" },
             { quiz_name: "Block10_112_Final", year_code: "112_Final", year_label: "112年 期末考" },
             { quiz_name: "Block10_111_Final", year_code: "111_Final", year_label: "111年 期末考" }
@@ -1408,6 +1409,9 @@ function formatYearLabelFallback(yearCode) {
     const parts = yearCode.split("_");
     if (parts.length >= 2) {
         const map = { Mid: "期中考", Final: "期末考", Fir: "第一次國考", Sec: "第二次國考" };
+        if (parts[0].startsWith("M")) {
+            return `${parts[0]} ${map[parts[1]] || parts[1]}`;
+        }
         return `${parts[0]}年 ${map[parts[1]] || parts[1]}`;
     }
     return yearCode;

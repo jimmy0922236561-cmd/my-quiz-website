@@ -59,6 +59,8 @@ def parse_year_label(quiz_name: str) -> str:
             "Fir": "第一次國考",
             "Sec": "第二次國考"
         }
+        if year.startswith("M"):
+            return f"{year} {exam_map.get(exam_type, exam_type)}"
         return f"{year}年 {exam_map.get(exam_type, exam_type)}"
     return quiz_name
 
