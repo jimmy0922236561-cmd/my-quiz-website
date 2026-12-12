@@ -5,6 +5,7 @@ from typing import Optional
 import csv
 import os
 import glob
+import re
 from openai import OpenAI
 
 app = FastAPI(title="醫學系 Block / 國考 分類題庫 API")
@@ -92,6 +93,7 @@ def read_questions_from_specific_csv(quiz_name: str):
                     "category": (row.get("category") or "未分類").strip(),
                     "teacher": (row.get("teacher") or "").strip(),
                     "year_label": year_label,
+                    "quiz_name": quiz_name,
                     "ai_explanation": (row.get("ai_explanation") or "").strip(),
                     "image_url": (row.get("image_url") or "").strip()
                 }
@@ -269,3 +271,87 @@ def update_question_explanation(quiz_name: str, data: ExplanationUpdate):
         
     write_questions_to_csv(quiz_name, db_questions)
     return {"status": "success", "message": "筆記已寫入 CSV！"}
+
+# -------------------------------------------------------------
+# 4. 動態考卷目錄與全文搜尋 API
+# -------------------------------------------------------------
+def _block_sort_key(block_name: str):
+    """將 Block7, Block8... 依數字排序，其餘 (如 MED1, MED2) 排於後方"""
+    m = re.match(r"^Block(\d+)$", block_name, re.I)
+    if m:
+        return (0, int(m.group(1)), block_name)
+    return (1, 0, block_name)
+
+@app.get("/api/catalog")
+def get_catalog():
+    """動態掃描 quizzes/*.csv，回傳各 Block 可用考卷清單與題數"""
+    quizzes_dir = get_quizzes_dir()
+    csv_files = glob.glob(os.path.join(quizzes_dir, "*.csv"))
+    blocks: dict = {}
+
+    for file_path in csv_files:
+        quiz_name = os.path.basename(file_path).replace(".csv", "")
+        parts = quiz_name.split("_")
+        if len(parts) < 2:
+            continue
+        block_name = parts[0]
+        year_code = "_".join(parts[1:])
+        year_label = parse_year_label(quiz_name)
+        questions = read_questions_from_specific_csv(quiz_name) or []
+
+        blocks.setdefault(block_name, []).append({
+            "quiz_name": quiz_name,
+            "year_code": year_code,
+            "year_label": year_label,
+            "count": len(questions)
+        })
+
+    result = []
+    for block_name in sorted(blocks.keys(), key=_block_sort_key):
+        exams = sorted(blocks[block_name], key=lambda x: x["year_code"], reverse=True)
+        result.append({
+            "block": block_name,
+            "total_questions": sum(e["count"] for e in exams),
+            "exams": exams
+        })
+
+    return {"blocks": result}
+
+@app.get("/api/search")
+def search_questions(q: str = "", block: Optional[str] = None, limit: int = 80):
+    """跨考卷關鍵字搜尋題目、選項、解析、科目或出題老師"""
+    keyword = (q or "").strip().lower()
+    if not keyword:
+        return []
+
+    quizzes_dir = get_quizzes_dir()
+    pattern = f"{block}_*.csv" if block else "*.csv"
+    csv_files = sorted(glob.glob(os.path.join(quizzes_dir, pattern)), reverse=True)
+    matches = []
+
+    for file_path in csv_files:
+        filename = os.path.basename(file_path).replace(".csv", "")
+        questions = read_questions_from_specific_csv(filename)
+        if not questions:
+            continue
+
+        for item in questions:
+            haystack = " ".join([
+                item.get("question", ""),
+                item.get("option_a", ""),
+                item.get("option_b", ""),
+                item.get("option_c", ""),
+                item.get("option_d", ""),
+                item.get("explanation", ""),
+                item.get("ai_explanation", ""),
+                item.get("category", ""),
+                item.get("teacher", ""),
+            ]).lower()
+            if keyword in haystack:
+                q_copy = dict(item)
+                q_copy["id"] = f"{filename}_{item['id']}"
+                matches.append(q_copy)
+                if len(matches) >= limit:
+                    return matches
+
+    return matches
