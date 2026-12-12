@@ -1,0 +1,293 @@
+﻿id,question,option_a,option_b,option_c,option_d,correct_answer,explanation,category,teacher,ai_explanation
+1,In what form is carbon dioxide primarily transported by the blood?,CO2 dissolved in plasma,Forming carbamino compounds with the globin portion of hemoglobin,As bicarbonate ions in the plasma,Directly binding to the heme iron,C,"鄭老師在課堂上沒有特別提到，講義也只有輕輕帶過，但是先前呼吸Block蔡克勵老
+師有提到二氧化碳有70%是以bicarbonate ions在血漿中運送，故(C)選項為正確答
+案。",血液生理學(I) (紅血球及白血球),鄭琮霖,"選項C正確，血液中約70%的二氧化碳是以血漿中的重碳酸根離子（bicarbonate ions, HCO3-）形式運輸，其餘則溶於血漿或與血紅素結合。"
+2,Where does adult hematopoiesis primarily occur?,Cortical bone of the diaphysis of long bones,"Red bone marrow (sternum, ilium, vertebrae)",Liver,Spleen,B,"成人的造血(hematopoiesis)主要發生在紅骨髓。隨著年齡成長，造血位置會改變：
+嬰兒/兒童：多數骨骼內都有紅骨髓，造血範圍廣。
+成人：長骨骨幹(diaphysis)內的骨髓多轉為黃骨髓(以脂肪為主，不負責正常造血)，造
+血功能主要集中在軀幹骨與扁平骨的紅骨髓。",血液生理學(I) (紅血球及白血球),鄭琮霖,選項B正確，成人的造血功能主要集中於軀幹與扁平骨的紅骨髓（如胸骨、髂骨、脊椎），長骨骨幹多已轉變為脂肪為主的黃骨髓。
+3,The primary source of Erythropoietin (EPO) is:,Liver Kupffer cells,Granular cells of the renal juxtaglomerular apparatus,Kidney interstitial cells,Splenic macrophages,C,主要為腎臟製造,血液生理學(I) (紅血球及白血球),鄭琮霖,選項C正確，紅血球生成素（EPO）主要由腎臟間質細胞（peritubular interstitial cells）分泌，以刺激骨髓紅血球生成。
+4,Which of the following best describes the RBC characteristics observed in a blood smear for iron deficiency anemia?,"Macrocytic, normochromic","Microcytic, hypochromic","Normocytic, normochromic but with elevated reticulocytes","Macrocytic, hypochromic",B,如同上課講義:iron deficiency anemia是microcytic hypochromic anemia,血液生理學(I) (紅血球及白血球),鄭琮霖,"選項B正確，缺鐵性貧血（IDA）因血紅素合成不足，周邊血液抹片典型表現為小球性、低色素性貧血（microcytic, hypochromic）。"
+5,Which type of leukocyte significantly increases in number during acute bacterial infections?,Monocytes,Eosinophils,Lymphocytes,Neutrophils,D,,血液生理學(I) (紅血球及白血球),鄭琮霖,選項D正確，急性細菌感染時，嗜中性球（neutrophils）作為第一線先天免疫吞噬細胞，數量會顯著上升。
+6,Which of the following is the primary bactericidal mechanism of neutrophils?,Antibody-dependent cell-mediated cytotoxicity,Antibody production,Histamine release,Release of reactive oxygen species and lysosomal enzymes,D,"吞噬作用 (Phagocytosis)：嗜中性球（Neutrophils）具有極強的吞噬能力，是人體對抗
+病原體的第一道防線。
+胞內殺滅機制：嗜中性球在追捕並吞噬病原體後，會透過細胞內的溶酶體
+(Lysosome) 釋放酵素，將病原體分解並殺滅。
+化學物質釋放：除了胞內吞噬，它們也會釋放化學物質（如溶酶體酶等）來參與發炎反
+應或直接進行胞外殺傷。
+(A) 與 (B) 抗體相關功能：製造抗體是 B 淋巴球 (B cells) 及其分化後的漿細胞
+(Plasma cells) 的主要功能；而專一性的細胞毒殺則與 T 細胞有關。
+(C) 組織胺釋放：釋放組織胺 (Histamine) 以引發過敏反應是嗜鹼性球 (Basophils) 與
+肥大細胞 (Mast cells) 的特性。",血液生理學(I) (紅血球及白血球),鄭琮霖,選項D正確，嗜中性球主要透過吞噬病原體後釋放活性氧物質（ROS）與溶酶體酵素進行胞內殺菌。
+7,Which of the following conditions is most likely to cause thrombocytopenia?,Hyperactive bone marrow hematopoiesis,Autoimmune platelet destruction,Excessive dehydration,Hypertension,B,(immune) thrombocytopenia purpura 為一種自體免疫疾病,血液生理學(II) (血小板、血型及輸血反應),鄭琮霖,選項B正確，自體免疫性血小板破壞（如 ITP）會縮短血小板壽命，是造成血小板低下（thrombocytopenia）的常見原因。
+8,What is the main indication for platelet transfusion?,Anemia,Low platelet count with a risk of bleeding,Stroke prevention in hypertensive patients,Leukemia treatment,B,就是血小板量低才要輸血小板..,血液生理學(II) (血小板、血型及輸血反應),鄭琮霖,選項B正確，輸注血小板的主要適應症為血小板數量顯著低下且合併出血或高出血風險。
+9,Which of the following is the combination of antigen and antibody for Type A blood in the ABO system?,"A antigen, anti-B antibody","B antigen, anti-A antibody","A antigen, no antibody","No antigen, anti-A and anti-B antibodies",A,"凝集原(紅血球表面抗原)：因為若遇上相對應的抗體會產生凝集反應，故稱為凝集原
+，A型血的紅血球上會有type A agglutinogens 。
+凝集素(抗體)：主要為 IgM 的結構，會造成凝集原產生凝集反應，A型血的血漿裡會有
+b agglutinin ，也就是anti-B antibody 。",血液生理學(II) (血小板、血型及輸血反應),鄭琮霖,選項A正確，在 ABO 血型系統中，A 型血的紅血球表面具有 A 抗原，血漿中則帶有對抗 B 抗原的抗體（anti-B）。
+10,In which site does thrombopoiesis primarily occur?,Megakaryocytes in the bone marrow,Spleen,Liver,Lymph nodes,A,肝臟製造 TPO，誘導骨髓裡的巨核細胞執行製造血小板的任務,血液生理學(II) (血小板、血型及輸血反應),鄭琮霖,選項A正確，血小板生成（thrombopoiesis）主要由骨髓中的巨核細胞（megakaryocytes）分裂與釋放形成。
+11,What is the main effect of Thrombomodulin cooperating with the Protein C system?,Enhancing thrombin's procoagulant function,Promoting thrombopoiesis,Increasing the conversion of fibrinogen to fibrin,"Inhibiting thrombin activity, reducing thrombus formation",D,,血液生理學(II) (血小板、血型及輸血反應),鄭琮霖,選項D正確，血栓調節素（thrombomodulin）與凝血酶結合後會活化 Protein C 系統，分解 Factor Va 與 VIIIa，抑制凝血並減少血栓形成。
+12,"Regarding acute hemolytic transfusion reactions due to ABO incompatibility, which statement is correct?",Primarily caused by IgG antibodies,Usually does not cause serious consequences,Primarily caused by IgM antibodies and complement activation,Only occurs with Rh incompatibility,C,,血液生理學(II) (血小板、血型及輸血反應),鄭琮霖,選項C正確，ABO 血型不合引發的急性溶血性輸血反應主要由體內既有的 IgM 抗體活化補體系統，造成急性血管內溶血。
+13,Which of the following features is LEAST likely present in hereditary spherocytosis?,The involved red blood cells are smaller in size,The spleen is markedly decreased in size,The reticulocytes in peripheral blood are increased,Bone marrow shows marked erythroid hyperplasia,B,"(A)正確，hereditary spherocytosis為小球性貧血
+(B)錯誤，spherocytes會被脾臟trapping和破壞，因此會造成脾腫大 (moderate
+splanomegaly)
+(C)正確，正常代償結果，reticulocytes增加
+(D)正確，骨髓正常代償機制",血液病理學(I) (紅血球及凝血疾病),蔡志仁,選項B不正確，遺傳性球形紅血球增多症（HS）因異常紅血球在脾臟被滯留與破壞，通常會造成脾臟腫大（splenomegaly），而非脾臟縮小。
+14,Which of the following features is MOST likely to occur in anemia caused by n?,jaundice,splenic atrophy,Serum haptoglobin is markedly increased,The hemolysis is the least common caused by the presence of less deformable red blood cells,A,"血管外溶血（extravascular hemolysis）主要發生於脾臟、肝臟及骨髓，由網狀內皮系
+統的巨噬細胞清除紅血球，常見於紅血球變形能力下降或被抗體包被的情況。
+(A) 黃疸（對）
+血管外溶血會使紅血球被分解，血紅素代謝產生的非結合型膽紅素增加，超過肝臟代
+謝能力，導致黃疸，是最常見的臨床表現。
+(B) 脾臟萎縮（錯）
+血管外溶血時，脾臟負責清除異常紅血球，功能增加，通常造成脾臟腫大，而非萎縮。
+(C) 血清結合珠蛋白（haptoglobin）明顯升高（錯）
+溶血會消耗結合珠蛋白，使其與游離血紅素結合後被清除，因此血清結合珠蛋白濃度
+會下降，而不是升高。
+(D) 因紅血球變形能力降低所致的溶血最少見（錯）
+紅血球變形能力下降正是血管外溶血最常見的原因之一，例如遺傳性球形紅血球增
+多症。
+結論：血管外溶血最可能出現的特徵為黃疸。",血液病理學(I) (紅血球及凝血疾病),蔡志仁,選項A正確（本題題幹「caused by n?」應指血管外溶血 extravascular hemolysis），血管外溶血使非結合型膽紅素增加而常出現黃疸，且常伴隨脾腫大與 haptoglobin 下降。
+15,Anemia caused by intravascular hemolysis is LEAST likely manifested by:,marked splenomegaly,hemoglobinemia,hemoglobinemia,hemosiderinuria,A,"(A)脾腫大可能原因: 血球堆積, 功能太強等等，上面提到的兩個原因都跟血管外溶血
+較為相關
+(B)(C)(D)血管內溶血才不會導致釋放出來的Hb很快被分解成各個部分，可以相對以
+較完整的形式存在，所以會有hemoglobinemia, hemosiderinemia, hemosiderinuria",血液病理學(I) (紅血球及凝血疾病),蔡志仁,選項A正確，顯著脾腫大（marked splenomegaly）主要是血管外溶血的特徵；血管內溶血的典型表現為血紅素血症、血紅素尿與血鐵質尿。
+16,"In vitamin B12 deficiency anemia, the morphology of blood cells in peripheral blood is LEAST likely to be manifested by:",macrocytic red blood cells,reticulocytosis,Most of the involved red blood cells lack central pallor,presence of hypersegmented neutrophils,B,"由老師的ppt可知缺乏B12會造成megaloblastic anemia，會看到大球正染的紅血球，
+以及hypersegmented neutralphil。",血液病理學(I) (紅血球及凝血疾病),蔡志仁,選項B最不可能出現，維生素 B12 缺乏會導致無效造血（ineffective erythropoiesis），網狀紅血球計數（reticulocyte count）通常偏低而非升高。
+17,The stainable iron in bone marrow macrophages is MOST likely assessed by:,Congo red,von Kossa,Prussian blue,Masson trichrome,C,"普魯士藍染鐵，故答案為C
+補充:
+congo red 染類澱粉蛋白(Amyloid)
+von kossa染鈣或鈣鹽的沉積
+masson trichrome 染 collagen",血液病理學(I) (紅血球及凝血疾病),蔡志仁,選項C正確，普魯士藍染色（Prussian blue）專門用來染骨髓巨噬細胞及紅血球前驅細胞中的鐵質沉積。
+18,Which of the following pathologic findings is LEAST likely observed in the spleen of long-standing sickle cell anemia?,fibrosis,atrophy,infarction,prominent acute inflammatory cells infiltration,D,"(D)錯誤，因為長期的病程不包含急性發炎細胞的浸潤
+(A)(B)(C)皆描述長期的鐮刀型貧血進程
+[splenomegaly->infarction->fibrosis/atrophy->autosplenomegaly]",血液病理學(I) (紅血球及凝血疾病),蔡志仁,選項D最不可能出現，長期鐮刀型貧血的脾臟變化是由反覆血管阻塞導致梗塞（infarction）、纖維化（fibrosis）與萎縮（autosplenectomy），而非大量急性發炎細胞浸潤。
+19,Extramedullary hematopoiesis in severe β-thalassemia is LEAST likely to occur in:,spleen,heart,liver,lymph node,B,根據 ppt p28 所述，髓外造血主要發生在脾臟、肝臟與淋巴結 。,血液病理學(I) (紅血球及凝血疾病),蔡志仁,選項B最不可能發生，嚴重乙型海洋性貧血的髓外造血主要發生於脾臟、肝臟及淋巴結，極少發生於心臟。
+20,Which autoantibodies produced by pernicious anemia could block the binding of vitamin B12 to intrinsic factor?,type I,type II,type III,none of the above,A,"投影片和題目一樣只顯示會有三型的autoantibodies，但共筆有提到type I 的較常見，
+以下也附上共筆提供參考。",血液病理學(I) (紅血球及凝血疾病),蔡志仁,選項A正確，惡性貧血中 Type I（blocking）自體抗體可直接阻斷維生素 B12 與內在因子（intrinsic factor）的結合。
+21,Paroxysmal nocturnal hemoglobinuria results from acquired mutations in the:,superoxide dismutase 1(SOD1) gene,glutathione S-transferase Pi 1(GSTP1) gene,phosphatase and tensin homolog(PTEN) gene,phosphatidylinositol glycan complementation group A(PIGA) gene,D,"(A) Superoxide dismutase 1 (SOD1) gene:Amyotrophic Lateral Sclerosis (ALS)
+(B) Glutathione S-transferase Pi 1 (GSTP1) gene:Prostate cancer
+(C) Phosphatase and tensin homolog (PTEN) gene: Cowden syndrome (multiple
+hamartomas)",血液病理學(I) (紅血球及凝血疾病),蔡志仁,選項D正確，陣發性夜間血紅素尿症（PNH）是造血幹細胞發生後天體細胞 PIGA 基因突變，導致 GPI 錨定蛋白（如 CD55、CD59）缺乏。
+22,"Miss Du was hospitalized due to anemia. After a series of related examinations, an esophagogastroduodenoscopy (EGD) examination revealed chronic atrophic gastritis. Which of the following is a possible cause of her condition?",Iron deficiency,Gastric cancer,Folate deficiency,Autoimmune destruction of parietal cells,D,自體免疫抗體攻擊壁細胞後，胃部酸性環境消失，會造成慢性萎縮性胃炎。,紅血球疾病(I) (貧血概論、再生不良性貧血及營養性貧血),葉宗讓,選項D正確，慢性萎縮性胃炎（特別是自體免疫性胃炎）是由自體免疫抗體破壞胃壁細胞（parietal cells），導致胃酸與內在因子分泌減少。
+23,"Regarding megaloblastic anemia, which of the following statements is incorrect?",It can be related to folate deficiency,It can be related to vitamin B12 deficiency,The fundamental cause is blockage in the process of DNA transcription to mRNA,Its hematologic manifestation can be pancytopenia,C,,紅血球疾病(I) (貧血概論、再生不良性貧血及營養性貧血),葉宗讓,選項C不正確，巨母紅血球性貧血的根本病因是 DNA 複製與合成障礙（如葉酸或 B12 缺乏影響胸腺嘧啶合成），而非 DNA 轉錄成 mRNA 受阻。
+24,Which of the following is a characteristic feature of aplastic anemia?,Increased production of red blood cells,Pancytopenia with a hypocellular bone marrow,Hypercellular bone marrow with dysplastic cells,Presence of fragmented red blood cells in peripheral blood,B,"Aplastic Anemia：
+Pancytopenia+Hypocellular bone marrow
+(A) 錯誤： 紅血球產量是減少而非增加。
+(C) 錯誤： 這是 骨髓增生異常綜合徵 (MDS) 的特徵。Aplastic anemia 是「空虛」的骨
+髓，而非細胞過多。
+(D) 錯誤： 破碎紅血球 (Schistocytes) 常見於 微血管病性溶血性貧血 (MAHA)，如
+TTP 或 DIC，與再生不良性貧血無關。",紅血球疾病(I) (貧血概論、再生不良性貧血及營養性貧血),葉宗讓,選項B正確，再生不良性貧血（aplastic anemia）的典型病理與血液學特徵為全血球低下（pancytopenia）合併低細胞性骨髓（hypocellular bone marrow）。
+25,"A 57-year-old female patient came to the clinic with symptoms of persistent facial flushing. Physical exams revealed BP 138/82 mmHg and a palpable spleen about 1 fb below the left costal margin. The lab exams showed WBC 12,400/μL, segment 72%, lymphocyte 14%, monocyte 7%, no immature cells, hemoglobin 19.8 g/dL, hematocrit 59.1%, MCV 84.7 fL, and platelet 474,000/μL. Bone marrow exams revealed hypercellularity with trilineage growth, including prominent erythroid, granulocytic, and megakaryocytic proliferation. The molecular study showed a positive JAK2 V617F mutation. Which of the following is NOT true regarding the diagnosis and treatment of this patient?",Evaluation of cardiovascular risks,Low-dose aspirin,Phlebotomy,Anagrelide,D,"紅血球、顆粒球、巨核細胞都增生，且JAK2 V617F突變，判斷是polycythemia vera
+治療方式:評估心血管疾病風險、Aspirin、Phlebotomy放血使血容積<45%
+Anagrelide是Essential Thrombocytosis的二線藥",白血球疾病(III) (慢性白血病及慢性骨髓增生疾病),劉益昌,選項D不正確，此個案紅血球明顯升高且帶有 JAK2 V617F 突變，診斷為真性紅血球增多症（PV），治療為放血、低劑量 aspirin 與心血管風險評估；Anagrelide 主要用於原發性血小板增多症（ET）降血小板。
+26,"A 59-year-old male patient came to the clinic with symptoms of progressive abdominal fullness, fatigue, and poor appetite in the past 2 months. Physical exams revealed mild pale conjunctiva and a palpable spleen. The lab exams showed WBC 115,500/μL, hemoglobin 9.9 g/dL, and platelets 626,000/μL. The WBC classification revealed blast 2%, promyelocyte 1%, myelocyte 7%, metamyelocyte 13%, band 23%, segment 36%, basophil 5%, eosinophil 8%, monocyte 3%, and lymphocyte 2%. Bone marrow aspiration smear showed blasts 4%. The cytogenetic study revealed t(9;22)(q34;q11), and the molecular study revealed positive p210 bcr-abl fusion transcript. Considering the first-line therapy for this patient, which of the following is recommended currently?",Hydroxyurea,Interferon alpha,bcr-abl tyrosine kinase inhibitor,Allogeneic hematopoietic stem cell transplantation,C,"由chromosome t(9;22)及positive bcr-abl : 可知為：CML chronic phase，目前主流第
+一線以TKI治療
+A) 主要用於cytoreduction, 即便是在CML也僅適用於安寧，非第一線療法
+B) 過去的療程會使用，但因副作用較大、療效又不如TKI，目前主要為替代用藥於孕
+婦身上
+D) HSCT : 在有TKI前提下，非第一首選, 或用於accerlerate phase上的病患。",白血球疾病(III) (慢性白血病及慢性骨髓增生疾病),劉益昌,選項C正確，病患白血球極高、左移且帶嗜鹼性球增多，並檢出 t(9;22) 與 bcr-abl 融合基因，為慢性骨髓性白血病（CML），目前第一線標準治療為 BCR-ABL 酪胺酸激酶抑制劑（TKI）。
+27,Which of the following regarding chronic lymphocytic leukemia is NOT true?,It is commonly seen in patients aged more than 65 years old,"Lymphocytosis of more than 5,000/μL could be found in the peripheral blood",Anemia or thrombocytopenia is associated with a worse prognosis,del(17p) or TP53 mutation is a good prognostic factor,D,"(A)正確，70%的病人在65歲以上發病
+(B)正確
+(C)正確，下表兩個分級系統中得知high risk除了leucocytosis外，還會出現anemia和
+thrombocytopenia
+(D)錯誤，del(17p)、del(17q)、TP53 mutation、IGHV mutation為poor
+prognosis(unfavorable)",白血球疾病(III) (慢性白血病及慢性骨髓增生疾病),劉益昌,選項D不正確，在慢性淋巴球性白血病（CLL）中，del(17p) 與 TP53 突變屬於極差的預後因子，對傳統化學免疫治療反應不佳。
+28,Which association with inherited leukocyte dysfunction is LEAST correct?,Chediak-Higashi syndrome → giant granules in neutrophils due to LYST mutation,"Chronic granulomatous disease (CGD) → defective NADPH oxidase, abnormal NBT test","Leukocyte adhesion deficiency type 1 → ITGB2 mutation, decreased expression of CD11/CD18 (β 2 subunit integrins glycoproteins), persistent leukocytosis","Hyperimmunoglobulin E syndrome (Job syndrome) → STAT3 mutation, normal chemotaxis, no eosinophilia",D,"(D) Hyperimmunoglobulin E syndrome (Job syndrome) → STAT3 mutation,
+decreased chemotaxis, no eosinophilia",白血球疾病(I) (白血球良性異常),邱世欣,選項D不正確，高免疫球蛋白 E 症候群（Job syndrome）雖與 STAT3 突變相關，但其特徵是嗜中性球趨化功能「下降」（decreased chemotaxis）並伴隨嗜酸性球增多（eosinophilia）。
+29,Which of the following associations is INCORRECT regarding leukocytes?,"Infectious mononucleosis (IM): atypical lymphocytes are mostly activated CD8+ T cells, not infected B cells","Bacterial infection: cytoplasmic toxic granules, vacuolated neutrophils",Chronic myelogenous leukemia (CML): high LAP score,Corticosteroid treatment: neutrophil leukocytosis,C,(C) Chronic myelogenous leukemia (CML): Low LAP score,白血球疾病(I) (白血球良性異常),邱世欣,選項C不正確，慢性骨髓性白血病（CML）患者的白血球鹼性磷酸酶分數（LAP score）典型會「下降」（low LAP score），可藉此與類白血病反應區分。
+30,Which of the following associations is INCORRECT regarding leukocytes?,The lifespan of many circulating white blood cells ranges from 1–3 days,Circulating neutrophil pool: ~5% of the body's total neutrophil number,Irradiation and lymphocytosis,Severe congenital neutropenia and ELANE (neutrophil elastase) gene mutation,C,Irradiation 為造成 Lymphocytopenia 的成因，而非Lymphocytosis,白血球疾病(I) (白血球良性異常),邱世欣,選項C不正確，放射線照射（irradiation）會破壞淋巴細胞，造成淋巴球低下（lymphocytopenia），而非淋巴球增多。
+31,Which of the following is INCORRECT regarding hemolytic anemia?,"Paroxysmal nocturnal hemoglobinuria (PNH): complement-mediated intravascular hemolysis with deficiency of GPI-anchored proteins (CD55, CD59)",Spectrin protein deficiency and hereditary spherocytosis,Markedly elevated serum haptoglobin during intravascular hemolytic episodes,Cold-type RBC antibodies and Mycoplasma pneumonia infection,C,"紅血球被破壞後，haptoglobin會結合釋出的hemoglobin，進而導致血液中的
+haptoglobin減少，故(C)不正確。
+此外，血管內溶血時還可能出現下列幾個現象：
+hemoglobinemia：紅血球破裂釋出hemoglobin於血中
+hemoglobinuria：hemoglobin經腎臟代謝由尿液排出
+hemosiderinuria：溶血釋出的鐵由近曲小管細胞吸收，沉積鐵質的細胞死亡後再度釋
+出鐵，並由尿液排出 (sloughing)",紅血球疾病(II) (溶血性貧血),邱世欣,選項C不正確，血管內溶血釋出的游離血紅素會迅速與血漿中的 haptoglobin 結合並被清除，因此血清 haptoglobin 濃度會顯著「下降」而非升高。
+32,Which statement about thalassemia is LEAST accurate?,Microcytic hypochromic anemia,γ4 and Hb H,Elevated HbF and Hb A2 in beta-thalassemia,Reduced α-globin chain production in beta-thalassemia,"B,D","【申覆結果：原答案 (B)，申覆後 (B)(D) 皆給分】
+(A)海洋性貧血的重要特徵之一！記起來！跟缺鐵性貧血一樣皆屬於小球性貧血。
+(B)這兩種基本上都是在海洋性貧血的病患有可能出現的血紅蛋白類型。不過根據老
+師過去題目的邏輯應該是指這兩個是否為同一個東西。γ4又名Bart’s hemoglobin，會
+出現在α-thalassemia的嬰兒中。而HbH則是4個β鏈所形成的血紅蛋白，同樣出現在
+α-thalassemia的患者中。
+(C) 因為β-thalassemia無法製造β鏈，所以不含β鏈的兩種血紅蛋白的比例會上升。
+(D)β-thalassemia下降的應該是β-globin。",紅血球疾病(II) (溶血性貧血),邱世欣,申覆後選項B與D皆正確：Hb Bart's（γ4）與 HbH（β4）皆見於 α-thalassemia（但兩者結構不同）；而 β-thalassemia 減少製造的是 β-globin 鏈而非 α-globin 鏈。
+33,Which finding is NOT typical of hereditary spherocytosis (HS)?,Increased osmotic fragility on the osmotic fragility test,Extravascular hemolysis in the spleen with jaundice,Presence of Heinz bodies on supervital new methylene blue in red blood cells,Negative direct antiglobulin test (DAT),C,(C)選項中的Heinz bodies是G6PD缺乏的特色。,紅血球疾病(II) (溶血性貧血),邱世欣,選項C並非典型表現，Heinz bodies（變性血紅素沉澱）是 G6PD 缺乏症於氧化壓力下的典型發現；遺傳性球形紅血球增多症則呈現滲透脆性增加、脾臟血管外溶血與陰性 DAT。
+34,Which statement about stem cell sources in hematopoietic stem cell transplantation HSCT is INCORRECT?,Peripheral blood stem cells (PBSC) → fastest neutrophil recovery (≈12–14 days) compared to UCB or BM transplantation,Bone marrow (BM) → lower risk of chronic GVHD than PBSC transplantation,Umbilical cord blood (UCB) → highest total CD34+ cell/kg requirement compared to PBSC or BM in HSCT,PBSC mobilization in healthy donors uses G-CSF for 4–5 days before leukapheresis,C,"(A)周邊血幹細胞：植入速度最快，中性球恢復大約只需 12–14 天
+(B)周邊血中有較多成熟的 T 細胞，其發生慢性移植物對抗宿主疾病（Chronic GVHD
+）的風險比骨髓移植更高。
+(C) 為錯誤，在造血幹細胞移植中，臍帶血所需總細胞數和 CD34+ 細胞數低於周邊
+血或骨髓。
+(D) 健康捐贈者，連續施打 4–5 天的 G-CSF，將骨髓中的幹細胞動員至周邊血液後，
+再收集。",造血幹細胞移植概論,邱世欣,選項C不正確，臍帶血（UCB）因單份體積有限且前驅細胞較原始，移植所需的每公斤總細胞數與 CD34+ 細胞數門檻低於周邊血或骨髓移植。
+35,Which of the following is NOT correct about allogeneic HSCT?,"Standard high-resolution matching includes HLA-A, -B, -C, -DR, -DQ","Common sites of acute GvHD: skin, lung, and liver",Full siblings have a 25% chance of being HLA-identical,Unrelated donor grafts require stricter HLA matching than cord blood,B,,造血幹細胞移植概論,邱世欣,選項B不正確，急性移植物抗宿主病（acute GVHD）最常侵犯的三大標靶器官為皮膚、腸胃道（GI tract）與肝臟，而非肺臟。
+36,Which measure is LEAST effective in preventing acute graft-versus-host disease (GVHD) after allogeneic HSCT?,Cyclosporine + methotrexate post-transplant prophylaxis,"T-cell depletion of the graft (e.g., ATG)",Busulfan + cyclophosphamide or irradiation as conditioning regimen,Post-transplant cyclophosphamide (PTCy) in haploidentical HSCT,"B,C","【申覆結果：原答案 (C)，申覆後 (B)(C) 皆給分】
+(B) T 細胞耗竭（如使用 ATG）主要是在移植前或體外處理移植物時完成，因此不屬
+於移植完成「之後」才採取的預防手段。
+(C) 調理療法是在移植前為了清除受體骨髓與癌細胞而施行的準備工作，對於移植後
+抑制供體 T 細胞的免疫反應並無直接的預防效果。",造血幹細胞移植概論,邱世欣,申覆後選項B與C皆正確：調理療法（conditioning regimen）與移植前／體外 T 細胞耗竭皆非在移植後常規用於預防急性 GVHD 的介入措施。
+37,"A 6-year-old boy came to the hospital for continuous bleeding and frequent bruising after tooth extraction. There was no obvious joint swelling on physical examination. Laboratory tests showed that the platelet count was normal, and the prothrombin time (PT) and partial thromboplastin time (aPTT) were normal. Prolonged bleeding time. Platelet aggregation test showed extremely poor response to ADP, Collagen, Epinephrine, but Ristocetin responded normally. What is the most likely diagnosis?",Bernard-Soulier syndrome,von Willebrand disease,Glanzmann Thrombasthenia,Hemophilia A,C,"Hemophilia 和 von Willebrand disease 是遺傳性凝血疾病，有 aPTT 延長。von
+Willebrand 還會有 bleeding time 延長。
+BSS 和 Glanzmann 是先天血小板功能異常，但 BSS 只對 ristocetin 刺激沒反應，而
+Glanzmann 是只對 ristocetin 和 vWF 有反應。
+題目中看到 aPTT 正常＋只對 ristocetin 有反應 → Glanzmann",血液凝固疾病,林佩瑾,選項C正確，血小板計數正常、PT/aPTT 正常但出血時間延長，且血小板凝集測試對 ADP/collagen/epinephrine 無反應而僅對 ristocetin 正常，為 Glanzmann 血小板無力症（GPIIb/IIIa 缺損）之典型表現。
+38,Which of the following statements is correct about the inheritance and pathogenesis of Hemophilia A?,It is an autosomal recessive disease,Intron 22 inversion of the factor 8 (Factor VIII) gene is the most common cause of mutations in severe hemophilia A,Clinical severity has little correlation with the concentration of clotting factors in the blood,"If the mother is the carrier, the son has a 100% chance of developing the disease",B,"(A)血友病 A 是最常見的 X 性聯先天性凝血出血性疾病。
+(B)F8 基因的第 22 內含子倒位突變約佔重度血友病 A 的 50%。
+(C)與凝血相關
+(D)50%",血液凝固疾病,林佩瑾,選項B正確，重度 A 型血友病（X 性聯隱性遺傳）約有 40–50% 導因於 F8 基因 intron 22 倒位突變；女性帶因者所生男嬰患病機率為 50%。
+39,"According to Virchow's Triad theory, which of the following is ""not included"" in the three main mechanisms of venous thromboembolism (VTE)?",Stasis of blood flow,Vascular endothelial injury,Hypercoagulable state due to changes in blood composition,Thrombocytopenia,D,(D)選項thrombocytopenia並無提及。,血液凝固疾病,林佩瑾,選項D不包含在內，Virchow's triad（靜脈血栓形成三大機轉）包含血流滯留（stasis）、血管內皮損傷與高凝血狀態，不包含血小板低下。
+40,Which statement about lymphoma is false?,Could be divided into Hodgkin and non-Hodgkin lymphoma,Non-Hodgkin lymphoma is more common in children,Non-Hodgkin lymphoma could be divided into B-cell and T/NK cell types,Hodgkin lymphoma has better outcomes than Non-Hodgkin lymphoma,B,non-hodgkin lymphoma 較常見於成人(adult),惡性淋巴瘤及多發性骨髓瘤,蕭惠樺,選項B錯誤，非何杰金氏淋巴瘤（NHL）較常見於成人（尤其是中老年人），且隨年齡增加發生率上升。
+41,Which factor is not in the IPI score?,Age,stage,Beta-2 microglobulin,extranodal involvement,C,,惡性淋巴瘤及多發性骨髓瘤,蕭惠樺,選項C不包含在內，國際預後指數（IPI score）包含年齡、LDH、體能狀態（ECOG）、Ann Arbor 分期與結外侵犯處數目，不包含 β2-microglobulin。
+42,Which drug is not commonly used in the treatment of multiple myeloma?,steroid,proteasome inhibitor,immunomodulatory agent,BCL-2 inhibitor,D,"MM的治療使用PI(BTZ、Velcade)+免疫抑制劑(thalidomide、pomalidomide、
+lenalidomide)+類固醇，近期可加上單株抗體(Daratumumab、Elotuzumab)",惡性淋巴瘤及多發性骨髓瘤,蕭惠樺,選項D不常使用，多發性骨髓瘤（MM）常規核心用藥包含類固醇、蛋白酶體抑制劑（PI）、免疫調節劑（IMiDs）與抗 CD38 單株抗體；BCL-2 抑制劑（如 venetoclax）並非一般常規第一線用藥。
+43,Which statement about immediate hemolytic transfusion reaction is wrong?,Most of the reaction is from ABO-mismatch,Could not be prevented,"Need to be monitored, and survey",Could be mortality,B,"IHTR最常因輸血時輸錯ABO血型造成，且大多是人為疏失導致，因此輸血時要做好
+三讀五對流程來預防",輸血醫學,蕭惠樺,選項B錯誤，急性溶血性輸血反應（IHTR）最常見原因為人為錯輸 ABO 不合血品，透過嚴格落實三讀五對等核對流程是「可以預防」的。
+44,Which type of blood component is the most common of bacterial contamination?,Platelet,pRBC,FFP (fresh frozen plasma),FP(frozen plasma),A,所有血品中，血小板特別容易發生細菌性汙染，因為血小板保存在室溫(20-24°C),輸血醫學,蕭惠樺,選項A正確，血小板必須儲存在室溫（20–24°C）下持續震盪以維持功能，因此是所有血品中最容易發生細菌污染的一種。
+45,Which statement about transfusion is wrong?,Component transfusion is preferred,Should be monitored closely,Could be used as a nutrition supply,Should be informed of the benefits and the risks,C,很基礎的內容，營養供應不會用輸血的方式進行,輸血醫學,蕭惠樺,選項C錯誤，現代輸血原則強調成分輸血與知情同意，血液製劑絕不作為營養補充用途。
+46,A 62-year-old man presents with fatigue and recurrent oral ulcers. Which additional history finding would most strongly suggest neutropenia rather than anemia?,Shortness of breath on exertion,Reduced exercise tolerance,Recurrent skin and mucosal infections,Lightheadedness when standing,C,"Symptoms of neutropenia- mouth ulcers, skin infections, other recurrent infections",臨床技能：病史問診及理學檢查,王慧晶,選項C正確，反覆口腔潰瘍與反覆皮膚、黏膜細菌感染是嗜中性球低下（neutropenia）的典型警訊；活動喘、運動耐受力下降與頭暈則較偏向貧血表現。
+47,"During physical examination, which of the following findings is most characteristic of a platelet disorder rather than a coagulation factor deficiency?",Deep dissecting hematomas,Hemarthrosis,Petechiae on dependent areas,Delayed bleeding after surgery,C,,臨床技能：病史問診及理學檢查,王慧晶,選項C正確，血小板數量或功能異常典型表現為皮膚黏膜出血與紫斑／瘀點（petechiae），而深部血腫、關節出血（hemarthrosis）及延遲性出血則偏向凝血因子缺乏。
+48,A patient receiving chemotherapy presents with an absolute neutrophil count (ANC) of 400/µL and an oral temperature of 38.4°C. The patient appears clinically stable without localizing signs of infection. What is the most appropriate immediate next step?,Obtain imaging studies before treatment,Observe closely and repeat the temperature measurement,Administer broad-spectrum intravenous antibiotics within 1 hour,Start oral antibiotics and discharge home,C,"在嗜中性球低下的狀態下，患者的免疫功能脆弱，細菌感染可能在短短數小時內演變
+成敗血症，嚴重時可能導至死亡。因此，根據 NCCN 指引，一旦診斷為 febrile
+neutropenia，必須在1小時內給予經驗性廣ˇ效抗生素。",臨床技能：病史問診及理學檢查,王慧晶,選項C正確，化療後發燒合併 ANC < 500/µL 屬於嗜中性球低下發燒（febrile neutropenia）內科急症，指引建議於 1 小時內立即給予廣效性靜脈抗生素。
+49,Which color-capped tube is typically used for collecting a whole blood specimen for a Complete Blood Count (CBC)?,Blue cap (Sodium citrate).,Yellow cap (Clot activator).,Lime green cap (Lithium heparin).,Purple cap (EDTA).,D,,Clinical skills：血液及生化數值分析,陳昭儒,選項D正確，全血球計數（CBC）需使用含抗凝劑 EDTA 的紫頭管採檢，以防止血球凝集並保持細胞形態完整。
+50,What is the primary difference in composition between Serum and Plasma?,Serum contains more red blood cells than plasma.,"Plasma contains clotting factors, whereas serum does not.","Serum is used for coagulation tests, while plasma is not.",Plasma is obtained after blood has clotted.,B,,Clinical skills：血液及生化數值分析,陳昭儒,選項B正確，血漿（plasma）是加入抗凝劑後離心取得，仍保有凝血因子（如纖維蛋白原）；血清（serum）則是在血液凝固後取得，已消耗掉凝血因子。
+51,Which of the following parameters is primarily used to evaluate anemia?,White Blood Cell (WBC) count.,Platelet (PLT) count.,Hemoglobin (Hb).,Prothrombin Time (PT).,C,貧血主要是看Hb是否正常,Clinical skills：血液及生化數值分析,陳昭儒,"選項C正確，臨床上評估是否貧血最主要且直接的血液學指標為血紅素（Hemoglobin, Hb）濃度。"
+52,Which sample type is preferred for emergent/urgent biochemistry tests to shorten turnaround time?,Serum.,Plasma.,Whole blood.,Urine.,B,,Clinical skills：血液及生化數值分析,陳昭儒,選項B正確，緊急生化檢驗優先採用血漿（plasma，如綠頭肝素管），因無需等待血液自然凝固即可直接離心上機，能大幅縮短報告時間。
+53,Why is it crucial to adhere strictly to the 9:1 blood-to-anticoagulant ratio when collecting blood for coagulation tests?,To ensure there are enough red blood cells for a smear.,To prevent the blood from clotting before it reaches the lab.,To ensure the accuracy of the test results (avoiding false prolongation).,To allow the gel separator to work correctly.,C,"因為若血液成分太多，抗凝劑成分過少，會導致體外試驗更容易凝血；而若換成抗凝
+劑成分過多的話，則會延長凝血時間。",Clinical skills：血液及生化數值分析,陳昭儒,選項C正確，凝血檢測（藍頭管含檸檬酸鈉）需嚴格維持 9:1 的血與抗凝劑比例；抗凝劑相對過多會螯合過多鈣離子，造成檢驗結果偽性延長。
+54,"If a patient shows an isolated abnormal Prothrombin Time (PT) while the aPTT is normal, which clotting factor is most likely defective?",Factor VIII.,Factor IX.,Factor VII.,Factor XII.,C,"PT異常、aPTT正常，表示凝血的extrinsic pathway出問題，其中
+● factor XII (D), XI, IX (B), VIII (A) 屬於intrinsic pathway
+● factor VII (C) 屬於extrinsic pathway，故選C",Clinical skills：血液及生化數值分析,陳昭儒,選項C正確，單獨 PT 延長而 aPTT 正常代表外在路徑（extrinsic pathway）異常，唯一屬於外在路徑的凝血因子為 Factor VII。
+55,Which of the following is a superparamagnetic iron oxide nanoparticle？,Deferoxamine,Ferumoxytol,Ferric carboxymaltose,Ferrous sulfate,B,,貧血藥物,葉竹來,選項B正確，Ferumoxytol 是一種超順磁性氧化鐵奈米微粒（SPION），臨床用於治療慢性腎臟病相關之缺鐵性貧血，也可用作 MRI 顯影劑。
+56,"Which of the following is a pioneering ""peptibody"" (peptide-antibody fusion protein) used to treat low platelets (thrombocytopenia)？",Avatrombopag,Eltrombopag,Fostamatinib,Romiplostim,D,,貧血藥物,葉竹來,選項D正確，Romiplostim 是一種將血小板生成素受體結合肽與抗體 Fc 片段融合的「胜肽抗體（peptibody）」，用於治療慢性 ITP 等血小板低下症。
+57,Which of the following can bind HbS and reduce sickling in Sickle Cell Disease?,Dabigatran,Eltrombopag,Hydroxyurea,Voxelotor,D,,貧血藥物,葉竹來,選項D正確，Voxelotor 能可逆性結合於 HbS 上並穩定其氧合構型，抑制血紅素聚合與紅血球鐮刀化。
+58,Which of the following belong to oral direct Factor Xa inhibitors?,Apixaban,Dalteparin,Fondaparinux,Dipyridamole,A,"Dalteparin → 經 antithrombin「間接」抑制 Xa，且為皮下注射
+Fondaparinux → 也是透過 antithrombin「間接」抑制 Xa，皮下注射
+Dipyridamole → 抗血小板藥，與 Factor Xa 無關",凝血疾病治療藥物,葉竹來,選項A正確，Apixaban 屬於口服直接凝血因子 Xa 抑制劑；Dalteparin 與 Fondaparinux 均透過 antithrombin 間接抑制 Xa 並採注射給藥，Dipyridamole 為抗血小板藥物。
+59,Which drug's mechanism of action binds to dabigatran and reverses the anticoagulant effect?,Abciximab,Andexanet alfa,Idarucizumab,Emicizumab,C,"(C) 正確，Idarucizumab 是 Dabigatran（⼝服直接凝⾎酶抑制劑）的專⼀反轉劑，通過
+與 Dabigatran 結合來反轉其抗凝⾎作⽤。",凝血疾病治療藥物,葉竹來,選項C正確，Idarucizumab 是針對口服直接凝血酶抑制劑 Dabigatran 的專一性單株抗體反轉劑。
+60,Which of the following belongs to the Direct Thrombin Inhibitors？ It is more suitable for managing thromboembolic disorders in patients with severe renal insufficiency.,Argatroban,Lepirudin,Heparin,Warfarin,A,"只有ＡＢ為direct thrombin inhibitor, 但lepirudin由腎臟排出在腎功能不全的病患會累
+積。",凝血疾病治療藥物,葉竹來,選項A正確，Argatroban 與 Lepirudin 皆為直接凝血酶抑制劑（DTI），其中 Argatroban 主要經由肝臟代謝，因此特別適用於合併嚴重腎功能不全的患者。
+61,Which of the following can affect the bacteria in the intestinal tract and then increase the prothrombin time of warfarin？,Barbiturates,Cephalosporins,Cholestyramine,Rifampin,B,"根據 ppt p. 28 ，Barbiturates、Cholestyramine 與 Rifampin 皆屬於會使「凝血酶原時
+間（PT）縮短」（減弱 Warfarin 藥效）。其中 Barbiturates 與 Rifampin 是透過誘導肝臟
+代謝酵素，加速 Warfarin 的清除速率 ；而 Cholestyramine 則是經由減少藥物在腸道
+的吸收來降低效果 。相對地，Cephalosporins（特別是第三代）則會使「凝血酶原時間（
+PT）增加」 。其機制在於這類抗生素會消除腸道內負責製造維生素 K 的細菌，且會直
+接抑制維生素 K 環氧化物還原酶，從而顯著增強 Warfarin 的抗凝血作用 。",凝血疾病治療藥物,葉竹來,選項B正確，Cephalosporins（特別是特定幾代）會抑制腸道產生維生素 K 的菌叢並干擾維生素 K 循環，因而增強 Warfarin 抗凝血作用並延長 PT；其餘選項皆會減弱 Warfarin 效果。
+62,Using Humate-P can increase the concentration of which coagulation factor in the blood? It’s indicated for treatment and prevention of bleeding in adults with hemophilia A f mild hemophilia A.,Factor II,Factor VII,Factor VIII,Factor X,C,"Humate-P 為 factor VIII concentrate, 而也可從血友病A型推論其為缺乏factor VIII",凝血疾病治療藥物,葉竹來,選項C正確，Humate-P 含有濃縮的 Factor VIII 與 vWF，主要用於治療 A 型血友病與類血友病（vWD）。
+63,Which of the following is a platelet protease receptor 1 (PAR1) antagonist?,Dabigatran,Vonicog alfa,Vorapaxar,Voxelotor,C,"Dabigatran 為Oral Direct Thrombin Inhibitors口服型直接凝血酶抑制劑，出血時的解
+毒劑：Idarucizumab
+Vonicog alfa: a recombinant von Willebrand factor(vWF) product
+Vorapaxar：是 thrombin 受體的抑制劑，作用在thrombin 上的 PAR1，阻斷 thrombin
+誘導的血小板凝集作用。
+補充自網路：Voxelotor (沃塞洛托)，商品名 Oxbryta，是一種治療鐮刀型紅血球疾病（
+SCD）的口服藥物，能結合血紅素，抑制其聚合（變形），從而減少紅血球變形，提高血
+紅素水平，改善疾病症狀。
+輝瑞於 2024 年 9 月 25 日自願從全球市場撤回所有批次的 Oxbryta（voxelotor）。",凝血疾病治療藥物,葉竹來,選項C正確，Vorapaxar 是選擇性血小板蛋白酶活化受體-1（PAR-1）拮抗劑，可阻斷凝血酶誘發的血小板活化與凝集。
+64,Which of the following malignant lymphomas usually accounts for only a small portion of all cells in a tissue section?,Diffuse large B-cell lymphoma,Anaplastic large cell lymphoma,Hodgkin lymphoma,Burkitt lymphoma,C,RS cell 大概整個腫瘤只佔1-5%,血液病理學(II) (白血球及淋巴結疾病),吳俊杰,選項C正確，何杰金氏淋巴瘤（HL）的腫瘤細胞（Reed-Sternberg cells）通常只佔整體病灶細胞的極少數（約 1–5%），背景多為反應性發炎細胞。
+65,Which condition is most commonly associated with thymic follicular hyperplasia?,Rheumatoid arthritis,Myasthenia gravis,Graves disease,Scleroderma,B,,血液病理學(II) (白血球及淋巴結疾病),吳俊杰,選項B正確，胸腺濾泡性增生（thymic follicular hyperplasia）最常與重症肌無力（myasthenia gravis）相關。
+66,"Regarding chronic lymphocytic leukemia, which of the following statements is correct?",It is a malignant tumor of T-lymphocytes,It is common in children and young adults under 20 years old,"Typical tumor cells express CD20, CD5, and CD23","Most tumors have BCL2 gene translocation, leading to BCL2 overexpression",C,CLL: CD5(+)及CD23(+)為老師上課口述補充,血液病理學(II) (白血球及淋巴結疾病),吳俊杰,選項C正確，慢性淋巴球性白血病（CLL）屬於成熟 B 細胞腫瘤，多見於中老年人，典型免疫表型同時表現 CD20、CD5 與 CD23。
+67,"Regarding Hodgkin lymphoma, which of the following statements is correct?","Overall, the treatment effect and survival rate are lower than non-Hodgkin lymphoma",Most cases occur in organs outside the lymph nodes,"In typical tumors, the tumor cells account for only a small portion of all cells",Pathological subtypes have a greater impact on survival rate than clinical staging,C,"(A)不同亞型的治療效果與預後都不一樣
+(B)HL出現在淋巴結為主，NHL才會好發在淋巴結外
+(C)正確
+(D)不同病理分型會有不同治療效果，但lympnoma的預後評估是以臨床分期做計算，
+IPI score",血液病理學(II) (白血球及淋巴結疾病),吳俊杰,選項C正確，典型何杰金氏淋巴瘤的腫瘤細胞僅佔少數；HL 通常預後較佳且好發於淋巴結內，預後評估主要依據臨床分期。
+68,Which of the following is the most common malignant lymphoma in adults?,Diffuse large B-cell lymphoma,"Peripheral T-cell lymphoma, unspecified",Anaplastic large cell lymphoma,Mantle cell lymphoma,A,"成人最常見的惡性淋巴瘤為瀰漫性大 B 細胞淋巴瘤（Diffuse large B-cell lymphoma，
+DLBCL），約佔所有非何杰金氏淋巴瘤的 30～40%。
+(A) Diffuse large B-cell lymphoma（對）
+此為成人最常見的惡性淋巴瘤，屬於高惡度非何杰金氏淋巴瘤，臨床進展快速，但對
+治療反應相對良好。
+(B) Peripheral T-cell lymphoma, unspecified（錯）
+屬於少見的 T 細胞淋巴瘤，發生率明顯低於 B 細胞淋巴瘤。
+(C) Anaplastic large cell lymphoma（錯）
+屬於較少見的淋巴瘤，好發於年輕族群，成人中並非最常見。
+(D) Mantle cell lymphoma（錯）
+為罕見至中度常見的 B 細胞淋巴瘤，盛行率遠低於瀰漫性大 B 細胞淋巴瘤。
+結論：成人最常見的惡性淋巴瘤為 Diffuse large B-cell lymphoma。",血液病理學(II) (白血球及淋巴結疾病),吳俊杰,選項A正確，瀰漫性大 B 細胞淋巴瘤（DLBCL）是成人最常見的惡性淋巴瘤（高惡度 NHL）。
+69,Which of the following hematological malignancies is commonly characterized by the presence of proteinuria?,Mantle cell lymphoma,Follicular lymphoma,Multiple myeloma,Nodular sclerosis Hodgkin lymphoma,C,"由上面2張multiple myeloma(MM)的圖可知血液可能會出現Ig(A(其次), D, E, G(最
+多), M),FLC(κ, λ ; LC: light chain)上升 ; 尿液則可能會FLC(κ, λ)上升，所以會造成蛋
+白尿
+(A)(B)雖然都是mature B cell，但是還沒變成plasma cell，還不會分泌抗體
+(D)不是B cell，特徵不是蛋白尿",血液病理學(II) (白血球及淋巴結疾病),吳俊杰,選項C正確，多發性骨髓瘤（multiple myeloma）為惡性漿細胞增生並大量分泌單株免疫球蛋白與游離輕鏈（Bence-Jones protein），常導致蛋白尿與腎損傷。
+70,"Regarding the description of lymphoma, which of the following statements is incorrect?",Most Reed-Sternberg cells of Hodgkin’s lymphoma (HL) have CD15(+) and CD30(+) cell markers,Reed-Sternberg cells in the nodular lymphocyte predominance type of HL are of B-cell origin,Anaplastic large cell lymphoma is mostly a B-cell lymphoma,Hairy cell leukemia cells are a type of B-cell leukemia,C,Anaplastic large cell lymphoma 大多來自T-cell。,血液病理學(II) (白血球及淋巴結疾病),吳俊杰,選項C不正確，間變性大細胞淋巴瘤（ALCL）絕大多數屬於 T 細胞或 null-cell 來源的淋巴瘤，而非 B 細胞淋巴瘤。
+71,Which of the following pairings of special cells and diseases is incorrect?,Pseudo-Pelger-Huet cell—Chronic lymphocytic leukemia/small lymphocytic lymphoma,Hallmark cell—Anaplastic large cell lymphoma,Mott cell—Multiple myeloma,Reed-Sternberg cell—Hodgkin lymphoma,A,Pseudo-Pelger-Huet cell 出現在myelodysplastic syndromes (MDS),血液病理學(II) (白血球及淋巴結疾病),吳俊杰,選項A不正確，Pseudo-Pelger-Huët 細胞（雙葉核嗜中性球）典型出現於骨髓分化不良症候群（MDS），而非 CLL/SLL。
+72,"Regarding lymphoma/leukemia and their related genes, which of the following is the most incorrect?","When t(15;17) appears in acute myeloid leukemia, the prognosis is most favorable.",Mantle cell lymphoma – Cyclin D1,Chronic myelogenous leukemia – MYC,Follicular lymphoma – BCL2,C,"(C)為明顯錯誤，CML的特徵為t(9;22)染色體轉位，MYC基因通常與Burkitt lymphoma
+相關，特徵是 t(8;14)染色體轉位
+(A)正確，t(15;17)在AML中預後最好，又稱APL(M3)
+(B)正確，Mantle cell lymphoma的特徵是t(11;14)轉位-CCND1(Cyclin D1)基因
+(D)正確，Follicular lymphoma 的特徵是 t(14;18)轉位-BCL2基因",血液病理學(II) (白血球及淋巴結疾病),吳俊杰,選項C最不正確，慢性骨髓性白血病（CML）的特徵為 t(9;22) BCR-ABL 轉位，而非 MYC 基因（MYC 轉位 t(8;14) 是 Burkitt lymphoma 的特徵）。
+73,"An 18-year-old male presents with right-sided cervical lymphadenopathy. A lymph node biopsy reveals the histological features shown in Figure 1. Immunohistochemical (IHC) staining shows that these cells express CD15 and CD30, but are negative for CD20 and CD3. Regarding the diagnosis, which of the following statements is incorrect?
+
+https://raw.githubusercontent.com/jimmy0922236561-cmd/my-quiz-website/main/quize_image/Block11_113_Mid_73.jpg",The most common subtype is nodular sclerosis.,Lacunar cells are most frequently found in the nodular sclerosis subtype.,The disease may be associated with the Epstein-Barr virus.,This diagnosis is most likely the lymphocyte predominant subtype.,D,"這題考的是 何杰金氏淋巴瘤 (Hodgkin Lymphoma, HL) 的病理特徵與分類。根據題
+目描述，18歲男性、頸部淋巴結病變、免疫組化（IHC）染色呈現 CD15(+)、CD30(+)，
+且 CD20(-)、CD3(-)，這符合「典型何杰金氏淋巴瘤 (Classic HL)」的表現 。
+(A) 正確。根據 ppt p55，在所有的何杰金氏淋巴瘤亞型中，「結節硬化型 (Nodular
+sclerosis)」是最常見的一型，常見於青少年與年輕成年人，且男女性發生機率相當 。
+(B) 正確。根據 ppt p55，Lacunar cells 是結節硬化型 HL 的特徵性細胞變異，在組織
+處理過程中，其胞漿會收縮，使細胞核看起來像是位於一個空的陷窩（lacuna）中 。
+(C) 正確。根據 ppt p55，許多典型何杰金氏淋巴瘤亞型（如混合細胞型 Mixed
+cellularity, 約 70%）與 EB 病毒 (EBV) 感染高度相關 。
+(D) 錯誤。「結節性淋巴球為主型 (Nodular lymphocyte predominant, NLPHL)」的腫瘤
+細胞（Popcorn cells）之 IHC 表現通常為 CD20(+)，且 CD15(-)、CD30(-)，這與題目描
+述完全相反 。",血液病理學(II) (白血球及淋巴結疾病),吳俊杰,選項D錯誤，年輕男性頸部淋巴結腫大、切片見具陷窩的裂隙細胞（lacunar cells）且 CD15(+)/CD30(+)/CD20(-)/CD3(-) 符合典型何杰金氏淋巴瘤（特別是結節硬化型）；淋巴球為主型（NLPHL）應為 CD20(+)、CD15(-)、CD30(-)。
+74,"A 2-year-old boy presented with abdominal pain. Physical examination and imaging revealed a tumor at the ileocecal junction. Following surgical resection, the histopathological examination of the tumor is shown in Figure 2. The immunophenotype of the tumor cells is CD20(+) and CD3(-). Which of the following markers is also most likely to be expressed by these tumor cells?
+
+https://raw.githubusercontent.com/jimmy0922236561-cmd/my-quiz-website/main/quize_image/Block11_113_Mid_74.jpg",CD10,TdT,Bcl-2,CD23,A,"此題關鍵為年紀小、腫瘤在leocecal junction (老師口述)、Starry sky pattern、
+CD20(+)，都是Burkitt lymphoma重要的判斷依據。
+(A)CD10是germinal center origin的cell marker，和Bcl-6一樣 (老師口述強調的重
+點)。
+(B)TdT是immature lymphocyte的cell marker，通常和ALL有關。
+(C)Bcl-2是Follicular lymphoma重要的cell marker，在Burkitt lymphoma中通常是
+negative。
+(D)CD23常發生在CLL以及SLL (此段為老師口述)，而CD23在mantle cell lymphoma
+表現negative，因此常用來鑑別診斷Mantle cell lymphoma。",血液病理學(II) (白血球及淋巴結疾病),吳俊杰,選項A正確，幼兒迴盲部腫塊、切片呈現典型「星空樣（starry-sky）」形態且 CD20(+)/CD3(-) 為 Burkitt lymphoma 表現，其源自生發中心 B 細胞，故典型表現 CD10 與 Bcl-6（TdT 與 Bcl-2 通常為陰性）。
+75,"A 65-year-old male presented with generalized lymphadenopathy. A lymph node biopsy reveals the histological features shown in Figure 3. Immunohistochemical staining shows that these large lymphoid cells express CD20 but not CD3. Which of the following statements regarding this diagnosis is incorrect?
+
+https://raw.githubusercontent.com/jimmy0922236561-cmd/my-quiz-website/main/quize_image/Block11_113_Mid_75.jpg","Lymphoma cells reveal large, vesicular nuclei and prominent nucleoli.",Lymphoma cells may show TdT (Terminal deoxynucleotidyl transferase) positivity.,Lymphoma cells may infiltrate into the extracapsular adipose tissue.,Lymphoma cells are typically four to five times the size of small lymphocytes.,B,"TdT (末端脫氧核苷酸轉移酶) 是一種特殊的 DNA 聚合酶，主要表現於 不成熟
+(immature) 的前驅淋巴細胞（淋巴母細胞）。
+● TdT 陽性： 是 淋巴母細胞淋巴瘤 (Lymphoblastic Lymphoma) 或 急性淋巴
+性白血病 (ALL) 的標誌性標記。
+● TdT 陰性： DLBCL 是源自 成熟 (mature) B細胞（生發中心或生發中心後）的
+腫瘤。因此，這些細胞通常 不會 表現 TdT。",血液病理學實驗,吳俊杰,選項B錯誤，老年全身性淋巴結腫大且組織切片見大型泡狀核、顯著核仁之 CD20(+) B 細胞符合瀰漫性大 B 細胞淋巴瘤（DLBCL）；DLBCL 源自成熟 B 細胞，故不會表現代表未成熟淋巴母細胞的 TdT。
+76,"Mr. Wang, a patient with metastatic lung cancer, develops a diffuse papulopustular skin rash over his face and scalp shortly after starting a new oral targeted anticancer drug. Which of the following drug/target pairs is the most likely cause of this adverse effect?",Imatinib / BCR-ABL,Erlotinib / EGFR,Vemurafenib / EGFR,Midostaurin / FLT3,B,,癌症標靶及免疫和細胞療法用藥,卓士峯,選項B正確，口服 EGFR 酪胺酸激酶抑制劑（如 Erlotinib）常見的劑量相關副作用為臉部及頭皮痤瘡樣丘疹膿皰疹（papulopustular rash）。
+77,Which of the following statements about anti-angiogenesis therapy in cancer treatment is FALSE?,Bevacizumab specifically targets VEGF.,It would remodel vascular structures at tumor sites by normalizing the vasculature.,It induces significant bone marrow suppression and hypotension,It can synergize with chemotherapy by improving drug delivery.,C,,癌症標靶及免疫和細胞療法用藥,卓士峯,選項C錯誤，抗血管新生藥物（如 Bevacizumab，標靶 VEGF）常見副作用為高血壓、蛋白尿、出血與血栓風險，而非嚴重骨髓抑制或低血壓。
+78,A 68-year-old male presented to the hematology clinic due to enlarged neck lymph nodes. The pathology of the lymph node biopsy revealed malignant lymphoma. Which of the following descriptions is correct?,Rituximab induces disruption of DNA replication in lymphoma cells,CD19 is an ideal therapeutic target for T-cell lymphoma,"If CD20+, combined rituximab and chemotherapy would improve the response rate.",All of the above are incorrect.,C,"(A) 錯誤： Rituximab 的作用並非直接破壞 DNA，而是透過 ADCC (抗體依賴性細胞
+毒殺)、CDC (補體媒介細胞毒殺) 及誘導細胞凋亡。破壞 DNA 通常是烷化劑（如
+Cyclophosphamide）或抗代謝藥物的作用。
+(B) 錯誤： CD19 是 B 細胞 的標記，而非 T 細胞。T 細胞淋巴瘤常見的標記為 CD3、
+CD5、CD7 等。",癌症標靶及免疫和細胞療法用藥,卓士峯,選項C正確，Rituximab 標靶 B 細胞表面的 CD20，透過 ADCC、CDC 及誘導凋亡殺傷腫瘤細胞，與化療併用可顯著提升 CD20(+) B 細胞淋巴瘤之療效。
+79,Which of the following drug/target pairings is correct?,Rituximab / CD19,Imatinib / BCR-ABL,Bevacizumab / EGFR,Midostaurin / BCL-2,B,"(A) Rituximab / CD20
+(B) Imatinib / BCR-ABL 正確
+(C) Bevacizumab / VEGF
+(D) Midostaurin / FLT3",癌症標靶及免疫和細胞療法用藥,卓士峯,選項B正確，Imatinib 標靶 BCR-ABL；Rituximab 標靶 CD20，Bevacizumab 標靶 VEGF，Midostaurin 標靶 FLT3。
+80,"A 64-year-old male is diagnosed with advanced hepatocellular carcinoma. The medical oncologist suggests drug 1: anti-PDL1, combined with drug 2: anti-VEGF. Which of the following is correct?",Drug 1: nivolumab; Drug 2: cetuximab,Drug 1: ipilimumab; Drug 2: cetuximab,Drug 1: ipilimumab; Drug 2: sunitinib,Drug 1: atezolizumab; Drug 2: bevacizumab,D,"考古題：
+解題：
+整理：
+Anti-PDL1 ： Atezolizumab, Duravalumab, Avelumab
+Anti-VEGF：Bevacizumab, Ramucirumab
+抗血管新生成藥物： -nib 小分子抑制藥物(SMI) ; -mab 大分子單株抗體(MAb)
+A) Drug 1 (nivolumab): anti-PDL1 ; Drug 2 (cetuximab) : EGFR inhibitor
+B) Drug 1 (ipilimumab) : CTLA-4 inhibitor ; Drug 2 (cetuximab) : EGFR inhibitor
+C) Drug 1 (ipilimumab): CTLA-4 inhibitor ; Drug 2 (sunitinib) : anti-VEGF
+D) 正確答案
+老師上課講義：",癌症標靶及免疫和細胞療法用藥,卓士峯,選項D正確，晚期肝細胞癌（HCC）標準免疫合併標靶療法為 Atezolizumab（anti-PD-L1）併用 Bevacizumab（anti-VEGF）。
+81,"(Referring to the above question) What is the relatively common side effect to be aware of during the treatment, except for?",Persistent hypertension despite antihypertensive therapy.,Frequent diarrhea and abdominal pain,Hypoglycemia with no clear explanation.,New-onset diffuse skin rash.,C,"(A)
+(B)(D)免疫檢查點抑制劑 (ICIs)副作用常見肝炎 ,肺炎 ,腎炎, 紅疹, 腹瀉, 甲狀腺問題",癌症標靶及免疫和細胞療法用藥,卓士峯,選項C為例外，Atezolizumab + Bevacizumab 治療常見高血壓（來自 anti-VEGF）及腹瀉、皮膚紅疹等免疫相關不良反應（irAEs），無明顯原因的低血糖並非常見特徵。
+82,"Regarding cancer cell therapy, which of the following is correct?",CIK cell therapy is now a standard first-line treatment with high response rates for most solid tumors.,Blinatumomab uses a BiTE mechanism to direct the immune system against cancerous T-cells in T cell lymphoma.,CAR-T cell therapy genetically modifies a patient's T-cells to recognize and attack cancer cells and has proven highly effective for specific hematological malignancies.,Allogeneic stem cell transplantation works primarily by replacing a patient's depleted cells and does not involve an immune-mediated anti-cancer effect.,C,"(A)CIK cell therapy is now a standard first-line treatment with high response rates
+for most hematologic malignancies
+細胞治療對於血液腫瘤效果較好 (但老師上課好像沒特別說)
+(B)Blinatumomab uses a BiTE mechanism to direct the immune system against
+cancerous T-cells in B cell lymphoma
+(BiTE 抓住毒殺型T細胞和有CD19的B淋巴瘤)
+(D)來自網路 Allogeneic Stem Cell Transplantation: This statement is incorrect
+because it ignores the Graft-versus-Tumor (GvT) effect. While the transplant does
+replace depleted blood-forming cells, the primary therapeutic benefit in many
+cancers is actually the immune-mediated effect where the donor's immune cells
+recognize and attack the patient's remaining cancer cells.",癌症標靶及免疫和細胞療法用藥,卓士峯,選項C正確，CAR-T 細胞療法藉由基因改造病人自身 T 細胞辨識特定腫瘤抗原（如 CD19），在特定血液惡性腫瘤中展現極高療效；Blinatumomab 則是針對 CD19(+) B 細胞腫瘤的 BiTE 藥物，異體移植則仰賴 GvT 免疫效應。
+83,Which of the following statements regarding cancer cell therapy is most accurate?,The success of cell therapy in solid tumors is comparable to that observed in hematologic malignancies.,Precise selection of tumor-specific antigens is essential for reducing off-target effects and can improve treatment outcomes.,"With the development of CAR-T and other cell therapies, the use of allogeneic stem cell transplantation has markedly decreased in the treatment of hematologic cancers.",Advances in cell therapy have demonstrated uniformly high efficacy across all cancer types.,B,"(A) The success of cell therapy in hematologic malignancies is comparable to that
+observed in solid tumors.
+(C)異體幹細胞移植還是很主流，因為細胞治療目前能應用的範圍還沒有很廣，而且
+價錢昂貴
+(D)講超多次 “細胞治療在血腫的效果好，但在固態腫瘤效果平平”",癌症標靶及免疫和細胞療法用藥,卓士峯,選項B最準確，精準篩選腫瘤專一性抗原可減少 on-target/off-tumor 毒性並提升細胞治療安全性與療效；目前細胞治療在血液腫瘤療效明顯優於固態腫瘤，且異體幹細胞移植仍具重要臨床地位。
+84,Which of the following drug–target pairings is correct?,Lapatinib / HER-2 and EGFR,Elotuzumab / BCL-2,Daratumumab / CD19,Durvalumab / PD-1,A,"(B) Elotuzumab 的 target 為 CS1
+(C) Daratumumab 的 target 為 CD38
+(D) Durvalumab 的 target 為 PD-L1",癌症標靶及免疫和細胞療法用藥,卓士峯,選項A正確，Lapatinib 為同時抑制 HER-2 與 EGFR 的雙重酪胺酸激酶抑制劑；Elotuzumab 標靶 CS1 (SLAMF7)，Daratumumab 標靶 CD38，Durvalumab 標靶 PD-L1。
