@@ -688,6 +688,66 @@
 
         .lobby-btn:hover { transform: translateY(-2px); }
 
+        /* 暫存恢復提示列與清空紀錄 Modal */
+        .draft-banner {
+            background: var(--notice-bg);
+            border: 1px solid var(--notice-border);
+            color: var(--notice-text);
+            border-radius: 12px;
+            padding: 10px 14px;
+            margin-bottom: 14px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 10px;
+            flex-wrap: wrap;
+            font-size: 0.9rem;
+        }
+
+        .modal-overlay {
+            position: fixed;
+            inset: 0;
+            background: rgba(15, 23, 42, 0.55);
+            backdrop-filter: blur(3px);
+            z-index: 20001;
+            display: none;
+            align-items: center;
+            justify-content: center;
+            padding: 16px;
+        }
+
+        .modal-overlay.open { display: flex; }
+
+        .modal-card {
+            background: var(--surface);
+            color: var(--text);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            padding: 22px;
+            width: 100%;
+            max-width: 440px;
+            box-shadow: var(--shadow-md);
+        }
+
+        .modal-action-btn {
+            width: 100%;
+            padding: 11px 14px;
+            border-radius: 10px;
+            border: 1.5px solid var(--border);
+            background: var(--surface-alt);
+            color: var(--text);
+            font-weight: 700;
+            font-size: 0.92rem;
+            cursor: pointer;
+            text-align: left;
+            transition: border-color 0.15s, transform 0.12s;
+        }
+
+        .modal-action-btn:hover {
+            border-color: var(--primary);
+            transform: translateY(-1px);
+        }
+
         @media (max-width: 640px) {
             body { padding: 12px 10px 70px; font-size: 16px; }
             .question-card { padding: 16px; }
@@ -711,6 +771,9 @@
                 </button>
                 <button class="pill-btn" id="btn-open-bookmarks" onclick="openBookmarkQuiz()">
                     ⭐ 收藏 <span class="pill-badge" id="bookmark-count-badge">0</span>
+                </button>
+                <button class="pill-btn" id="btn-open-clear-modal" onclick="openClearRecordsModal()" style="border-color: var(--wrong-border); color: var(--wrong-text);">
+                    🧹 清空紀錄
                 </button>
                 <button class="pill-btn" id="btn-theme-toggle" onclick="toggleTheme()">🌙 深色</button>
             </div>
@@ -805,8 +868,15 @@
                     <button class="pill-btn" style="padding: 5px 11px; font-size: 0.82rem;" onclick="shuffleCurrentQuestions()">🔀 打亂題序</button>
                     <button class="pill-btn" style="padding: 5px 11px; font-size: 0.82rem;" onclick="sampleCurrentQuestions(20)">🎲 抽 20 題</button>
                     <button class="pill-btn" style="padding: 5px 11px; font-size: 0.82rem;" onclick="sampleCurrentQuestions(0)">📋 全部題目</button>
+                    <button class="pill-btn" style="padding: 5px 11px; font-size: 0.82rem; border-color: var(--wrong-border); color: var(--wrong-text);" onclick="clearCurrentQuizAnswers()">🧹 清空作答</button>
                 </div>
             </div>
+        </div>
+
+        <!-- 暫存作答恢復提示列 -->
+        <div id="draft-restore-banner" class="draft-banner hidden">
+            <span id="draft-restore-text">💾 已載入上次暫存作答紀錄</span>
+            <button type="button" class="pill-btn" style="padding: 4px 12px; font-size: 0.82rem; border-color: var(--wrong-border); color: var(--wrong-text);" onclick="clearCurrentQuizAnswers(true)">🧹 清空重寫</button>
         </div>
 
         <!-- 篩選面板 -->
@@ -864,6 +934,7 @@
             <button id="btn-show-wrong-only" class="pill-btn" style="flex: 1; justify-content: center; border-color: var(--wrong-border); color: var(--wrong-text);">❌ 僅顯示錯題</button>
             <button id="btn-show-starred-only" class="pill-btn" style="flex: 1; justify-content: center; border-color: #f59e0b; color: #b45309;">⭐ 僅顯示收藏題</button>
             <button id="btn-retry-wrong" class="pill-btn" style="flex: 1; justify-content: center; background: var(--wrong-bg); border-color: var(--wrong-border); color: var(--wrong-text);">🔄 重練本次錯題</button>
+            <button id="btn-reset-quiz" class="pill-btn" style="flex: 1; justify-content: center;" onclick="clearCurrentQuizAnswers(true)">🧹 清空重寫這份</button>
         </div>
 
         <div id="questions-container"></div>
@@ -880,6 +951,31 @@
 <div id="image-lightbox" class="lightbox-overlay" onclick="closeLightbox(event)">
     <button class="lightbox-close" onclick="closeLightbox(event)" aria-label="關閉圖片">✕</button>
     <img id="lightbox-img" class="lightbox-img" src="" alt="放大圖片">
+</div>
+
+<!-- 🧹 清空作答紀錄管理 Modal -->
+<div id="clear-records-modal" class="modal-overlay" onclick="closeClearRecordsModal(event)">
+    <div class="modal-card" onclick="event.stopPropagation()">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px;">
+            <strong style="font-size: 1.08rem; color: var(--primary);">🧹 管理與清空作答紀錄</strong>
+            <button type="button" onclick="closeClearRecordsModal()" style="background: none; border: none; color: var(--text-muted); font-size: 1.3rem; cursor: pointer;">✕</button>
+        </div>
+        <p id="clear-records-summary" style="font-size: 0.88rem; color: var(--text-muted); margin: 0 0 14px;"></p>
+        <div style="display: flex; flex-direction: column; gap: 9px;">
+            <button type="button" class="modal-action-btn" onclick="clearAllDraftsOnly()">
+                🧹 僅清空各考卷作答暫存
+                <div style="font-size: 0.78rem; font-weight: 400; color: var(--text-muted); margin-top: 2px;">清除所有考卷先前選過的答案，保留錯題本與收藏</div>
+            </button>
+            <button type="button" class="modal-action-btn" style="border-color: var(--wrong-border);" onclick="clearDraftsAndWrongBank()">
+                🗑️ 清空作答暫存 ＋ 錯題本
+                <div style="font-size: 0.78rem; font-weight: 400; color: var(--text-muted); margin-top: 2px;">清空考卷紀錄與累積錯題，保留 ⭐ 收藏與 AI 設定</div>
+            </button>
+            <button type="button" class="modal-action-btn" style="background: var(--wrong-bg); border-color: var(--wrong-border); color: var(--wrong-text);" onclick="clearAllQuizData()">
+                ⚠️ 全部重置（作答暫存 ＋ 錯題本 ＋ 收藏）
+                <div style="font-size: 0.78rem; font-weight: 400; opacity: 0.88; margin-top: 2px;">還原為全新狀態（仍保留自訂 AI Prompt）</div>
+            </button>
+        </div>
+    </div>
 </div>
 
 <!-- 🤖 AI 助教懸浮按鈕與右側抽屜 -->
@@ -1169,6 +1265,65 @@ function loadDraftAnswers() {
 function clearDraftAnswers() {
     if (!currentSessionKey) return;
     localStorage.removeItem(`med_quiz_draft_${currentSessionKey}`);
+}
+
+function getAllDraftKeys() {
+    const keys = [];
+    for (let i = 0; i < localStorage.length; i++) {
+        const k = localStorage.key(i);
+        if (k && k.startsWith("med_quiz_draft_")) keys.push(k);
+    }
+    return keys;
+}
+
+function clearCurrentQuizAnswers(skipConfirm = false) {
+    const answeredCount = Object.keys(userAnswers).length;
+    if (!skipConfirm && (answeredCount > 0 || isSubmitted)) {
+        if (!confirm("確定要清空目前這份題目的作答紀錄並重新作答嗎？")) return;
+    }
+    clearDraftAnswers();
+    applyFilteredQuestions(true);
+    window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
+function openClearRecordsModal() {
+    const draftCount = getAllDraftKeys().length;
+    const wrongCount = Object.keys(getWrongBank()).length;
+    const bmCount = Object.keys(getBookmarks()).length;
+    document.getElementById("clear-records-summary").innerText =
+        `目前本機紀錄：${draftCount} 份考卷作答暫存 ｜ ${wrongCount} 題錯題本 ｜ ${bmCount} 題收藏`;
+    document.getElementById("clear-records-modal").classList.add("open");
+}
+
+function closeClearRecordsModal(e) {
+    if (e && e.target && e.target.id !== "clear-records-modal") return;
+    document.getElementById("clear-records-modal").classList.remove("open");
+}
+
+function clearAllDraftsOnly() {
+    const keys = getAllDraftKeys();
+    keys.forEach(k => localStorage.removeItem(k));
+    closeClearRecordsModal();
+    alert(`✅ 已清空 ${keys.length} 份考卷的作答暫存紀錄！`);
+}
+
+function clearDraftsAndWrongBank() {
+    if (!confirm("確定要清空所有作答暫存與錯題本嗎？")) return;
+    getAllDraftKeys().forEach(k => localStorage.removeItem(k));
+    localStorage.removeItem("med_quiz_wrong_bank");
+    updateUtilityBadges();
+    closeClearRecordsModal();
+    alert("✅ 已清空所有作答暫存紀錄與錯題本！");
+}
+
+function clearAllQuizData() {
+    if (!confirm("確定要清空所有作答暫存、錯題本與收藏題目嗎？此操作無法復原。")) return;
+    getAllDraftKeys().forEach(k => localStorage.removeItem(k));
+    localStorage.removeItem("med_quiz_wrong_bank");
+    localStorage.removeItem("med_quiz_bookmarks");
+    updateUtilityBadges();
+    closeClearRecordsModal();
+    alert("✅ 已全部重置完成！");
 }
 
 // ==========================================
@@ -1650,13 +1805,31 @@ function applyFilteredQuestions(skipDraftRestore = false) {
 }
 
 function restoreDraftSelections() {
+    const banner = document.getElementById("draft-restore-banner");
+    const bannerText = document.getElementById("draft-restore-text");
+    let restoredCount = 0;
+
     Object.entries(userAnswers).forEach(([qid, val]) => {
         const radio = document.querySelector(`input[name="ans_${qid}"][value="${val}"]`);
         if (radio) {
             radio.checked = true;
             radio.closest(".option-label")?.classList.add("selected");
+            restoredCount++;
+            if (practiceMode === "instant") {
+                const q = currentQuestions.find(item => String(item.id) === String(qid));
+                if (q) gradeSingleQuestion(q, false);
+            }
         }
     });
+
+    if (banner) {
+        if (restoredCount > 0) {
+            bannerText.innerText = `💾 已載入上次作答紀錄（${restoredCount} 題）`;
+            banner.classList.remove("hidden");
+        } else {
+            banner.classList.add("hidden");
+        }
+    }
 }
 
 // ==========================================
@@ -1991,6 +2164,7 @@ btnSubmitAll.addEventListener("click", () => {
     stopTimer();
     isSubmitted = true;
     clearDraftAnswers();
+    document.getElementById("draft-restore-banner")?.classList.add("hidden");
 
     let correctCount = 0;
     currentQuestions.forEach(q => {
@@ -2237,6 +2411,7 @@ function applyFormat(qId, type) {
 document.addEventListener("keydown", (e) => {
     if (e.key === "Escape") {
         closeLightbox();
+        closeClearRecordsModal();
         toggleAiDrawer(false);
         return;
     }
