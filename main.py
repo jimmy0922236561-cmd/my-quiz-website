@@ -188,6 +188,55 @@ async def get_questions(quiz_name: str, category: str = None):
         return [q for q in db_questions if q["category"] == category]
     return db_questions
 
+# 依課表上課先後自訂各 Block 科目排序（未列於清單的科目維持原順序/字典序排於後方）
+BLOCK_CATEGORY_ORDER = {
+    "Block11": [
+        # --- 期中考範圍 (2026-12-14 ~ 2026-12-24) ---
+        "血液生理學(I) (紅血球及白血球)",
+        "血液病理學(II) (白血球及淋巴結疾病)",
+        "血液生理學(II) (血小板、血型及輸血反應)",
+        "血液病理學(I) (紅血球及凝血疾病)",
+        "血液病理學實驗",
+        "紅血球疾病(II) (溶血性貧血)",
+        "貧血藥物",
+        "凝血疾病治療藥物",
+        "輸血醫學",
+        "惡性淋巴瘤及多發性骨髓瘤",
+        "紅血球疾病(I) (貧血概論、再生不良性貧血及營養性貧血)",
+        "癌症標靶及免疫和細胞療法用藥",
+        "白血球疾病(I) (白血球良性異常)",
+        "白血球疾病(III) (慢性白血病及慢性骨髓增生疾病)",
+        "造血幹細胞移植概論",
+        "Clinical skills：血液及生化數值分析",
+        "臨床技能：病史問診及理學檢查",
+        "血液凝固疾病",
+        # --- 期末考範圍 (2026-12-28 ~ 2027-01-07) ---
+        "腫瘤病理個論(I)",
+        "實驗室檢查要點：貧血疾病/凝血疾病/白血病",
+        "癌症流行病學",
+        "腫瘤診斷：影像診斷",
+        "腫瘤診斷：核子醫學於腫瘤診斷之應用",
+        "腫瘤病理個論(II)",
+        "癌化機轉",
+        "腫瘤治療學：抗癌藥理",
+        "腫瘤微環境",
+        "腫瘤分子病理學",
+        "腫瘤診斷：腫瘤臨床診斷學及外科處理",
+        "支持性療法：癌症復健",
+        "腫瘤治療學：癌症之放射治療",
+        "小兒腫瘤學",
+        "腫瘤治療學：癌症藥物之開發與臨床試驗",
+        "支持性療法：安寧照護",
+    ],
+}
+
+def _sort_categories_for_block(block_name: str, categories: list, fallback_sort: bool = False) -> list:
+    order = BLOCK_CATEGORY_ORDER.get(block_name)
+    if not order:
+        return sorted(categories) if fallback_sort else categories
+    rank = {cat: idx for idx, cat in enumerate(order)}
+    return sorted(categories, key=lambda c: (rank.get(c, len(order)), c if fallback_sort else 0))
+
 @app.get("/api/categories/{quiz_name}")
 def get_categories(quiz_name: str):
     db_questions = read_questions_from_specific_csv(quiz_name)
@@ -197,7 +246,8 @@ def get_categories(quiz_name: str):
     categories = list(dict.fromkeys(
         q["category"] for q in db_questions if q.get("category") and q["category"] != "未分類"
     ))
-    return categories
+    block_name = quiz_name.split("_")[0]
+    return _sort_categories_for_block(block_name, categories, fallback_sort=False)
 
 # -------------------------------------------------------------
 # 2. 跨年度專題特訓 API
@@ -222,7 +272,7 @@ def get_block_categories(block_name: str):
                 if cat and cat != "未分類":
                     categories.add(cat)
 
-    return sorted(list(categories))
+    return _sort_categories_for_block(block_name, list(categories), fallback_sort=True)
 
 @app.get("/api/block_questions/{block_name}")
 def get_block_questions(block_name: str, category: str = None):
