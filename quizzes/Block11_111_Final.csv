@@ -1,0 +1,245 @@
+﻿id,question,option_a,option_b,option_c,option_d,correct_answer,explanation,category,teacher,ai_explanation
+1,Which of the following statements is correct?,"There is a primary target or critical molecule, which when damaged,leads to cell death. DNA is the primary target for radiation killing of cell s. Double strand break can cause cell killing, mutation or carcinogenesi s.",Direct action has greatly to do with free radicals than indirect actio n.,"The range of energies of interest is from 1 keV to ~50MeV in radiol ogical physics. Within this range, the dominant event for therapeutic a pplications is Pair production.",The dominant event for diagnostic applications is Compton effect i n radiological physics.,A,"(A)敘述正確
+(B) Indirect action has to do with free radicals
+(C) Therapeutic effect comes from the ionized toxic substances created
+by X-ray photons, and has nothing to do with “pair production”.
+(D) Radiologic diagnosis includes CT, MRI, PET..ect, and none of them
+works mainly by “Compton’s effect”.",腫瘤治療學：癌症之放射治療,李欣樺,
+2,Which of the following statements is wrong?,"From a macro level, whether it's in surgery, or medical oncology or radiation oncology, there's been an evolution from aggressive, invasiv e, blunt treatment to highly targeted, minimally invasive, personalized t herapy.","SURGERY has moved from Open, to Laparoscopic and now Robotic assistance, with an attempt to Minimize impact, preserve function and shorten hospital stays.","Similarly, MEDICAL ONCOLOGY has seen a shift from Traditional, c ytotoxic, poorly tolerated chemo therapy to targeted immunotherapy,tailored to the expression of specific genes and proteins. Again, toward personalized medicine and away from a ""one size fits all""",This personalization or precision oncology trend does not impacte d RADIATION ONCOLOGY.,D,,腫瘤治療學：癌症之放射治療,李欣樺,
+3,Which of the following statements is incorrect?,"ICRT, intra-cavitary for cervical cancer is a kind of Brachytherapy",Radiation-induced dermatitis is most commonly seen in radiothera py for head and neck cancer.,Radioisotope 192Ir can be utilized in Brachytherapy.,S phase cells are more radio-sensitive than G2/M phase.,D,"(D)放射線主要作用在DNA上,所以當DNA越分散時(分裂時),被打到的機率
+相對大,所以影響程度比較大。",腫瘤治療學：癌症之放射治療,李欣樺,
+4,Which of the following is incorrect?,Palliative care is a comprehensive assessment and care approach fo r patients and their families facing life-threatening illnesses.,Palliative care is an interdisciplinary team care model.,Palliative care not only improves the quality of life for patients but al so can save medical expenses.,Palliative care aims to improve the patient's survival time.,D,老師上課強調是improves quality of life，不是improves survival 。,支持性療法：安寧照護,吳建誼,
+5,"Based on the research by scholar David Hui,which of the following is n ot an appropriate timing for referral to palliative care",When the patient has severe emotional symptoms.,When the patient expresses a desire to hasten death (Request for h astened death).,When the patient is initially diagnosed with cancer.,When the patient requests palliative care,C,"老師上課有強調這一張表格
+(C)選項，要符合表格中第10或11點才行",支持性療法：安寧照護,吳建誼,
+6,"In the context of interdisciplinary palliative care, which of the following healthcare personnel is relatively less likely to provide specialized assis tance related to palliative cre to patients or their families?",Hospital administrators,Volunteers,Chaplains,Case managers,A,"老師上課有強調這個會考,如圖所示,沒有醫院行政人員",支持性療法：安寧照護,吳建誼,
+7,Which statement accurately describes the unique side effects of target therapeutic agents?,Anti-VEGF: Peripheral neuropathy,"Anti-VEGI: Hypertension, proteinuria, poor wound healing","Anti-EGFR: Diarrhea, abdominal pain","Anti-EGFR: Anemia, hair loss",B,,癌症標靶及免疫和細胞療法用藥,卓士峯,
+8,How can the activation of the vascular endothelial growth factor recept or be inhibited to suppress the growth and metastasis of tumor cells a mong the following agents?,ramucirumab,cetuximab,erlotinib,panitumumab,A,BCD 屬於 EGFR,癌症標靶及免疫和細胞療法用藥,卓士峯,
+9,"A 68-year-old male presented at the hematology clinic due to enlarge d neck lymph nodes. The pathology report from the lymph node biops y revealed malignant lymphoma, CD20(+). Which of the following desc riptions is/accurate?",Rituximab activates immune cells to kill both B-cell and T cell lymph oma.,CD19 and CD3 are promising therapeutic targets for NK T-cell lymp homa.,Combined anti-CD20 monoclonal antibody and chemotherapy imp rove the response rate in this patient.,All of the above statements are correct.,C,"(A)只有for B cell
+(B)CD19為B cell標靶目標之一，不是NK",癌症標靶及免疫和細胞療法用藥,卓士峯,
+10,"Regarding target therapy, which of the following is correct?",Pazopanib targets VEGF to treat cancer.,Trastuzumab improves treatment response in metastatic breast can cer with Her-1 expression.,Metastatic colorectal cancer cells with K-ras mutation can be treate d with Cetuximab combined with chemotherapy.,Anti-PDL1 agent nivolumab can improve overall survival in patients with chemotherapy-resistant melanoma.,A,"(A)正確
+(B)改成HER-2
+(C)有K-RAS突變者用了沒效
+(D)nivolumab 是 anti-PD1",癌症標靶及免疫和細胞療法用藥,卓士峯,
+11,"A 55-year-old male is diagnosed with unresectable hepatocellular carci noma. The medical oncologist suggests drug 1: anti-PDL1, combined w ith drug 2: anti-VEGF. Which of the following is correct?",Drug 1: nivolumab; Drug 2: cetuximab,Drug 1: ipilimumab; Drug 2: sunitinib,Drug 1: ipilimumab; Drug 2: cetuximab,Drug 1: atezolizumab; Drug 2: bevacuzumab,D,,癌症標靶及免疫和細胞療法用藥,卓士峯,
+12,"(Continuing from the previous question) What is the relatively commo n side effect to be aware of during the treatment, except？",Elevated systolic blood pressure,Diffuse skin rash,Low blood glucose level,Diarrhea,C,"(A)anti-VEGF agents 造成血壓升高
+(B)(D)上課雖沒特別提，但因為免疫檢查點抑制劑會增強免疫功能，若過度
+活化可能造成全身性的表現",癌症標靶及免疫和細胞療法用藥,卓士峯,
+13,"Regarding cancer cell therapy, which of the following is correct?
+a. CIK(cytokine-induced killer) cells are enhanced autologous immune cells with high response rates in solid tumors.
+b. Blinatumomab is a CD19/CD3 BiTE for chronic lymphoblastic leukem ia.
+c. CAR-T cell therapy is effective in certain hematological malignancies.
+d. Generally, cell therapy also includes allogeneic stem cell transplantat ion.",a+c,c+d,b+c+d,a+b+c+d,B,"a.CIK細胞為強化的自體免疫細胞，但對於固體腫瘤反應率低，針對血液腫
+瘤反應率高
+b.Blinatumomab主要用於治療Acute lymphoblatic leukemia.(ALL)
+c.正確
+d.正確",癌症標靶及免疫和細胞療法用藥,卓士峯,
+14,"Regarding cancer cell therapy,which of the following is correct?",Cell therapy is highly responsive in almost all malignancies.,Choosing precise tumor antigens is crucial when identifying targets for CAR-T cell therapy.,"Following the advent of other cell therapies,allogenetic stem cell tra nsplantation plays a diminished role in the treatment of hematological malignancies.",All of the above.,B,"(B)需要找到對癌細胞專一的抗原，以免攻擊其他組織
+(A)CAR-T cell therapy對血液腫瘤效果好但對實體腫瘤治療效果並不高。
+(C)allogenetic stem cell transplantation很常用於治療血液腫瘤，透過移
+植的細胞對抗患者體內癌細胞。",癌症標靶及免疫和細胞療法用藥,卓士峯,
+15,"Which of the following descriptions is incorrect?
+a. Target therapy targets tumor-specific molecular pathways has replac ed chemotherapy in cancer treatment.
+b. In recent years, with the improvement of genetic technology, individ ualized genetically modified cell therapy has been approved for solid t umors because of excellent therapeutic responses.
+c. Since chemotherapy cannot cure any cancer, it has paved the way for the subsequent development of targeted therapy, immunotherapy, an d cell therapy.
+d. Immunotherapy can activate immune cells to kill cancer cells, but th e side effects are also associated with overactivation.",a+b+c,a+c,b+d,a+b+c+d,A,"a. target therapy並未完全取代chemotherapy的角色
+b. cell therapy在實體腫瘤的治療成效普遍不彰
+c. chemotherapy在部分癌症仍可能達到cure",癌症標靶及免疫和細胞療法用藥,卓士峯,
+16,"Among the following cellular morphological features of malignant tum ors, which is the least likely to appear in benign cells?",Atypical mitoses,High N/C ratio,Hyperchromasia,Pleomorphism,A,"以上都是惡性細胞會出現的特徵申覆後老師回覆：
+本題題目是：下列何項惡性腫瘤的細胞特徵最不 會在良性細胞中出現？ -->
+良性腫瘤可能也會有N/C ratio變高、 hyperchromasia、及pleomorphism
+的情形， 但不會出現atypical mitosis，故病理醫師若看 到atypical mitosi
+s，就會強烈懷疑是惡性。 -->結論：維持原答案A",腫瘤病理個論(I),楊曉芳,
+17,What is the term for the presence of ectopic normal pancreatic tissue i n the submucosa of the gastric tissue?,mixed tumor,hamartoma,choristoma,teratoma,C,"(A) 唾液腺的mixed tumor又叫作pleomorphic adenoma，細胞組成包
+含：epithelial cells + stromal cells，來源是myoepithelial cell。
+(B) hamartoma是「對的細胞在對的位置，但是長得太多而且形狀比較不規
+則」。
+(C) choristoma是「良性正常細胞生長在不對的地方」，而本題敘述的「ec
+topic pancreas」就是choristoma的例子。
+(D) teratoma好發在卵巢，屬於germ cell tumor，可以分化出不同胚層，
+所以可以在腫瘤中同時看到毛髮或牙齒等等。值得注意的是，「mature ter
+atoma」是良性的，而「immature teratoma」分化差，無法看到像是頭髮
+這種已分化的組織，是惡性的。",腫瘤病理個論(I),楊曉芳,
+18,"Regarding the description of tumor capsules, which of the following is not accurate?",The capsule originates from tumor parenchymal cells.,The capsule separates the parenchymal cells and stromal cells withi n the tumor.,The capsule is primarily composed of epithelial cells.,Benign tumor may not have a complete capsule,D,"(A) capsule是因tumor擠壓旁邊組織,因而旁邊組織ischemia所產生的fibro
+us tissue,非腫瘤本身
+(B)capsule是分開tumor與non-tumor,而非分開「腫瘤內」的parenchymal
+cells與stromal cells
+(C)capsule主要是fibrous tissue(見A說明)
+-->結論:維持原答案D",腫瘤病理個論(I),楊曉芳,
+19,"Which of the following is a benign epithelial tumor?
+1.immature teratoma 2.bronchial adenoma 3.lymphangioma 4.urotheli al papilloma 5.rhabdomyoma",15,35,34,24,D,"1.teratoma：mature良性、immature惡性
+2.來自腺體細胞的良性腫瘤
+3.看名字知道是從血液淋巴系統來的，不是表皮細胞
+4.良性乳突瘤
+5.看名字知道是來自骨骼肌系統，不是表皮細胞",腫瘤病理個論(I),楊曉芳,
+20,"Among the following sarcomas, which one is most commonly seen in c hildren or adolescents?",liposarcoma,leiomyosarcoma,rhabdomyosarcoma,undifferentiated pleomorphic sarcoma,C,,腫瘤病理個論(I),楊曉芳,
+21,"When dysplastic changes are marked and involve the entire thickness of the epithelium with intact basement membrane, it is referred to as",metaplastic carcinoma,carcinoma in situ,invasive carcinoma,metaplasia,B,,腫瘤病理個論(I),楊曉芳,
+22,What proto-oncogene and its associated cancer are wrong?,BRAF mutation-> Glioblastoma,MYC translocation-> Burkitt lymphoma,HER2 amplification-> breast cancer,EGFR mutation-> lung adenocarcinoma,A,"(B)應為melanoma, lukemia",腫瘤分子病理學,陳怡庭,
+23,Which tumor suppressor gene does not regulate cell cycle directly?,p16/INK4a,RB,CDH1,p53,C,"如投影片紅字所述: Loss of function mutataions in genes that inhibit G1/
+S progression有三: p16, RB and TP53",腫瘤分子病理學,陳怡庭,
+24,"Von Hippel-Lindau syndrome is characterized by an increased risk for r enal cell carcinoma, retinal angioma and cerebellar hemangioblastom
+a. Which gene is associated with this disease mostly?","DNA mismatch repair gene (MLH1, MHS2, MSH6)",VHL,PTEN,CDH1,B,"睜大眼睛，答案藏在題幹。
+Von Hippel-Lindau (VHL) syndrome is a genetic disorder caused by mu
+tations in the VHL gene.
+This gene is located on the short arm of chromosome 3.",腫瘤分子病理學,陳怡庭,
+25,Which description of cancer cells is wong?,Cancer cells tend to rely on inefficient glycolysis instead of oxidativ e phosphorylation.,Cancers contain cells that are immortal and have limitless replicativ e potential.,Lesions that incapacitate the extrinsic pathway appear to be most c ommon in cancers.,Vascularization of tumors is essential for their growth and is control led by the balance between angiogenic and anti-angiogenic factors th at are produced by tumor and stromal cells.,C,"Lesions that incapacitate the intrinsic pathway appear to be most com
+mon in cancers.
+上課一在強調的重點。",腫瘤分子病理學,陳怡庭,
+26,Which description of evasion of host defense in cancer cells is wrong?,Antitumor activity is mediated by predominantly antibody-mediated mechanisms.,Tumor antigens are presented on the cell surface by MHC class I molecules and are recognized by CD8+ CTLs.,"Immunomodulatory agents, such as antibodies that block CTLA-4 and PD-1, have generated tremendous excitement around the potential of rationally designed cancer immunotherapy.",Tumor neoantigen burden is a good predictor of response in immunotherapy.,A,是cell-mediated,腫瘤分子病理學,陳怡庭,
+27,Which cancer does have more BRAF V600E mutations than others?,"Breast, invasive lobular carcinoma","Skin, melanoma","Stomach, follicular lymphoma","Brain, glioblastoma",B,"BRAF V600E mutation 常見於 melanoma, papillary thyroid carcinoma, h
+airy cell leukemia, colon adenocarcinoma, Langerhans cell histiocyotis",腫瘤分子病理學,陳怡庭,
+28,"About pain control in cancer patients, which description is wrong or im proper?","In case whose pain comes from tumor effect, radiotherapy is an opt ion for pain control.",The dosing and frequency of opioid use is beyond conventional use,"Beside enteral administration, there are other routes of medicine fo r pain control, such as transdermal.",Destructive and permanent ablation therapy is strongly avoided du e to limited survival duration in cancer patients.,D,,支持性療法：癌症復健,李佳玲,
+29,"In patients with head and neck cancer, which nerve is often involved an d out of function?",Hypoglossal nerve,Axillary nerve,Spinal accessory nerve,Facial nerve,C,"- The Spinal accessory nerve (CN XI) is the only nerve that is involv
+ed in both the head and neck.",支持性療法：癌症復健,李佳玲,
+30,There are four types of cancer rehabilitation. Which one is not include d?,Preventive rehabilitation,Curative rehabilitation,Restoration rehabilitation,Palliative rehabilitation,B,,支持性療法：癌症復健,李佳玲,
+31,What combination regimen is not a common treatment for colorectal c ancer (CRC)?,FOLFOX,MOPP,CAPOX,FOLFIRI,B,"CRC的化療藥組合應該有：FOLFOX,FOLFIRI,CAPOX,CAPOXIRI
+沒有MOPP。",腫瘤治療學：抗癌藥理,林凡立,
+32,What drug is not used in remission induction in acute lymphoblastic le ukemia?,vincristine,dexamethasone,asparaginase,metronidazole,D,(B)為人工合成皮質醇,腫瘤治療學：抗癌藥理,林凡立,
+33,What drug is used in conjunction high-dose MTX therapy to reduce no rmal cells from undue toxicity or accidental drug overuse?,6-MP,Allopurinal,Leucovorin,Folic acid,C,,腫瘤治療學：抗癌藥理,林凡立,
+34,What drug is not used to manage chemotherapy-induced vomiting?,Ondansetron,Dexamethasone,Aprepitant,Streptozocin,D,"以下3種藥物都可以治療化療導致的嘔吐:
+5-HT3 receptor antagonists-ondansetron
+NK1 antagonists(Substance P antagonist)-Aprepitant
+Dexamethasone
+Streptozocin為Alkylating agents中的Nitrosoureas類",腫瘤治療學：抗癌藥理,林凡立,
+35,What is the antidote used for MTX toxicity?,Filgrastim,Oprelvekin,Glucarpidase,methotrexate polyglutamates,C,,腫瘤治療學：抗癌藥理,林凡立,
+36,What description is false about Cytarabine,a deoxycytidine analog,no activity in solid tumors,acts on S phase,IV bolus is suggested,D,***D錯在要continuous infusion,腫瘤治療學：抗癌藥理,林凡立,
+37,What drug inhibits tubulin polymerization and arrests the cell in G2/M phase?,Ixabepilone,Etoposide,Eribulin,Paclitaxel,C,"(A) Ixabepilone使beta-tubulin無法depolarization，作用在M phase。
+(B) Etoposide抑制DNA topoisomerase II。
+(C) Eribulin抑制microtubules assembly，作用在G2/M phase
+(D) Paclitaxel使beta-tubulin無法depolarization，作用在M phase。",腫瘤治療學：抗癌藥理,林凡立,
+38,What description is false about Irinotecan?,the metabolite SN38 is 1000-fold more potent than Irinotecarn to i nhibit topoisomerase I,diarrhea is attributed to SN38's cholinergic effect,excretion in the renal,atropine can be used to manage acute diarrhea,C,"(A)SN-38 is 1000-fold more potent than Irinotecarn to inhibit topoiso
+merase I
+(B) diarrhea is attributed to SN-38’s cholinergic action
+(D) acute diarrhea is relieved by the administration of Atropine
+chronic diarrhea is relieved by the administration of Loperamide
+(C) elimination by hepatic system",腫瘤治療學：抗癌藥理,林凡立,
+39,The cardiotoxicity of anthracyclines is mainly caused by?,being a potent vesicant,free radical generation during metabolism,high-affinity binding to DNA,the binding to cellular membranes to affect fluidity and ion transpo rt,B,,腫瘤治療學：抗癌藥理,林凡立,
+40,"In the daily lives, we often consume grains as our staple food. Howeve r, what of the following primary carcinogens may be produced after im proper storage of grains, and it may cause cancer after eating.",Tetanus toxin,Aflatoxin,Cholramphenicol,Pyocyanin,B,是黃麴毒素（原汁原味的題目，但老師的英文？）,癌化機轉,李英瑞,
+41,Human papillomavirus(HPV) has been demonstrated to be associated with various human cancers. Which of the following statements is incor rect?,HPV-6 has high carcinogenicity and can cause cervical cancer.,"The viral genome inserts into the cellular chromosome, and causing latent infection.",The virus’ E5 protein promotes cell growth.,"The virus’ E6 protein inhibits the biological functions of p53, and l eading to cellular immortalization.",A,是HPV-16/18,癌化機轉,李英瑞,
+42,Which of the following diseases is least associated with Epstein-Barr vir us (EBV) infection?,Nasopharyngeal carcinoma,Burkitt's lymphoma,Infectious mononucleosis,Breast cancer,D,EBV沒有提到breast cancer。,癌化機轉,李英瑞,
+43,What statement is correct regarding the human papillomavirus(HPV)?,It is closely associated only with animal cancers.,"This RNA virus is usually asymptomatic, and with no lasting effects",HPV-16 and HPV-18 are most strongly associated with cervical canc er. And vaccines are now approved to prevent infection and reduce the likelihood of cervical cancer.,"After receiving the HPV vaccine, it can prevent cervical cancer, and i t is unnecessary for further cervical smear tests.",C,"(A)不是很了解老師這句話想表達什麼?動物癌症密切相關? 先不選
+(B)virus會潛伏吧?不是很確定, 先不選
+(C) HPV-16, 18是老師上課有提到屬於高致癌性的型別，有疫苗了
+(D) 打了疫苗還是要定期抹片檢查，詳見衛生福利部健康保險署網站
+https://www.hpa.gov.tw/Pages/List.aspx?nodeid=1799#list8",癌化機轉,李英瑞,
+44,"An epidemiologist’s investigation found that the first generation of T aiwanese immigrants to Canada had a lower rate of death from hepato ma compared to the native population in Taiwan, but higher than the l ocal Canadians. Additionally, the second generation of Taiwanese imm igrants in Canada had a lower death rate of hepatoma than the first ge neration of Taiwanese immigrants, but still higher than that of the local Canadians. Therefore, which statements regarding the inference from t his research is most appropriate?
+
+https://raw.githubusercontent.com/jimmy0922236561-cmd/my-quiz-website/main/quize_image/Block11_111_Final_44.jpg",The occurrence of cancer is only related to genetic inheritance.,The occurrence of cancer is only associated with the environment.,The occurrence of cancer is related to both the environment and ge netic inheritance,Age and aging are factors influencing the occurrence of cancer.,C,"1. … the first generation of Taiwanese immigrants to Canada had a low
+er rate of death from hepatoma compared to the native population in
+Taiwan, but higher than the local Canadians. ⇒ environment factor
+2. …the second generation of Taiwanese immigrants in Canada had a l
+ower death rate of hepatoma than the first generation of Taiwanese im
+migrants, but still higher than that of the local Canadians. ⇒genetic fac
+tor",癌化機轉,李英瑞,
+45,"Exposure to benzene, a common component in paint, can pose numer ous health risks to the human body. Painters, due to the nature of their work, are often exposed to benzene for extended periods. Which type of cancer is most likely to occur under this prolonged exposure?",Leukemia,Melanoma,Hepatoma,Lung cancer,A,"AML之癌症相關因子為苯。
+參考楊曉芳講義ppt.p64",癌化機轉,李英瑞,
+47,Which mechanism among the following cannot transform proto-onco genes into oncogenes?,Virus infection,Chromosomal rearrangement,Chemical-induced mutation,Promoter mutation,D,,癌化機轉,李英瑞,
+48,"A tumor cell transformed from a normal cell, it usually undergoes a seri es of changes. These changes are called cancer hallmarks. The most irr elevant of them is?",Evading growth suppressors,Enabling replicative immortality,Genome instability and mutation,Tumor-suppressing inflammation,D,"Cancer cell的hallmarks包含10個面向，(D)選項應為Tumor-promoting inf
+lammation",癌化機轉,李英瑞,
+49,"In the following statements regarding the applications of nuclear medi cine in oncology, which one is the most correct?",FDG PET has high detection rate for low metabolic cancer (e.g. smal l cell lymphoma).,Tc-99m MAA (macro-aggregated albumin) is often used for detecti on of bony metastasis from cancers.,I-131 can detect distant metastasis from differentiated thyroid canc er.,"On Tc-99m thyroid scan, hot nodules have higher probability of ma lignance than that of the cold nodules.",C,"(A) FDG PET has high detection rate for high metabolic cancer (e.g.Hod
+gkin disease and high-grade non-Hodgkin lymphoma)
+(B) Tc-99m MDP & HDP is often used for detection of bony metastasis
+from cancers.
+(D) On Tc-99m thyroid scan, cold nodules have higher probability of m
+alignance than that of the hot nodules.",腫瘤診斷：核子醫學於腫瘤診斷之應用,張晉銓,
+50,"Regarding lymphoma patient receiving FDG PET scan, which statement is the most inappropriate?","FDG PET, using a glucose analog,can provide functional image and help pre-treatment staging for patients.","Interim PET cannot provide important assistance in the clinical man agement of Hodgkin’s lymphoma, and thus is a waste of time.","When FDG activity of bone marrow increases diffusely, it is possible to have bone marrow involvement of lymphoma. However, other statu ses of increased bone marrow activity secondary to infection or medica tion should be carefully ruled out.","If scan revealed tumors in bilateral tonsil, left axillary and left pulmo nary hilar lymph nodes, the imaging staging was stage II.",B,"針對 Hodgkin’s lymphoma，在治療間期(interim)做PET、配合Deauville
+Score (DS)去評估效果，可以早期調整後續治療策略。",腫瘤診斷：核子醫學於腫瘤診斷之應用,張晉銓,
+51,Which one is the most correct regarding PET,"Positron and electron undergo photoelectric effect, then 511 KeV p hoton and electron emit in an opposite direction.",Nowadays the most used radiopharmaceutical is C-11 choline.,FDG is specific to cancer cells thus it can differentiate malignancy fr om inflammatory status clearly.,The CT in PET/CT scan can provide anatomical localization and atte nuation correction.,D,"(A)photoelectric effect 應該要改成 annihilation
+(B) 確實有 Choline含這個選項，但是不會最常用，也不是叫做C-11，這應
+該是表達碳同位素的簡寫，英文表達會是:Carbon-11 or 11
+C,a radioactive isotope of carbon.
+來看看出現Choline的那一頁
+(C) 沒有針對cancer cell ，針對的是葡萄糖。
+(D)attenuation correction 上課主要強調的是運動偽影(motion artifact)的
+例子：",腫瘤診斷：核子醫學於腫瘤診斷之應用,張晉銓,
+52,Which of the following descriptions about MDSCs (Myeloid-derived su ppressor cells) is INCORRECT?,MDSCs can differentiate into M2 TAMs (Tumor-associated macrop hages).,MDSCs promote angiogenesis.,MDSCs activate Treg (regulatory T) cells.,MDSCs activate CD8+ CTLs (Cytotoxic lymphocytes).,D,"(D)不是activate, 要改成inhibit",腫瘤微環境,林明宏,
+53,Which of the following descriptions in the tumor microenvironment is correct?,Hypoxia upregulates the transcription factor Hif1 (Hypoxia-inducibl e factor 1) to suppress EMT (epithelial-mesenchymal transition) proces s.,"Type 1 and type 4 collagens are abundantly expressed in the tumor microenvironment, facilitating tumor progression.",Hypoxia promotes the transition of M2 to M1 TAMs (Tumor associa ted macrophages).,"Activated cancer-associated fibroblasts(CAF) express a-SMA, leadin g to decreased extracellular matrix (ECM) production.",B,"B: correct, type 1 and type 4 collagen are the most abundant in the tum
+or microenvironment.
+A: Hypoxia upregulates Hif1 to INDUCE EMT.
+C: Hypoxia promotes transition from M1 to M2.
+D: CAFs expressing SMA, INCREASED ECM production.",腫瘤微環境,林明宏,
+54,"Among the following cell types in the tumor microenvironment (TME),which cells have tumor-inhibiting capabilities?",Regulatory T cells (Treg cells),Type 2 tumor-associated neutrophils (TANs),Type 1 tumor-associated macrophages (TAMs),Myeloid DCs (Dendritic cells),C,,腫瘤微環境,林明宏,
+55,Which one is the character of malignant tumors?,"angiogenesis with disorganized blood vessel networks in tumor. Th e vessels are usually immature, tortuous, and hyperpermeable",tend to have a longer doubling time,usually show peripheral necrosis,distant spread always occur after tumor invasion to adjacent organ s,A,"(A)
+(B), (C)
+(D)",腫瘤診斷：影像診斷,蔡蕙怡,
+56,"About the images, which description is incorrect?
+
+https://raw.githubusercontent.com/jimmy0922236561-cmd/my-quiz-website/main/quize_image/Block11_111_Final_56.jpg",The procedure may cause complications such as pneumothorax or hemorrhages in the lung.,The procedure is called CT-guided biopsy.,The procedure aims to obtain tissue for pathological examination.,The procedure can only be used in the lung.,D,"考古題，連圖都和上課slide一樣，甚至你不用上課都可以用以前block的知
+識可以回答，佛心老師。",腫瘤診斷：影像診斷,蔡蕙怡,
+57,Patients will exposure to ionizing radiation while receiving one of the f ollowing examinations. It should be,MRI,mammogragh,ultrasound-guided biopsy,ultrasound,B,,腫瘤診斷：影像診斷,蔡蕙怡,
+58,Which of the following metrics of diagnostic performance is influenced by disease prevalence?,Accuracy,Specificity,Sensitivity,Positive predictive value (PPV),D,老師上課口述:當盛行率越高時，PPV越高。,腫瘤診斷：影像診斷,蔡蕙怡,
+59,"About cancer staging, which of the following description is WRONG?
+
+https://raw.githubusercontent.com/jimmy0922236561-cmd/my-quiz-website/main/quize_image/Block11_111_Final_59.jpg","We currently use AJCC (American Joint Committee on Cancer) stagi ng system, 8th edition, to perform staging of lung cancer, gastric cance r, oral cancer...etc.",Pathological staging may not be the same as clinical staging,N stage is used to express whether the cancer has spread to nearby lymph nodes,T stage is to express whether the cancer has spread to a different p art of the body,D,"老師的題目與考訊相符。
+T stage表示腫瘤侵犯的深度，這邊以胃癌舉例。",腫瘤診斷：影像診斷,蔡蕙怡,
+60,"About artificial intelligence(AI) used in cancer imaging, which of the foll owing description is INCORRECT?",AI model can be used for lesion detection,AI model can be used for cancer risk prediction,Image feature extraction design must be performed while training a deep learning model,"Computer vision of an image is different from human vision, it is da ta",C,,腫瘤診斷：影像診斷,蔡蕙怡,
+61,"When evaluating the effectiveness of screening, which of the following biases should be paid attention?",Lead-time bias,Confounding,Information bias,All of above,A,,癌症流行病學,蔡世盟,
+62,"After long-term follow-up observation of 1000 hepatitis B virus surface antigen carriers for 10 years (assuming that no one lost follow-up), 40 li ver cancer new cases reported. The liver cancer morbidity among hepa titis B virus surface antigen carriers is:",Average annual incidence rate = 4%,Average annual prevalence = 4%,Annual average incidence rate = 0.4%,Average annual prevalence = 0.4%,C,"題目中強調的是New case，要看的數據應該是incidence，所以可以先把(B)
+(D)刪掉
+以下為incidence rate算法:
+故帶入此題數據算出incidence rate=40/(1000*10) x 100% = 0.4%",癌症流行病學,蔡世盟,
+63,Which of the following is not suitable as a criterion for judging causalit y?,The statistical correlation value is very high,Reversible,The dose of risk factors increasing and the higher chance in causing disease,All of the above must be considered,D,"(A) Strength (effect size), including correlation between two variables, r
+egression coefficient in a regression…ect. (from Wiki)
+(B) Reversibility
+(C) Biological gradient (dose-response relationship)",癌症流行病學,蔡世盟,
+64,Which of the following conditions are indispensable in the determining causality?,Strength of the association,Dose-response relationship,Correct temporal relationship (Temporal relationship),biological plausibility,C,,癌症流行病學,蔡世盟,
+65,"Regarding the impact of increasing disease prevalence on positive pre dictive value, which of the following is correct?",Screening in areas with high prevalence has a high negative predict ive value,The effect of prevalence on positive predictive value is independent of the sensitivity of the screening tool,The impact of prevalence on positive predictive value is independe nt of the the accuracy of the screening tool,None of the above three statements are correct,D,"(A) Screening in areas with high prevalence has a high positive predicti
+ve value
+(B)(C)敏感度及特意度並不會影響疾病盛行率,而是代表工具的特性分
+別獨自影響陽性預測值。
+這題與往年考古有所出入,求助學藝大大
+補上申覆
+由陽性預測率的公式得知，陽性預測率與sensitivity, specificity和prevalen
+ce相關，然而此應為sensitivity, specificity和prevalence三者『個別』與陽
+性預測率有相關。
+Prevalence的定義是 number of cases in a defined population at a single
+point in time.
+Sensitivity 的定義是 the proportion of people who test positive among
+all those who actually have the disease.
+文獻中，(1) Brenner H, Gefeller O. Variation of sensitivity, specificity, lik
+elihood ratios and predictive values with disease prevalence. Stat Med.
+1997 May 15;16(9):981-91 (2)Mangrulkar R. Diagnostic Reasoning I an
+d II. Retrieved 24 January 2012.
+指出根據定義sensitivity and specificity are independent of prevalence，
+來自their values are intrinsic to the test and do not depend on the dise
+ase prevalence in the population of interest。
+回到本題目敘述(B)指出sensitivity針對『prevalence對於影響陽性預測率的
+效果』是無關的，此敘述應為正確，因為sensitivity不會去影響prevalenc
+e。因為sensitivity, specificity和prevalence三者是『個別』與陽性預測率
+有相關。希望老師能斟酌給予答案B或送分。",癌症流行病學,蔡世盟,
+66,Which of the following is the best disease measurement in making heal th policy?,Disease prevalence,The cumulative incidence of disease is high,Disease incidence density,Mortality rate,A,要做醫療決策要使用Prevalence，老師講義也有附國考題。,癌症流行病學,蔡世盟,
+67,"According to WHO classification of tumors 5th edition,which entity is a ccompanied with the worst prognosis?",Epstein-Barr virus (EBV)-associated smooth muscle tumors,lipoma,kaposi sarcoma,undifferentiated pleomorphic sarcoma,D,"(A)
+(B)
+(C)
+(D)
+從老師講義可以查詢到各個tumor,其中(D)選項的undifferentiated pleomo
+rphic sarcoma是惡性的,所以預後較差",腫瘤病理個論(II),馬佑鈞,
+68,"According to WHO classification of tumours 5th edition, which entity is accompanied with the best prognosis?",melanoma,schwannoma,angiosarcoma,fibrosarcoma,B,"(B) schwannoma是良性的
+(A) melanoma是惡性的要記起來
+(C)(D) sarcoma結尾的是惡性的",腫瘤病理個論(II),馬佑鈞,
+69,Which cytological feature cannot be found in benign lesions?,enlarged nuclei,prominent nucleoli,atypical mitosis,fine chromatin,C,,腫瘤病理個論(I),楊曉芳,
+70,Which dermal neoplasm is accompanied with favorable prognosis?,pleomorphic liposarcoma,malignant peripheral nerve sheath tumor,myxofibrosarcoma,dermatofibrosarcoma protuberans,D,ABC都是惡性的,腫瘤病理個論(II),馬佑鈞,
+71,Which neoplasm is the most relevant to hypercalcemia?,breast carcinoma,bronchogenic squamous cell carcinoma,colorectal adenocarcinoma,renal carcinoma,C,,腫瘤病理個論(II),馬佑鈞,
+72,Which neoplasm is the most irrelevant to polycythemia?,renal carcinoma,thymoma,cerebellar hemangioma,hepatocellular carcinoma,B,,腫瘤病理個論(II),馬佑鈞,
+73,Please identify the wrong description about the Cancer in Taiwan.,The incidence of Female breast cancer is increasing in Taiwan.,The 2017 Taiwan standardized rate of Cancer incidence: Male>Fem ale,"Due to the early diagnosis and treatment of Colon Cancer, accordin g to the 2017 Taiwan annual report, the five year survival rate showed 8 0% in the stage 0~1 colon cancer patients.",Malignant neoplasms have become the top ten major cause of dea th in Taiwan.,C,,腫瘤診斷：腫瘤臨床診斷學及外科處理,李書欣,
+74,Please identify the wrong description about the cancer.,"Due to the development of new technique, we can issue an “Appic ation form for major illness” for patients based on the new images tec hnique or molecular diagnosis method.",The different date data changes of tumor marker can be analyzed f or curative effect.,Health Promotion Administration Screen for four major cancer in Ta iwan included “Stool screen examination”,Health Promotion Administration Screen for four major cancer in T aiwan included “Cervix mucosa exposure”,A,"(A)腫瘤最後的診斷，取決於病理切片.（gold standard)
+(B)(C)(D)正確",腫瘤診斷：腫瘤臨床診斷學及外科處理,李書欣,
+75,Please identify the correct description about Cancer.,Fine needle aspiration cytology examinations carry the risk of pseu do-positive results.,The PET scan contract used the hydrogen radioisotope labeled ami no acid.,Angiography means rapid intravascular injection of Barium contrast to show the vessels.,Double contrast enhancement images are helpful for the diagnosis of GI tract tumors.,D,"(A)有偽陰性風險
+(B)葡萄糖
+(C)鋇劑是口服檢測消化道的試劑",腫瘤診斷：腫瘤臨床診斷學及外科處理,李書欣,
+76,Please pick out the correct description about sentinel node in Melano ma patients.,Patients have to be injected with radioisotope for lympho-graphy. T hen we can defect the lymph node by Geiger counter in the same day.,Sentinel node dissection only suitable for non-matastatic stage I m elanoma patients.,"If the pathology report of sentinel node revealed：Negative.Then,w e have to perform wide excision and regional lymph node dissection.",If the pathology report of sentinel node revealed：Positive. then th e regional lymph node dissection is not indicated.,A,答案C跟D相反，答案A不只侷限stage1，stage 2也可以。,腫瘤診斷：腫瘤臨床診斷學及外科處理,李書欣,
+77,Please pick out the wrong description about cancer diagnosis.,"If there is central necrosis noted in the mass, then, the risk of malig nant tumor is raised.",There are few or absent apoptosis cells in the pathology examinatio n of the malignant tumor.,The nuclear pleomorphism are present in the pathology examinatio n of the malignant tumor.,The origin of neoplastic mass can be either epithelial cells or mesen chymal cells.,B,Apoptosis在惡性腫瘤中常見，良性腫瘤則較不易見到,腫瘤診斷：腫瘤臨床診斷學及外科處理,李書欣,
+78,Please pick out the correct description about cancer,The free flap reconstructions are the first priority for post-wide exci sion cancer patients.,Cancer may occur in every part of the body,The epithelial tumor in the GI tract may be only treated by endosco pic tumor excision,Early diagnosis and treatment of the malignant cancer are not relat ed to the Cancer Mortality rate,B,書欣考古也考過這段敘述喔,腫瘤診斷：腫瘤臨床診斷學及外科處理,李書欣,
+79,Which of the following is wrong about the description of tumor lysis sy ndrome?,Hypernatremia,Hyperuricemia,Hyperphosphatemia,Hyperkalemia,A,"Tumor Lysis Syndrome會造成Hyperuricemia、Hyperphosphatemia、H
+yperkalemia以及Hypocalcemia",小兒腫瘤學,廖優美,
+80,"The U.S. FDA approved tisagenlecleucel (Kymriah) for market since 201
+7. This is the world’s first approved gene-modified T-cell therapy. (chi meric antigen receptor T cells) (CAR-T cells). Which of the following is it s primary indication and target for treatment?",Melanoma (PD-L1),Acute lymphoblastic leukemia (CD19),Neuroblastoma (GD2),Glioblastoma (HER2),B,,癌症標靶及免疫和細胞療法用藥,卓士峯,
+81,A 3-year-old child presented to the emergency department after exper iencing a two week fever. Blood tests revealed WBC 10000，Hb 6.5，p latelet<10，neutrophil：5%，lymphocyte：65%，blast：15%. Subseq uent diagnosis confirmed pediatric acute lymphoblastic leukemia. Whi ch of the following statements is incorrect?,The cure rate is around 90%,The primary treatment involves 6 cycles of high dose chemotherapy,The age range of 2 to 5 years is the most common period for the oc currence of pediatric ALL,"The use of minimal residue disease examination(MRD) with MRD>
+0.01% at the end of the induction period, indicates a high probability o f relapse.",B,小孩的ALL化療療程如下所示,小兒腫瘤學,廖優美,
+82,Which of the following statements is wrong?,"Molecular targeted therapy usually used in patients with specific ge netic alterations, therefore, also referred as an example of precision me dicine.",Adjuvant chemotherapy is given after surgery to prevent or delay re currence.,Quality of life is the most important endpoint for chemotherapy ph ase 3 trial.,none of above,C,"(B)正確，Adjuvant chemotherapy是在化療之後給予，化療前給予的是Ne
+o-adjuvant chemotherapy。
+(C)錯誤，Phase 3 trial注重的是藥物和現行標準治療比較起來是否有療效，
+而非生活品質。",腫瘤治療學：癌症藥物之開發與臨床試驗,陳立宗,
+83,"A patient whose follow-up CT scan after 3 months of chemotherapy sh owing the sum of (one dimension) tumor size decreased by 90% with t he appearance of a 1.5 cm new lesion, the tumor response assessed by RECIST criteria is?",Partial response,Stable disease,Hyper-progression,Progressive disease,D,"由圖可知在RECIST的標準下，只要有出現任何新的lesion都屬於progressiv
+e disease",腫瘤治療學：癌症藥物之開發與臨床試驗,陳立宗,
+84,The big success of immunotherapy in solid tumors begin with the intro duction of which class of agent(s) or treatment:,"non-specific vaccine, such as BCG vaccine","cytokine therapy, such as interleukin-2 (IL-2)","immune checkpoint inhibitor, ICI, such as anti-CTLA4, anti-PD-1/PD-L1 monoclonal antibodies",CAR-T (Chimeric Antigen receptor-T) cell based therapy,C,"免疫治療主要為抑制T cell和腫瘤細胞踩煞車的功能，使T cell 能發揮作用去
+攻擊癌細胞",腫瘤治療學：癌症藥物之開發與臨床試驗,陳立宗,

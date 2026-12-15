@@ -1,0 +1,335 @@
+﻿id,question,option_a,option_b,option_c,option_d,correct_answer,explanation,category,teacher,ai_explanation
+1,Which component of blood is primarily responsible for the immune response?,Plasma,Red blood cells,White blood cells,Platelets,C,WBC是負責免疫反應的,血液生理學(I) (紅血球及白血球),鄭琮霖,
+2,What is the main protein found in plasma that helps maintain osmotic pressure?,Hemoglobin,Albumin,Fibrinogen,Globulin,B,,血液生理學(I) (紅血球及白血球),鄭琮霖,
+3,Which type of white blood cell is primarily involved in the allergic response?,Neutrophils,Basophils,Lymphocytes,Monocytes,B,應該不用多說吧，這個入學考就該會了！,血液生理學(I) (紅血球及白血球),鄭琮霖,
+4,What is the role of platelets in the blood?,Transporting nutrients,Clotting blood,Fighting infections,Carrying oxygen,B,血小板用來凝血.....,血液生理學(I) (紅血球及白血球),鄭琮霖,
+5,Which hormone regulates red blood cell production in the bone marrow?,Insulin,Erythropoietin,Cortisol,Thyroxine,B,,血液生理學(I) (紅血球及白血球),鄭琮霖,
+6,Which type of white blood cell is primarily responsible for fighting bacterial infections?,Lymphocytes,Eosinophils,Neutrophils,Basophils,C,,血液生理學(I) (紅血球及白血球),鄭琮霖,
+7,Which type of anemia is characterized by a deficiency of vitamin B12?,Iron-deficiency anemia,Aplastic anemia,Hemolytic anemia,Megaloblastic anemia,D,,血液生理學(I) (紅血球及白血球),鄭琮霖,
+8,Which factor is essential for the coagulation cascade to occur?,Calcium ions,Sodium ions,Potassium ions,Magnesium ions,A,,血液生理學(I) (紅血球及白血球),鄭琮霖,
+9,Which test is commonly used to assess the clotting ability of blood?,Complete Blood Count (CBC),Prothrombin Time (PT),Blood Glucose Test,Lipid Panel,B,prothrombin time 可以用來評估凝血能力,血液生理學(I) (紅血球及白血球),鄭琮霖,
+10,Which blood type is considered the universal recipient?,A,B,AB,O,C,,血液生理學(I) (紅血球及白血球),鄭琮霖,
+11,What is the primary reason for blood typing before a transfusion?,To ensure compatibility between donor and recipient blood types,To determine the blood type of the recipient,To assess the overall health of the recipient,To measure the volume of blood needed for the transfusion,A,,血液生理學(I) (紅血球及白血球),鄭琮霖,
+12,"Regarding the regulatory mechanism of Hemostasis, which of the following can achieve anticoagulant effects by combining with Thrombin?",Factor VIII,Plasmin,CD39,Thrombomodulin,D,"thrombomodulin會結合thrombin後活化protein C, protein C會再去抑制
+factor VIIIa跟Va來達到anticoagulanting效果",血液生理學(I) (紅血球及白血球),鄭琮霖,
+13,Which of the following features is MOST likely present in hereditary spherocytosis?,the spleen is markedly decreased in size,the peripheral blood is lack of reticulocytes,the involved red blood cells are smaller in size,bone marrow shows marked erythroid hypoplasia,C,"反正紅血球會變小，然後容易被脾臟破壞，脾臟就變大
+進而紅血球變少，網狀紅血球代償性增加
+答案選C 得分~",血液病理學(I) (紅血球及凝血疾病),蔡志仁,
+14,Which of the following features is LEAST likely to occur in extravascular hemolysis?,jaundice,anemia,the spleen is usually enlarged in size,hemolysis is least commonly caused by the presence of less deformable red blood cells,D,"(A)(B)(C)extravascular hemolysis即為RBC在脾臟被破壞，因此會anemia，
+且sequestered RBC增加→spleen變大，RBC代謝物bilirubin變多→jaundice
+(D)錯在extravascular hemolysis通常就是因為紅血球變形能力降低。例如
+hereditary spherocytosis, sickle cell disease, and thalassemia等疾病會導
+致血管外溶血，正是因為紅血球的柔韌性較差，會被困在脾臟中。",血液病理學(II) (白血球及淋巴結疾病),吳俊杰,
+15,Intravascular hemolysis is MOST likely manifested by:,lack of hemosiderinuria,lack of hemoglobinemia,serum haptoglobin is depleted,the spleen is always markedly enlarged in size,C,Hb被釋放在血液中之後，haptoglobin會迅速與之結合並被消耗,血液病理學(I) (紅血球及凝血疾病),蔡志仁,
+16,"In folic acid deficiency anemia, the morphology of blood cells in peripheral blood is MOST likely manifested by:",most of the red blood cells are smaller in size (microcytic),most of the red blood cells are with prominent central pallor,reticulocytes are markedly increased,presence of hypersegmented neutrophils,D,,血液病理學(I) (紅血球及凝血疾病),蔡志仁,
+17,The Heinz body is a:,lead precipitate,denatured globin,zinc precipitate,denatured DNA,B,,血液病理學(I) (紅血球及凝血疾病),蔡志仁,
+18,The spleen in long-standing sickle cell anemia of adult patients usually shows:,fibrosis,markedly increased in size,prominent inflammatory reaction,prominent extramedullary hematopoiesis,A,autosplenectomy 晚期會fibrosis & infarction,血液病理學(I) (紅血球及凝血疾病),蔡志仁,
+19,Which of the following findings is MOST likely present in severeβ-thalassemia?,ineffective erythropoiesis,absence of extramedullary hematopoiesis,marked erythroid hypoplasia in the marrow,the spleen is markedly decreased in size,A,"(A) 正確，嚴重的β-地中海型貧血會造成骨髓中的紅血球生成效率低下，稱為
+無效造血。
+(B) 錯誤，在嚴重的β-地中海型貧血病人，可以在骨髓以外的器官如肝臟、脾
+臟、淋巴結看到造血現象，稱為髓外造血。
+(C) 錯誤，β-地中海型貧血病人的骨髓會因為拚命製造紅血球而擴張，呈現紅
+血球前驅細胞增生的情況，而非減少。
+(D) 錯誤，β-地中海型貧血病人會因為髓外造血導致脾臟腫大，而非縮小。",血液病理學(I) (紅血球及凝血疾病),蔡志仁,
+20,Which of the following features is LEAST likely present in pernicious anemia?,chronic atrophic gastritis,loss of gastric parietal cells,impairs the production of intrinsic factor,microcytic hypochromic anemia,D,"以下哪項特徵最不可能出現在惡性貧血（Pernicious Anemia）？
+(A) 慢性萎縮性胃炎（Chronic atrophic gastritis）
+(B) 胃壁細胞流失（Loss of gastric parietal cells）
+(C) 內在因子（Intrinsic factor）生成受損
+(D) 小球性低色素性貧血（Microcytic hypochromic anemia）
+正確答案：
+(D) 小球性低色素性貧血（Microcytic hypochromic anemia）（最不可能）
+解析：
+惡性貧血（Pernicious Anemia, PA） 是 巨球性貧血（Megaloblastic
+anemia） 的一種，由於維生素 B12 缺乏所引起，常見於自身免疫性疾病患
+者。
+● (A) 慢性萎縮性胃炎（正確）
+○ 惡性貧血與 自身免疫性萎縮性胃炎（Autoimmune atrophic
+gastritis） 相關，該病變導致胃黏膜變薄，影響胃酸和內在因子
+的分泌，因此這個選項是正確的。
+● (B) 胃壁細胞流失（正確）
+○ 胃壁細胞（Parietal cells）負責分泌 內在因子（Intrinsic factor,
+IF） 和 胃酸（HCl）。自身免疫攻擊胃壁細胞會導致其流失，影響
+B12 的吸收，因此這個選項也是正確的。
+● (C) 內在因子生成受損（正確）
+○ 內在因子（Intrinsic Factor, IF）是維生素 B12 吸收所必需的。由
+於自身免疫反應攻擊胃壁細胞，內在因子分泌減少，導致 B12
+吸收障礙，進而引起 巨球性貧血，因此這個選項也是正確的。
+● (D) 小球性低色素性貧血（Microcytic hypochromic anemia）（錯誤）
+○ 小球性低色素性貧血 通常見於 缺鐵性貧血（Iron Deficiency
+Anemia, IDA） 或 慢性病貧血（Anemia of Chronic Disease,
+ACD），而 惡性貧血屬於巨球性貧血（Megaloblastic anemia）
+，特徵為紅血球變大、染色正常或過度染色（Normochromic or
+Hyperchromic），不會出現小球性低色素的變化，因此這個選項
+是最不可能的。
+結論：
+惡性貧血的典型特徵是巨球性紅血球，而非小球性低色素性紅血球，因此 (D)
+是最不可能出現的特徵。",血液病理學(I) (紅血球及凝血疾病),蔡志仁,
+21,The bone marrow of severe aplastic anemia is usually occupied by:,fat cells,erythroid precursors,myeloid precursors,Langhans giant cells,A,"根據講義的圖示，severe aplastic anemia的病患，其Bone marrow biopsy可
+以看到hypercellular的現象，且幾乎都是由脂肪細胞(fat cells)所組成。",血液病理學(I) (紅血球及凝血疾病),蔡志仁,
+22,"For a patient with anemia and a mean corpuscular volume (MCV) < 80 fL,the conditions to be considered do not include:",Iron deficiency anemia,Anemia of chronic disease,Thalassemia,Vitamin B12 deficiency,D,(D) vit B12 不足是大球性貧血的特徵,紅血球疾病(I) (貧血概論、再生不良性貧血及營養性貧血),葉宗讓,
+23,"Miss Chang, a young woman recently diagnosed with iron deficiency anemia (IDA), is unlikely to experience which of the following?",smooth tongue,extremely excited and flushed skin,spoon-shaped nails,pagophagia,B,(A)(C)(D)皆為IDA的臨床表徵。,紅血球疾病(I) (貧血概論、再生不良性貧血及營養性貧血),葉宗讓,
+24,"Miss Wang was hospitalized due to anemia. After a series of related examinations, an esophagogastroduodenoscopy (EGD) examination revealed chronic atrophic gastritis. Which of the following is a possible cause of her condition?",Iron deficiency,Autoimmune destruction of parietal cells,Gastric cancer,Folate deficiency,B,(B)正確,紅血球疾病(I) (貧血概論、再生不良性貧血及營養性貧血),葉宗讓,
+25,"A 58-year-old female patient came to the clinic with symptoms of progressive abdominal fullness, fatigue, and poor appetite in the past 3 months. Physical exams revealed pale conjunctiva and palpable spleen.The lab exams showed WBC 186,500/μL, hemoglobin 8.7 g/dL, and platelet 646,000/μL. The WBC classification revealed blast 2%,promyelocyte 3%, myelocyte 8%, metamyelocyte 13%, band 17%,segment 38%, basophil 5%, eosinophil 8%, monocyte 4%, and lymphocyte 2%. Bone marrow exams showed blasts 4%. The cytogenetic study revealed t(9;22)(q34;q11), and the molecular study revealed positive for bcr-abl fusion transcript. Considering the first-line therapy for this patient,which of the following is recommended currently?",bcr-abl tyrosine kinase inhibitor,Hydroxyurea,Interferon alpha,Allogeneic hematopoietic stem cell transplantation,A,"考古題 由染色體 t(9;22)及基因 BCR-ABL positive 可知應為 CML,目前的主
+要治療是使用 TKI",白血球疾病(III) (慢性白血病及慢性骨髓增生疾病),劉益昌,
+26,"A 61-year-old male patient came to the clinic with symptoms of persistent facial flushing. Physical exams revealed BP 140/80 mmHg and palpable spleen about 1 fb below the left costal margin. The lab exams showed WBC 13,900/μL, segment 73%, lymphocyte 17%, monocyte 6%, no immature cells, hemoglobin 20.3 g/dL, hematocrit 60.9%, MCV 88.7 fL,and platelet 461,000/μL. Bone marrow exams revealed hypercellularity with trilineage growth including prominent erythroid, granulocytic, and megakaryocytic proliferation. The molecular study revealed positive for JAK2V617F mutation. Which of the following is NOT true regarding the diagnosis and treatment of this patient?",Evaluation of cardiovascular risks,Low dose aspirin,Anagrelide,Phlebotomy,C,"劉益昌老師的考古題~~看到
+1. 紅血球、顆粒球、巨核細胞都增生，
+2. JAK2 V617F突變:判斷是polycythemia vera
+治療指標:
+1. 低劑量Aspirin
+2.評估心血管疾病風險:Low risk 需要放血 (Phlebotomy)，High risk 考慮降血
+球藥物
+Anagrelide是Essential Thrombocytosis的二線藥物",白血球疾病(III) (慢性白血病及慢性骨髓增生疾病),劉益昌,
+27,Which of the following statements regarding chronic lymphocytic leukemia is NOT true?,It is commonly seen in patients with age more than 65 years old,Smudge cells could be found in peripheral blood smear,del(17p) or TP53 mutation is a good prognostic factor,"Anemia and thrombocytopenia could be seen in patients with Rai stage III/IV or Binet stage C, and is associated with a worse prognosis.",C,(C) del(17p) or TP53 mutation is a unfavorable prognostic factor,白血球疾病(III) (慢性白血病及慢性骨髓增生疾病),劉益昌,
+28,Which of the following statements about thalassemia is INCORRECT?,Normal HbF percentage and reduced HbA2 percentage are found in Hb electrophoresis measurement in β-thalassemia major patients.,Human β-globin gene (HBB) is on chromosome 11.,Human α-globin genes (HBA1 (α1) and HBA2 (α2)) are on chromosome 16. Most mutations are deletion mutations inα-thalassemia patients.,Severe α-thalassemia presents with hydrops fetalis and with high Hb Bart's in the blood.,A,(A)β-thalassemia major patients的HbF、HbA2都會上升,紅血球疾病(II) (溶血性貧血),邱世欣,
+29,Which of the following statements about hemolytic anemia is INCORRECT?,Glucose-6-phosphate dehydrogenase (G6PD) deficiency is inherited in an X-linked pattern. The prevalence of G6PD deficiency was 3%among males in Taiwan.,Echinocytes can be found in red blood cells in pyruvate kinase (PK)deficiency patients.,Howell-Jolly body can be found due to the formation of methemoglobin in G6PD deficiency patients.,Cold-type autoimmune hemolytic anemia can be related to mycoplasma infection,C,"選項C應改為Heinz body, 其餘選項皆對",紅血球疾病(II) (溶血性貧血),邱世欣,
+30,"Which of the following statements about hereditary spherocytosis is INCORRECT?
+
+https://raw.githubusercontent.com/jimmy0922236561-cmd/my-quiz-website/main/quize_image/Block11_112_Mid_30.jpg","Ankyrin, spectrin, or band3 protein defect","Clinical triad: anemia, jaundice and splenomegaly",Mostly Intravascular hemolysis,Abnormal osmotic fragility test and high red blood cell MCHC (mean corpuscular hemoglobin concentration) value,C,,紅血球疾病(II) (溶血性貧血),邱世欣,
+31,Which of the following statements has the least association with leukocyte change?,"Neutrophil leukocytosis in an adult: WBC 18,000/uL, segment 85%",20% atypical lymphocytes in peripheral blood: EB virus infection,Corticosteroid treatment: increased lymphocyte count (lymphocytosis)in peripheral blood,Bacterial infection: high leukocyte alkaline phosphatase (LAP) score in peripheral white blood cells,C,(C) Corticosteroid 會造成 lymphocytopenia,白血球疾病(I) (白血球良性異常),邱世欣,
+32,Which of the following has the least association with severe congenital neutropenia?,ELANE gene defect,ANC (absolute neutrophil count) ≤ 0.5 x 109/L,Myelocyte maturation arrest in bone marrow,Disease cured by antibiotics prophylaxis,D,,白血球疾病(I) (白血球良性異常),邱世欣,
+33,Which of the following has the least association with leukocyte change/disease?,"Increased atypical lymphocyte: EB virus, cytomegalovirus (CMV),hepatitis A virus infection","Hyperimmunoglobin E syndrome: leukocyte chemotaxis defect,eosinophilia","Chediak-Higashi syndrome: leukocyte lysosome function defect,no granules in leukocyte cytoplasm","Chronic granulomatous disease (CGD): leukocyte NADPH oxidase pathway defect, checked by nitroblue tetrazolium test (NBT)",C,"(C) Chediak-Higashi syndrome: leukocyte lysosome function defect,
+no granules in leukocyte cytoplasm",白血球疾病(I) (白血球良性異常),邱世欣,
+34,"Which of the following about hematopoietic stem cell transplantation is INCORRECT?
+
+https://raw.githubusercontent.com/jimmy0922236561-cmd/my-quiz-website/main/quize_image/Block11_112_Mid_34.jpg","The most common acute GvHD sites: skin, GI tract, and liver.","Prevention of acute graft-versus-host disease (GvHD) after hematopoietic stem cell transplantation by drugs, such as cyclosporine,methotrexate (MTX), and cyclophosphamide.","In healthy donors, the amount of CD34 (+) cells in the white blood cells of peripheral blood is about 1%.",Peripheral blood hematopoietic stem cell transplantation is more likely to cause GvHD compared to that in bone marrow or umbilical cord blood hematopoietic stem cell transplantation.,C,0.01% in peripheral blood,造血幹細胞移植概論,邱世欣,
+35,Which of the following statements about the preparation management for hematopoietic stem cell transplantation is INCORRECT?,"Commonly used 10 HLA matches including Class I: HLA-A, B, C and Class II: HLA DR, DQ are located on chromosome 6.","Generally, the probability of perfect HLA matches of HLA-A, B, and DR among siblings is 15%.","High-dose chemotherapy and/or whole body irradiation, and ATG(anti-thymocyte globulin) are commonly used for pre-transplant conditioning therapy in allogeneic hematopoietic stem cell transplantation.",Umbilical cord blood hematopoietic stem cell transplantation has a lower HLA matching requirement compared to that in peripheral blood hematopoietic stem cell transplantation and bone marrow hematopoietic stem cell transplantation.,B,(B)兄弟姐妹間HLA完全相合的比例為25%,造血幹細胞移植概論,邱世欣,
+36,Which of the following statements about peripheral blood hematopoietic stem cell transplantation isINCORRECT?,More amount of peripheral lymphocytes are collected in peripheral blood hematopoietic stem cell harvest compared to that in bone marrow or cord blood hematopoietic stem cell harvest.,Autologous hematopoietic stem cell transplantation has a higher disease relapse rate when compared to allogeneic hematopoietic stem cell transplantation in the treatment of acute leukemia.,Umbilical cord blood hematopoietic stem cell transplantation has a longer neutrophil recovery period and higher risk of infection compared to peripheral blood hematopoietic stem cell transplantation or bone marrow hematopoietic stem cell transplantation.,Two days of G-CSF are used for peripheral blood hematopoietic stem cells harvested in healthy donors.,D,"(D)錯誤，健康捐贈者進行周邊骨髓幹細胞移植時，需要施打G-CSF連續五天
+，才能收集幹細胞。",造血幹細胞移植概論,邱世欣,
+37,"Regarding the characteristics of Immune Thrombocytopenic Purpura (ITP),which of the following statements is correct?",Splenectomy is the first-line treatment for acute immune thrombocytopenic purpura in adults.,Only 20% of pediatric acute immune thrombocytopenic purpura cases will achieve spontaneous remission.,Treatment of acute immune thrombocytopenic purpura may include corticosteroids or immunoglobulin infusion.,Thrombopoietin receptor agonists (TPO receptor agonists) are recommended only during the acute phase and not for chronic immune thrombocytopenic purpura.,C,"(C) Acute ITP治療方式包含IVIG or steroids。
+(孩童ITP有80%是acute；成人ITP有50%是acute)
+(A) 成人ITP一般會先用Steroids ± IV anti-D、Steroids ± IVIG，再來會使用
+TPO receptor agonists、rituximab，必要時才會考慮splenectomy。
+(D) TPO建議使用在慢性，急性見仁見智，文獻沒提。
+(B) 80% of pediatric acute immune thrombocytopenic purpura cases
+will achieve spontaneous remission.",血液凝固疾病,林佩瑾,
+38,"Regarding the management of Deep Vein Thrombosis (DVT), which of the following treatment options can be considered?",Intravenous heparin infusion,Subcutaneous injection of low molecular weight heparin (LMWH),Oral anticoagulants (OACs),All of the above,D,"由這張圖可見治療DVT及PE可使用LMWH,vitamin K antagonist和DOACs。
+所以A,B,C都有喔！",血液凝固疾病,林佩瑾,
+39,"A 3-year-old girl presents with frequent nosebleeds and is brought to the clinic. Physical examination reveals bruising on her body. The mother states that the girl has been prone to bruising since infancy, but there is no family history of bleeding disorders. Blood tests show normal complete blood count (CBC), prothrombin time (PT), and activated partial thromboplastin time (aPTT). What is the most likely diagnosis for this girl?",Immune Thrombocytopenic Purpura (ITP),Congenital hemophilia (Factor VIII or IX deficiency),Acute leukemia,Glanzmann thrombasthenia,D,,血液凝固疾病,林佩瑾,
+40,"According to Ann-Arbor staging system, which stage is it for a 40 years old male patient of diffuse large B cell lymphoma only neck and abdominal lymph nodes involvement, ECOG: 1, LDH: 560 IU/L (reference range 125-220 IU/L), B2-microglobulin: 315 ug/dl (normal range 60-216 ug/dl)?",I,II,III,IV,C,"involve neck and abdominal lymph nodes
+  both sides of diaphragm
+  stage III",惡性淋巴瘤及多發性骨髓瘤,蕭惠樺,
+41,What is the IPI score for this patient?,1,2,3,4,A,此題申覆中,惡性淋巴瘤及多發性骨髓瘤,蕭惠樺,
+42,Which symptom is not the common presentation of multiple myeloma?,Leukocytosis,anemia,bone pain,renal function impairment,A,,惡性淋巴瘤及多發性骨髓瘤,蕭惠樺,
+43,Which statement about TRAIL (transfusion-associated acute lung injury) is wrong?,Associated with anti-platelet antigen,always happens within 1 day transfusion,mostly induced by blood product with plasma,associated with special HLA typing,A,"(A)Due to the reaction of leukoagglutinin from the donor to recipient
+leukocytes",輸血醫學,蕭惠樺,
+44,Which type of transmitted disease is the most common in recent transfusion medicine?,HBV,HCV,HIV,bacteria,D,,輸血醫學,蕭惠樺,
+45,Which step should not be avoided in the transfusion reaction?,Stop transfusion and remove transfusion IV set,Close monitor vital signs,Return remained blood to the blood bank for survey,Alert urine color,"B,C,D","題目為should not be avoided，翻譯為不應該避免，雙重否定下表示
+要一定要做的事項，故(B)(C)(D)都是。
+相對的(A)才是要避免的事項，在停止輸血的同時，IV set要留在病人身上不
+應移除，才可透過管路給予灌流維持血壓穩定，保留腎臟功能。
+（原答案為 A，申覆後改為 B,C,D）",輸血醫學,蕭惠樺,
+46,"Which of the following findings is characteristic of disorders of platelets or vessels and is commonly persistent and often profuse, but is minimal in disorders of coagulation?",Bleeding from superficial cuts and scratches,Superficial ecchymoses,Delayed bleeding,Hemarthrosis,A,"如講義中的表格所述：Bleeding from superficial cuts and scratches在
+disorders of platelets or vessels的情況下通常是persistent且profuse；但在
+disorders of coagulation則是minimal，故答案為(A)",臨床技能：病史問診及理學檢查,王慧晶,
+47,Enlargement of the left supraclavicular lymph node is most commonly associated with which type of malignancies?,Thoracic malignancies,Abdominal malignancies,Head and neck malignancies,Pelvic malignancies,B,"Enlargement of the left supraclavicular lymph node (Virchow’s node)常和
+abdominal malignancy有關，例如胃癌。",臨床技能：病史問診及理學檢查,王慧晶,
+48,"Which of the following correctly describes the significance of Castell's point in clinical practice?
+
+https://raw.githubusercontent.com/jimmy0922236561-cmd/my-quiz-website/main/quize_image/Block11_112_Mid_48.jpg",It is used to evaluate liver enlargement through percussion during expiration.,It is a specific anatomical location used to detect splenomegaly through percussion.,It is located in the right upper quadrant and is used for detecting kidney anomalies.,It is used for auscultation to identify respiratory abnormalities.,B,"Castell's point is located at the lowest intercostal space in the left anterior
+axillary line. It is used in Castell's sign, a clinical test to detect
+splenomegaly (enlarged spleen) through percussion.
+Procedure:
+1. The examiner percusses Castell's point during both normal
+respiration and deep inspiration.
+2. Normal finding: The percussion note remains resonant during both
+phases.
+3. Positive Castell's sign: A shift from a resonant to a dull note on
+inspiration suggests splenomegaly.",臨床技能：病史問診及理學檢查,王慧晶,
+49,Which of the following statements about blood sample types is correct?,Plasma contains clotting factors.,Serum is the preferred sample type for coagulation tests.,Serum is the preferred sample type for urgent biochemical tests.,Serum is unsuitable for biochemical testing.,A,"(A)選項Plasma contains clotting factors正確，而serum=plasma-clotting
+factors
+其他錯誤選項應改為：
+(B) Plasma is the preferred sample type for coagulation tests.
+(C) Plasma is the preferred sample type for urgent biochemical tests.
+(D) Serum is suitable for biochemical testing.",Clinical skills：血液及生化數值分析,陳昭儒,
+50,Which of the following tests cannot be performed using a plasma sample?,Creatinine (Cr).,Potassium (K) measurement.,Differential count (DC) of WBCs.,Liver enzyme tests (GOT/GPT),C,,Clinical skills：血液及生化數值分析,陳昭儒,
+51,The test for triglycerides (TG) falls under which category?,Hematology.,Biochemistry.,Coagulation.,Microbiology.,B,,Clinical skills：血液及生化數值分析,陳昭儒,
+52,Which of the following requires a whole blood sample for accurate testing?,Sodium (Na).,Platelet count.,Bilirubin.,Blood urea nitrogen (BUN).,B,,Clinical skills：血液及生化數值分析,陳昭儒,
+53,Which type of blood cell is best identified using manual microscopic examination after an abnormal flag in automated blood analysis?,Platelets.,Lymphocytes.,Blast cells.,Monocytes.,C,,Clinical skills：血液及生化數值分析,陳昭儒,
+54,Which of the following tests requires precise adherence to the blood-to-anticoagulant ratio during collection?,Serum sodium (Na),Prothrombin time (PT),Cholesterol,Red blood cell count (RBC),B,"測量coagulation testing相關數值需要將血液與sodium citrate(抗凝劑)以9:1
+的比例混合",Clinical skills：血液及生化數值分析,陳昭儒,
+55,What kind of inspection item is the most useful tool for diagnosing hereditary spherocytosis (HS)?,Hemoglobin electrophoresis,Direct antiglobulin (Coombs’ test),Indirect bilirubin test,Erythrocyte fragility test,D,"(A) hemoglobin electrophoresis 是用來檢查有沒有thalassemia
+(B) Coombs’ test 是用來檢查有沒有AIHA
+(C) indirect bilirubin test 是用來確認是溶血性還是肝膽性黃疸
+(D) 正確",實驗室檢查要點：貧血疾病/凝血疾病/白血病,黃莉文,
+56,"When a 5-year-old boy with G-6-PD deficiency is challenged with infection(oxidative stress), which lab data would be changed in the earlier stage?",Hb,reticulocyte,haptoglobin,indirect bilirubin,C,溶血性貧血使haptoglobin消耗而濃度下降,實驗室檢查要點：貧血疾病/凝血疾病/白血病,黃莉文,
+57,"When the patient's RDW (red cell distribution width) increases from 14%(normal value) to 20 %, what kind of disease is the most likely to be?",G-6-PD deficiency with stable state,Anemia of Chronic Disease,Thalassemia,Iron Deficiency Anemia,D,"MCV下降-> 看RDW
+RDW上升-> 懷疑IDA（本題答案）
+IDA檢查有3個主要項目：
+1. Serum ferritin⭣
+2. Serum Fe⭣
+3. TIBC⭡
+（註：Bone marrow iron stain 是最精準的檢測方式）
+此外，
+RDW正常-> 確認Serum ferritin
+Serum ferritin正常-> 高機率是Thalassemia",實驗室檢查要點：貧血疾病/凝血疾病/白血病,黃莉文,
+58,What is the detection sensitivity for the APTT test？,less than 10%,30%,50%,80%,B,,實驗室檢查要點：貧血疾病/凝血疾病/白血病,黃莉文,
+59,The intravascular half-life of clotting factor VII is about 5 hours. Which test is directly correlated with this fact?,Bleeding time ( BT),Prothrombin time (PT),Thrombin time (TT),Activated partial thromboplastin time (APTT),B,,實驗室檢查要點：貧血疾病/凝血疾病/白血病,黃莉文,
+60,"The APTT mixing (correction) test helps differentiate between hemophilia A and Christmas disease.According to the fact, which plasma added to this test in patients with hemophilia A will show normal results？",fresh normal plasma,aged plasma,absorbed plasma,fresh normal serum,C,"- Hemophilia A：缺少factor 8
+- Hemophilia B (Christmas disease)：缺少factor 9
+- Absorbed plasma吸收血漿：缺乏factor 2, 7, 9, 10
+- Aged plasma老化血漿：缺乏factor 5, 8
+- Hemophilia A+ 吸收血漿校正後，恢復正常
+- Hemophilia B (Christmas disease)+ 老化血漿校正後，恢復正常",實驗室檢查要點：貧血疾病/凝血疾病/白血病,黃莉文,
+61,What is the normal range of the blast in the bone marrow?,less than 1%,less than 5%,less than 10%,less than 20%,B,"正常：Blast<5%
+慢性白血病(CML,CLL): 5-20%
+急性白血病(AML,ALL): >20%",實驗室檢查要點：貧血疾病/凝血疾病/白血病,黃莉文,
+62,What is the most useful biomarker to detect the recurrence of the APL(AML-M3) in the early stage?,RUNX1-RUNX1T1 gene,NPM 1 gene,PML-RARA gene,JAK 2 gene,C,"RUNX1-ETO = RUNX1-RUNX1T1
+(A) RUNX1-RUNX1T1 gene : AML-M2
+(B) NPM 1 gene : AML(all types)
+(C) PML-RARA gene : AML-M3
+(D) JAK 2 gene : Myeloproliferative disease",實驗室檢查要點：貧血疾病/凝血疾病/白血病,黃莉文,
+63,Which of the following tests show an unfavorable prognosis for patients with leukemia?,t(12;21),t(15;17),t(8;21),t(6;9),D,"(A)在ALL是favorable
+(B)在AML是最favorable的APL
+(C)在AML也是相對favorable的",實驗室檢查要點：貧血疾病/凝血疾病/白血病,黃莉文,
+64,Which of the following can inhibit hepcidin and enhance iron absorption via ferroportin？,Erythroferrone,Deferoxamine,Deferasirox,Heparin,A,,貧血藥物,葉竹來,
+65,"Lenograstim, used in Europe, is a glycosylated product of which of the following?",Sargramostim,Fostamatinib,Filgrastim,Pegfilgrastim,C,,貧血藥物,葉竹來,
+66,Which of the following can inhibit the polymerization of hemoglobin S(HbS)?,Dabigatran,Eltrombopag,Hydroxyurea,Plerixafor,C,,貧血藥物,葉竹來,
+67,Which drug's mechanism of action is independent of the endogenous anticoagulant antithrombin?,Apixaban,Dalteparin,Fondaparinux,Heparin,A,,凝血疾病治療藥物,葉竹來,
+68,Which of the following is used to competitively inhibit plasminogen activation？,Abciximab,Aminocaproic acid,Emicizumab,Tirofiban,B,,凝血疾病治療藥物,葉竹來,
+69,Which of the following ADP receptor inhibitors will cause the side effects of leukopenia？,Clopidogrel,Cangrelor,Prasugrel,Ticlopidine,D,ticlopidine有白血球低下的副作用,凝血疾病治療藥物,葉竹來,
+70,Using Desmopressin acetate can increase the activity of which coagulation factor in the blood of mild hemophilia A？,Factor II,Factor VII,Factor VIII,Factor X,C,,凝血疾病治療藥物,葉竹來,
+71,Which of the following drugs requires monitoring of the international normalized ratio (INR)？,Abciximab,Argatroban,Heparin,Warfarin,D,,凝血疾病治療藥物,葉竹來,
+72,Which of the following is used to improve bleeding in patients taking apixaban or rivaroxaban?,Andexanet alfa,Darbepoetin alfa,Glycolepoetin beta,Drotrecogin alfa,A,"老師上課有特別強調這個解毒劑，講義上的敘述直接複製貼上: FDA
+approved [andexanet alfa] in 2018 for reversal of life-threatening
+bleeding in patients treated with apixaban or rivaroxaban",凝血疾病治療藥物,葉竹來,
+73,"In a bone marrow biopsy, if the percentage of myeloblasts is 25%, what is the most correct pathological diagnosis?",Primary myelofibrosis,Chronic myelogenous leukemia,Acute myeloid leukemia,Myelodysplastic syndrome,C,"診斷的 criteria:不成熟骨髓細胞佔骨髓細胞的 20%以上便稱為 AML，必背
+CML 骨髓:
+Markedly hypercellular
+明顯多細胞(骨髓內滿滿都是細胞,密度甚至可達 100%)
+Primary myelofibrosis 原發性骨髓纖維化
+Extensive collagen deposition by non-neoplastic fibroblasts in the marrow.
+骨髓中非腫瘤性纖維母細胞的增生,使過多膠原纖維堆積,導致纖維化
+Myelodysplastic Syndrome (MDS)骨髓發育不良症候群
+BM: Myeloblast < 20% of the overall marrow cellularity.
+在骨髓中:成髓細胞<總骨髓細胞的 20%
+Myeloblast 雖有上升但還不到 20% (還未到 AML 的範圍)",血液病理學(II) (白血球及淋巴結疾病),吳俊杰,
+74,Which of the following statements about non-Hodgkin lymphoma is most correct?,Adult T-cell leukemia/lymphoma is a type of natural killer T-lymphocyte.,Mycosis fungoides is a type of memory B-lymphocyte.,Anaplastic large cell lymphoma is a type of cytotoxic T-lymphocyte.,Burkitt lymphoma is a type of naive B-cell.,C,"(A)Adult T-cell leukemia/lymphoma (ATLL) is caused by HTLV-1
+(B)Mycosis fungoides is a cutaneous T-cell lymphoma derived from CD4+
+T-cells, not B-cells.
+(D)Burkitt lymphoma arises from germinal center B-cells",血液病理學(II) (白血球及淋巴結疾病),吳俊杰,
+75,Which of the following statements about chronic myelogenous leukemia is most correct?,Chronic myelogenous leukemia mainly occurs in children and adolescents.,The bone marrow has significantly fewer cells than normal.,More than 20% of the white blood cells are myeloblasts.,"Chronic myelogenous leukemia tumor cells have a t(9;22)translocation, resulting in a BCR-ABL fusion gene.",D,"(A)主要在成年人
+(B)增生
+(C)AML的特徵",血液病理學(II) (白血球及淋巴結疾病),吳俊杰,
+76,What is the most correct characteristic feature of Hodgkin lymphoma?,The tumor mainly consists of a small number of malignant Reed-Sternberg cells mixed with many other inflammatory cells.,The tumor often presents as systemic multiple lymph node enlargement.,"It has poor response to radiation and chemotherapy, indicating high-grade malignancy.",Nodular lymphocyte-predominant type is closely related to Epstein-Barr virus.,A,,血液病理學(II) (白血球及淋巴結疾病),吳俊杰,
+77,"A 10-year-old boy has an abdominal mass, and the biopsy shows diffuse infiltration of medium-sized lymphoma cells with round nuclei and abundant cytoplasm containing vacuoles or oil droplets, and many mitotic figures and apoptotic bodies. The tumor cells have a t(2;8)translocation involving MYC-IGK fusion.Which of the following statements is most likely to be true?",The tumor cells express CD30.,TdT (terminal deoxynucleotidyl transferase) is positive for tumor cells.,This tumor is a type of T-cell lymphoma.,"The tumor microscopically presents a ""starry sky"" pattern in morphology.",D,"根據題幹中提到10-yo, abdominal mass, medium-sized lymphoma cells
+infiltration, many mitotic figures & apoptotic bodies, translocation, MYC 等
+資訊，可以判斷是 Burkitt lymphoma，而此淋巴瘤的特徵就是 starry sky。",血液病理學(II) (白血球及淋巴結疾病),吳俊杰,
+78,Which of the following statements about primary gastric mucosa-associated lymphoid tissue lymphoma (MALToma) is the least accurate?,It belongs to B-cell lymphoma,The microorganism most closely related to it is Helicobacter pylori,Cytotoxin-associated gene A (CagA) is an important pathogenic gene of its related microorganism,"When it metastasizes, the most common chromosomal abnormality that occurs is t(11;14)",D,"ABC.
+D. t(11;14) 是Mantle Cell Lymphoma",血液病理學(II) (白血球及淋巴結疾病),吳俊杰,
+79,"Regarding follicular lymphoma, which of the following statements is the most correct?",It is a natural killer cell lymphoma,"Typical tumor cells express CD20, CD5, and cyclin D1","The majority of tumors have a translocation involving the BCL2 gene,resulting in overexpression of BCL2",Composed of paraimmunoblasts and prolymphocytes,C,"(A) 錯誤，濾泡性淋巴瘤是 B 細胞來源的腫瘤，不是自然殺手細胞來源
+(B) 錯誤，濾泡性淋巴瘤的細胞表達 CD19、CD20、CD10、BCL6，並不表達
+cyclin D1
+(C) 正確，大多數濾泡性淋巴瘤都有 BCL2 基因轉位，導致 BCL2 過度表現而
+抑制細胞凋亡
+(D) 錯誤，濾泡性淋巴瘤主要由 centrocytes 和 centroblasts 組成，而不是由
+副免疫母細胞和前淋巴細胞組成",血液病理學(II) (白血球及淋巴結疾病),吳俊杰,
+80,Which of the following pairings of special cells with diseases is the most accurate?,Pseudo-Pelger-Huet cell - Chronic lymphocytic leukemia/small lymphocytic lymphoma,Hallmark cell - Anaplastic large cell lymphoma,Mott cell - Hodgkin lymphoma,Reed-Sternberg cell - Multiple myeloma,B,"以下哪種特殊細胞與疾病的配對最準確？
+(A) Pseudo-Pelger-Huet 細胞 - 慢性淋巴細胞白血病/小淋巴細胞性淋巴瘤（
+Chronic lymphocytic leukemia/small lymphocytic lymphoma, CLL/SLL）
+(B) Hallmark 細胞 - 間變性大細胞淋巴瘤（Anaplastic large cell lymphoma,
+ALCL）
+(C) Mott 細胞 - 何杰金淋巴瘤（Hodgkin lymphoma, HL）
+(D) Reed-Sternberg 細胞 - 多發性骨髓瘤（Multiple myeloma, MM）
+正確答案：
+✅ (B) Hallmark 細胞 - 間變性大細胞淋巴瘤（Anaplastic large cell
+lymphoma, ALCL）（最準確）
+解析：
+(A) Pseudo-Pelger-Huet 細胞 - CLL/SLL（錯誤）
+● Pseudo-Pelger-Huet 細胞 是一種 嗜中性球（Neutrophil）核異常變化，
+表現為核呈雙葉或假葉狀（""眼鏡狀""），常見於：
+○ 骨髓增生不良症候群（MDS）
+○ 急性粒細胞白血病（AML）
+○ 化療或其他藥物引起的骨髓毒性
+● CLL/SLL 主要以小型成熟淋巴球（small lymphocytes）和
+Gumprecht's smudge cells（壓碎細胞）為特徵，而非
+Pseudo-Pelger-Huet 細胞。
+🔺 錯誤點：Pseudo-Pelger-Huet 細胞與 MDS 及 AML 相關，而非
+CLL/SLL。
+(B) Hallmark 細胞 - ALCL（正確）
+● Hallmark 細胞 具有以下特徵：
+○ 腎形或馬蹄形細胞核（Kidney-shaped or horseshoe-shaped
+nucleus）
+○ 強烈表達 CD30（TNF 受體家族的一員）
+● 這種細胞是間變性大細胞淋巴瘤（Anaplastic large cell lymphoma,
+ALCL）診斷的關鍵細胞。
+✅ 正確配對！
+(C) Mott 細胞 - Hodgkin lymphoma（錯誤）
+● Mott 細胞（Mott cells） 是一種具有大量免疫球蛋白小泡（Russell
+bodies） 的漿細胞，與慢性發炎或漿細胞疾病（如多發性骨髓瘤） 相關
+，而非 Hodgkin 淋巴瘤。
+● Hodgkin 淋巴瘤的標誌性細胞是 Reed-Sternberg 細胞，而不是
+Mott 細胞。
+🔺 錯誤點：Mott 細胞與漿細胞疾病相關，Hodgkin 淋巴瘤的標誌是
+Reed-Sternberg 細胞。
+(D) Reed-Sternberg 細胞 - Multiple myeloma（錯誤）
+● Reed-Sternberg 細胞（RS 細胞） 是 Hodgkin 淋巴瘤的特徵性細胞，具
+有：
+○ 大型雙核或多核細胞（Owl’s eye appearance，""貓頭鷹眼"" 外
+觀）
+○ CD15、CD30 陽性
+● 多發性骨髓瘤（Multiple myeloma, MM）則以異常增生的漿細胞（
+plasma cells）為特徵，而非 Reed-Sternberg 細胞。
+🔺 錯誤點：Reed-Sternberg 細胞是 Hodgkin 淋巴瘤的特徵，而非
+多發性骨髓瘤。
+結論：
+✅ 最準確的答案是 (B) Hallmark 細胞 - 間變性大細胞淋巴瘤（ALCL）。
+其餘選項的配對不正確，主要錯誤在於與不同的血液疾病混淆。",血液病理學(II) (白血球及淋巴結疾病),吳俊杰,
+81,"Regarding lymphoma and leukemia, which of the following statements about related genes is the least accurate?",Acute myeloid leukemia with t(15;17) has the worst prognosis,Mantle cell lymphoma - t(11;14),Chronic myelogenous leukemia - t(9;22),Follicular lymphoma - t(14;18),A,"(A)錯誤：AML with t(15;17)是預後最好的亞型之一。
+(B)正確：Mantle cell lymphoma 是因 t(11;14) ，導致CCND1(Cyclin D1)
+基因過度表現。除了t(11;14)要記得外，老師上課亦強調
+「Cyclin D1 要反射聯想到Mantle cell lymphoma」。
+(C)正確：CML最典型的特徵就是有t(9,22)，形成費城染色體(Philadelphia
+chromosome)，會進而導致 BCR-ABL 融合基因，但其屬於CML
+中預後良好的亞型（用TKI治療的效果非常好）。
+(D)正確：Follicular lymphoma是Non-HL中最常見的種類，其特色為：
+t(14;18)，進而導致 BCL2 基因過表達。",血液病理學(II) (白血球及淋巴結疾病),吳俊杰,
+82,"A 15-year-old male patient presents with swollen lymph nodes in the neck.A biopsy of the lymph node shows the following appearance under a microscope (Figure 1).What is the most likely pathological diagnosis for this patient?
+
+https://raw.githubusercontent.com/jimmy0922236561-cmd/my-quiz-website/main/quize_image/Block11_112_Mid_82.jpg",Hodgkin lymphoma,Diffuse large B cell lymphoma,Follicular hyperplasia,Burkitt lymphoma,A,"從題目中的右下角可以看到有Reed-Sternberg cell (RS cell)的存在，而RS
+cell 為 Hodgkin lymphoma 的特徵之一
+下圖為講義中的圖片，提供參考",血液病理學(II) (白血球及淋巴結疾病),吳俊杰,
+83,"A 60-year-old male patient presents with a sudden onset of multiple swollen lymph nodes throughout his body over the past month. A biopsy of the lymph node shows the following appearance under a microscope(Figure 2). Immunohistochemical staining reveals that the tumor cells are CD20 positive (+) and CD3 negative (-). Based on the morphology and immunohistochemical results, what is the most likely pathological diagnosis for this patient?
+
+https://raw.githubusercontent.com/jimmy0922236561-cmd/my-quiz-website/main/quize_image/Block11_112_Mid_83.jpg",Hodgkin lymphoma,Diffuse large B cell lymphoma,Follicular hyperplasia,Burkitt lymphoma,B,"病人為60歲中老年男性，且biomarker呈現CD20(+)：
+切片則呈現如講義所示的”large-size tumor cell with vesicular nuclei”：
+結合上述線索可知診斷應為”diffuse large B cell lymphoma”。",血液病理學(II) (白血球及淋巴結疾病),吳俊杰,
+84,"This is a microscopic photograph of a lymph node diagnosed with follicular hyperplasia (Figure 3). The area indicated by the arrow contains heterogeneous cell types. Which of the following cells is least likely to be present in this region?
+
+https://raw.githubusercontent.com/jimmy0922236561-cmd/my-quiz-website/main/quize_image/Block11_112_Mid_84.jpg",Centrocytes,Centroblasts,B cells with Bcl-2(+),Tingible-body macrophages,C,(C )為Follicular lymphoma 特徵，帶BCL2+ marker,血液病理學(II) (白血球及淋巴結疾病),吳俊杰,
+85,"Mr Wnag, a patient with lung cancer, suffered from a skin rash on his head when he took a certain anti-cancer drug. Which one is the most possible drug?",Imatinib,Dasatinib,Vemurafenib,Erlotinib,D,imatinib跟nilotinib會造成紅疹等副作用,癌症標靶及免疫和細胞療法用藥,卓士峯,
+86,Which of the following statements about anti-angiogenesis therapy with bevacizumab is FALSE?,Bevacizumab specifically targets VEGF-A isoforms.,It would remodel vascular structures at tumor sites by normalizing the vasculature.,It induces significant bone marrow suppression,It can synergize with chemotherapy by improving drug delivery.,C,"如圖，anti-VEGF的藥物副作用大部分都跟血管相關，並沒有marrow
+suppression。",癌症標靶及免疫和細胞療法用藥,卓士峯,
+87,"A 68-year-old male, presented to the hematology clinic due to enlarged neck lymph nodes. The pathology of lymph node biopsy revealed malignant lymphoma, CD20(+).Which of the following descriptions is correct?",Rituximab induces disruption of DNA replication in lymphoma cells,CD19 and CD7 are therapeutic targets of T-cell lymphoma,Combinated anti-CD20 monoclonal antibody and chemotherapy improves response rate.,All of the above are correct.,C,"(A) Rituximab屬於單株抗體，誘導免疫反應治療revealed malignant
+lymphoma, CD20(+).
+(B) CD19 and CD7 are therapeutic targets of B-cell lymphoma
+(C) 單株抗體加上化療對於revealed malignant lymphoma, CD20(+)治療效
+果更好。",癌症標靶及免疫和細胞療法用藥,卓士峯,
+88,"Regarding target therapy, which of the following is correct?",Trastuzumab targets HER1 receptors to enhance survival in HER1-positive metastatic breast cancer.,Pazopanib inhibits VEGF receptors and is effective in treating soft tissue sarcomas.,Cetuximab combined with chemotherapy improves outcomes in metastatic colorectal cancer harboring K-ras mutations.,"Nivolumab, an anti-PD-L1 immune checkpoint inhibitor, has shown survival benefits in chemotherapy-resistant melanoma.",B,"(A)HER2
+(B)正確
+(C)有K-ras突變無效
+(D)anti-PD-1",癌症標靶及免疫和細胞療法用藥,卓士峯,
+89,"A 64-year-old male is diagnosed with advanced hepatocellular carcinoma.The medical oncologist suggests drug 1: anti-PDL1, combined with drug 2: anti-VEGF.Which of the following is correct?",Drug 1: nivolumab; Drug 2: cetuximab,Drug 1: ipilimumab; Drug 2: sunitinib,Drug 1: ipilimumab; Drug 2: cetuximab,Drug 1: atezolizumab; Drug 2: bevacizumab,D,"anti-PDL1的藥物有: atezolizumab, Duravalumab, Avelumab
+anti-VEGF的藥物有: Bevacizumab, Ramucirumab (老師有特別介紹的兩
+個), 其餘還有以下表格
+其餘選項
+(A) Drug 1: nivolumab (PD-1 inhibitor) ; Drug 2: cetuximab (EGFR inhibitor)
+(B) Drug 1: ipilimumab (CTLA-4 inhibitor) ; Drug 2: sunitinib (anti-VEGF)
+(C) Drug 1: ipilimumab (CTLA-4 inhibitor) ; Drug 2: cetuximab (EGFR
+inhibitor)",癌症標靶及免疫和細胞療法用藥,卓士峯,
+90,"(Following the previous question) What is the relatively common side effect to be aware of during the treatment, except?",Persistent hypertension despite antihypertensive therapy.,Worsening diarrhea and abdominal pain,Episodes of hypoglycemia with no clear explanation.,New-onset diffuse skin rash.,C,,癌症標靶及免疫和細胞療法用藥,卓士峯,
+91,"Regarding cancer cell therapy, which of the following is correct?
+(a) CIK (cytokine-induced killer) cells are enhanced autologous immune cells with high response rates in solid tumors.
+(b) Blinatumomab is a CD19/CD3 BiTE for chronic lymphoblastic leukemia.
+(c) CAR-T cell therapy is effective in certain hematological malignancies.
+(d) Generally, cell therapy also includes allogeneic stem cell transplantation.",a+c,c+d,b+c+d,a+b+c+d,B,"a. CIK 細胞為強化的自體免疫細胞，但對於固體腫瘤反應率低，針對血液腫
+瘤反應率高
+b. 前半段正確，但 Blinatumomab 主要用於治療 Acute lymphoblatic
+leukemia",癌症標靶及免疫和細胞療法用藥,卓士峯,
+92,Which of the following advanced statements about cancer cell therapy is accurate?,The success of cell therapy in solid tumors matches that observed in hematologic malignancies.,Precision in selecting tumor-specific antigens is essential for reducing off-target effects and would improve treatment outcomes.,"With the development of CAR-T and other cell therapies, the use of allogeneic stem cell transplantation has reduced significantly in hematologic cancer treatment.",Advances in cell therapy uniformly demonstrate high efficacy across all cancer types.,B,"(A)目前 cell therapy 主要應用於hematological malignancies ,solid
+tumor 用Anti-PD1/PDL1
+(C)allogeneic stem cell transplantation 還是常用於hematologic cancer
+(D) cell therapy 目前只有在hematological malignancies 效果較好，在
+solid tumor 治療效果有限",癌症標靶及免疫和細胞療法用藥,卓士峯,
+93,A patient with relapsed acute lymphoblastic leukemia (ALL) receives blinatumomab. What distinguishes BiTE antibodies like blinatumomab from traditional monoclonal antibodies?,They link T-cells to cancer cells for direct cytotoxicity.,BiTE engages both CD19 and CD20 simultaneously.,They act as checkpoint inhibitors to boost T-cell responses.,All of the above are correct.,A,"(B) BiTE engages both CD19 and CD20 CD3 simultaneously.
+(C) They act as checkpoint inhibitors antibody drug to boost T-cell
+responses.",癌症標靶及免疫和細胞療法用藥,卓士峯,

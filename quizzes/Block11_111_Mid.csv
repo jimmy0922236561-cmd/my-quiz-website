@@ -1,0 +1,193 @@
+﻿id,question,option_a,option_b,option_c,option_d,correct_answer,explanation,category,teacher,ai_explanation
+1,"In general,the total blood volume in an average 60kg adult is about___millilters (mL)._","4,500 to 5,500","3,500 to 4,500","6,500 to 7,500","7,500 to 8,500",A,全血的量約佔體重的8%，60kg*0.08=4800(mL)，故選(A),血液生理學(I) (紅血球及白血球),鄭琮霖,
+2,what kinds of plasma protein contribute the most to the colloid osmoti c pressure of the blood?,Albumin,Globulin,Fibrinogen,Cytokine,A,Albumin創造血液中的colloid osmotic pressure 。,血液生理學(I) (紅血球及白血球),鄭琮霖,
+3,Which of the substances required for erythropoiesis will become a cruc ial component of hemoglobin?,Folic acid,Vit. B12,Iron,Copper,C,"Iron forms the nucleus of the iron-porphyrin heme ring + globin chains
+forms hemoglobin.",血液生理學(I) (紅血球及白血球),鄭琮霖,
+4,Which type of white blood cell is more closely associated with allergic r eactions?,Basophils,Eosinophils,Neutrophils,Monocytes,A,,血液生理學(I) (紅血球及白血球),鄭琮霖,
+5,Which type of antibody has the most antigen-binding sites?,IgA,IgM,IgG,IgE,B,"IgM之分子量最大，IgM也為pentamer，有10價，有最多的antigen-bindi
+ng sites。",血液生理學(I) (紅血球及白血球),鄭琮霖,
+6,Which one is the main antibody that newborns can acquire from breast milk?,IgA,IgM,IgG,IgE,A,母乳裡面主要是IgA這應該能考進來的各位一定清楚的ㄅ～,血液生理學(I) (紅血球及白血球),鄭琮霖,
+7,Which membrane protein on vascular endothelial cells acts to decrease platelet plug formation by catalyzing ADP into AMP?,CD42,CD41,CD40,CD39,D,,血液生理學(I) (紅血球及白血球),鄭琮霖,
+8,Which coagulation factor is present in the blood as an inorganic substa nce?,Factor II,Factor IV,Factor VI,Factor VIII,B,常考題！第四凝血因子是鈣離子！,血液生理學(I) (紅血球及白血球),鄭琮霖,
+9,Which membrane protein on vascular endothelial cells functions to inh ibit clotting by interacting with Thrombin?,Thromomodulin,Plasmin,Fibrin,Hemoglobin,A,"血栓調節蛋白(thrombomodulin,TM)於1981年被Esmon 等首次發現，並從
+兔肺中分離，TM是一種廣泛分佈於血管內皮上的糖蛋白，它是凝血酶活化
+的受體和輔助因子凝血酶-TM複合物的形成抑制凝血酶的促凝血功能，而使
+原 本無活性的protein C轉化為activated protein C，從而啟動其強大的抗
+凝血功能。",血液生理學(I) (紅血球及白血球),鄭琮霖,
+10,"When which organ fails, the human body will significantly lose the abili ty to produce clotting factors?",Heart,Kidney,Liver,Pancreas,C,Clotting factors 由肝臟製造,血液生理學(I) (紅血球及白血球),鄭琮霖,
+11,Hemophilia A is primarily caused by the deficiency of which clotting fac tor?,Factor IX,Factor IV,Factor VI,Factor VIII,D,另外也可以參考黃莉文老師的課教APTT校正實驗時就可以把這題拿到喔!,血液生理學(I) (紅血球及白血球),鄭琮霖,
+12,Christmas disease is mainly caused by the deficiency of which clotting f actor?,Factor IX,Factor IV,Factor VI,Factor VIII,A,,血液生理學(I) (紅血球及白血球),鄭琮霖,
+13,Which of the following red blood cell features is LEAST likely present in hereditary spherocytosis?,Less deformable,Enlarge in size,Hyperchromic,Lack of central zone of pallor,B,B: Size is smaller.,血液病理學(I) (紅血球及凝血疾病),蔡志仁,
+14,Extravascular hemolysis is LEAST likely manifested by :,anemia,jaundice,splenomegaly,increased of plasma haptoglobin level,D,,血液病理學(I) (紅血球及凝血疾病),蔡志仁,
+15,Intravascular hemolysis is LEAST likely manifested by,hemosiderinuria,hemoglobinemia,splenomegaly,depletion of plasma haptoglobin,C,,血液病理學(I) (紅血球及凝血疾病),蔡志仁,
+16,"In iron deficiency anemia, the morphology of red blood cells in periphe ral blood smear are LEAST likely manifested by:",small in size,pale-appearing,hypochromic,zone of central pallor is greatly diminished,D,,血液病理學(I) (紅血球及凝血疾病),蔡志仁,
+17,The Heinz body is MOST likely present in the red blood cells of:,sickle cell disease,iron deficiency anemia,hereditary spherocytosis,glucose-6-phosphate dehydrogenase deficiency,D,,血液病理學(I) (紅血球及凝血疾病),蔡志仁,
+18,In long-standing sickle cell disease，a process so-called “autosplenec tomy” may occur and the spleen shows:,malignant change,infarction and fibrosis,edematous and myxomatous change,marked inflammatory reaction,B,"Autosplenectomy :疾病初期，異常的鐮刀型血球積累在脾臟，造成脾臟腫
+大，阻塞久了之後(long-standing)，脾臟缺血造成壞死及脾臟功能消失，
+最後導致脾臟萎縮(晚期)，故以稱之為Autosplenectomy。",血液病理學(I) (紅血球及凝血疾病),蔡志仁,
+19,Which of the following findings is LEAST likely to occur in severe β-thal assemia?,ineffective erythropoiesis,extramedullary hematopoiesis,marked erythroid hypoplasia in marrow,the cortical bone of bone marrow is eroded and produces face and skull skeletal abnormality,C,,血液病理學(I) (紅血球及凝血疾病),蔡志仁,
+20,Which of the following gastric pathological changes is LEAST likely pre sent in pernicious anemia?,chronic atrophic gastritis,loss of parietal cells,megaloblastic changes in mucosal cells,prominent basophils and eosinophils infiltration,D,"由講義可知惡性貧血中的胃內變化有 (A) chronic atrophic gastritis, (C) me
+galoblastic changes in mucosal cells
+又由共筆中可知惡性貧血會導致(B) loss of parietal cells",血液病理學(I) (紅血球及凝血疾病),蔡志仁,
+21,Which components of the vessel wall is MOST likely associated with mi crovascular bleeding in scurvy and the Ehler-Danlos syndrome?,nerve fiber,adipose tissue,collagen fiber,smooth muscle fiber,C,,血液病理學(I) (紅血球及凝血疾病),蔡志仁,
+22,"A 36 years-old female patient came to clinic with chief complaint of pr ogressive exertional dyspnea in recent 3 months. The lab exams showe d RBC 2.54x106/μL(3.8~5.08), hemoglobin 7.2g/dL(11.1~15.1), hemato crit 21.6%(34.7~45.1), MCV 63.6fL(80~100), MCH 25.3pg(27~33), platel et 388000/μL(160~370x103), WBC 5400/μL(4.14~10.52x103). Which of t he following exams is NOT necessary for the diagnosis of her disease?",Hb electrophoresis,Serum folate,Serum ferritin,Stool occult blood,B,"從RBC, Hb, HCT數值都偏低可初步判斷病人有貧血症狀，又MCV也小於正
+常值，故病人為小球性貧血，(B)選項的folate若缺乏易導致的是大球性貧
+血，和病人的疾病較無關。",紅血球疾病(I) (貧血概論、再生不良性貧血及營養性貧血),劉益昌,
+23,Which of the following regarding megaloblastic anemia is NOT true?,It could be presented with neurologic symptoms,It could be caused by folate or cobalamin deficiency,Hypo-segmented neutrophils could be seen in peripheral blood,Bone marrow exam revealed cyto-nuclear dissociation,C,(C) Hyper-segmented neutrophils could be seen in peripheral blood,紅血球疾病(I) (貧血概論、再生不良性貧血及營養性貧血),劉益昌,
+24,Which of the followings regarding severe aplastic anemia is NOT true?,Bone marrow exam revealed hypercellularity without increase of bl asts,Immunosuppressive therapy could be used as first line therapy,Thrombopoietin receptor agonist (eg eltrombopag) is a treatment option,Allogeneic hematopoietic stem cell transplantation should be evalu ated in patients less than 40 years-old.,A,,紅血球疾病(I) (貧血概論、再生不良性貧血及營養性貧血),劉益昌,
+25,"A 61 years-old male patient came to clinic with symptoms of progressi ve abdominal fullness, fatigue, and poor appetite in recent 3 months. P hysical exams revealed pale conjunctiva and palpable spleen. The lab e xams showed WBC 116,500/uL, hemoglobin 9.0 g/dL, platelet 647,000/uL. The WBC classification revealed blast 1%, promyelocyte 2%, myeloc yte 8%, metamyelocyte 13%, band 23%, segment 35%, basophil 5%, eo sinophil 8%, monocyte 3%, and lymphocyte 2% . Bone marrow exams s howed blasts 3%. The cytogenetic study revealed t(9;22)(q34;q11), and the molecular study revealed positive bcr-abl fusion transcript. Consid ering the first line therapy for this patient, which of the followings is rec ommended currently?",bcr-abl tyrosine kinase inhibitor,Hydroxyurea,Interferon alpha,Allogeneic hematopoietic stem cell transplantation,A,"先說結論:由染色體 t(9;22)及基因 BCR-ABL positive 可知應為 CML,目前的
+主要治療是使用 TKI
+推理步驟
+這題是考CML的特色與治療
+(1)疲倦、食慾不振、腹部不適、結膜蒼白、脾腫大
+(2)白血球增多,並且有各種發展階段的 myeloid cell 同時存在
+(3)血小板增多、貧血所以血紅素低
+(4)blast<20%,排除 AML
+(5)染色體 t(9;22)轉位形成費城染色體
+CML治療: Tyrosine kinase inhibitors (TKI)是目前第一線治療,如果是進入
+加速期或芽細胞危象期,可以用 TKI 加化療或其他治療併用。",白血球疾病(III) (慢性白血病及慢性骨髓增生疾病),劉益昌,
+26,"A 64 years-old male patient came to clinic with symptom of persistent facial flushing. Physical exams revealed BP 146/82 mmHg and palpable spleen about 1 fb below left costal margin. The lab exams showed WB C 13,900/μL, segment 74%, lymphocyte 16%, monocyte 6%, no immatur e cells, hemoglobin 20.2 g/dL, hematocrit 60.8% and platelet 478,000/μL.Bone marrow examinations revealed hypercellularity with trilineage growth including prominent erythroid, granulocytic, and megakaryocy tic proliferation. The molecular study revealed positive JAK2 V617F mutation. Which of the followings is NOT true regarding the diagnosis and treatment of this patient?",Evaluate of cardiovascular risks,Low dose aspirin,Anagrelide,Phlebotomy,C,"Hb值、Hematocrit值偏高，紅血球、顆粒球、巨核細胞都增生，JAK2 V61
+7F突變:判斷是polycythemia vera
+治療指標:1. 評估心血管疾病風險 2.低劑量Aspirin 3.放血(Phlebotomy)。
+Anagrelide是Essential Thrombocytosis的二線藥物",白血球疾病(III) (慢性白血病及慢性骨髓增生疾病),劉益昌,
+27,Which of followings regarding chronic lymphocytic leukemia is not tru e?,It is commonly seen in patients with age more than 65 years old,"Lymphocytosis > 5,000/μL in peripheral blood is among the diagno stic criteria","Anemia and thrombocytopenia could be seen in patients with Rai st age III/IV or Binet stage C, and is associated with worse prognosis",del(17p) or Tp53 mutation is a good prognostic factor.,D,(D)應該改為poor prognostic,白血球疾病(III) (慢性白血病及慢性骨髓增生疾病),劉益昌,
+28,Which of the following correlations about hemolytic anemia is least lik ely?,PNH (Paroxysmal Nocturnal Hemoglobinuria): PIG-A gene mutatio n and complement-induced intravascular HA.,Warm-reactive autoimmune HA: IgG autoantibody,Glucose 6-phosphate Dehydrogenase (G6PD) deficiency: intravascu lar hemolysis and high haptoglobin level.,Glucose 6-phosphate Dehydrogenase (G6PD) deficiency: Heinz bo dies in RBC.,C,"(C) Glucose 6-phosphate Dehydrogenase (G6PD) deficiency: intravascu
+lar hemolysis and LOW haptoglobin level.
+不管是血管外溶血或是血管內溶血，haptoglobin都是下降的！",紅血球疾病(II) (溶血性貧血),邱世欣,
+29,Which of the following correlations about thalassemia is incorrect?,"Hb H and a-thalassemia, β4",Increased HbA2 level: α-thalassemia,"HbF: α2γ2, fetal hemoglobin",In Taiwan: α-thalassemia is more common than β-thalassemia,B,"(A)(B)(C)
+(B) β-thalassemia: Increased HbA2 level
+α-thalassemia: Decreased HbA2 level
+(D)台灣Alpha型較多",紅血球疾病(II) (溶血性貧血),邱世欣,
+30,Which of the following correlations about hemolytic anemia is least lik ely?,Hereditary spherocytosis: abnormal osmotic fragility test and low M CHC (mean corpuscular hemoglobin concentration),Sickle cell disease: HbS and sickle red blood cell,"Intravascular hemolysis: hemoglobinuria, hemoglobinemia",Mycoplasma infection: Cold-type autoimmune hemolytic anemia,A,It should be High MCHC,紅血球疾病(II) (溶血性貧血),邱世欣,
+31,Which of the followings is incorrect?,Leukocyte survival period: 1-3 days.,It takes about 6-10 days from early immature myeloid precursor cell s to mature neutrophils.,Circulating neutrophils account for approximately 50~70% of total neutrophils in the body.,Toxic granules and cytoplasmic vacuolation are present in the whit e blood cells in patients with severe staphylococcal infection.,C,,白血球疾病(I) (白血球良性異常),邱世欣,
+32,Which of the following is incorrect?,"Severe infectious mononucleosis can be caused by Epstein-Barr vir us, and atypical lymphocytes can account for more than 20% of white blood cells.",The main lymphocytes infected by Epstein-Barr virus are B lymphoc ytes.,Chronic myelogenous leukemia may result in high white blood cell count >100 x 103/uL and high LAP(leukocyte alkaline phosphatase) sc ore.,Atypical lymphocytes may appear in cytomegalovirus infection.,C,"(A)正確
+(B)正確
+(C)LAP score數值下降
+(D)正確",白血球疾病(I) (白血球良性異常),邱世欣,
+33,Which of the following statements about leukocyte diseases is incorrec t?,"Kostman Syndrome is a congenital neutropenia disease, often ca used by defects in the ELANE gene.",Chronic granulomatous disease (CGD) is due to defect of NADPH o xidase pathway.,"Leukocyte adhesion deficiency 1 is due to defect of CD11/CD18 B2 i ntegrin on white blood cells, resulting in abnormal binding to ICAMs o n vascular endothelial cells, and decrease of peripheral blood leukocyt es.","Chediak-Higashi syndrome contains large granules in cytoplasm of leukocytes, which is due to defective lysosomal regulator trafficking protein.",C,,白血球疾病(I) (白血球良性異常),邱世欣,
+34,Which of the following combinations regarding hematopoietic stem ce ll transplantation is incorrect？,Prevention of graft-versus-host disease (GvHD) after hematopoietic stem cell transplantation: Busulfan and TBI (Total body irradiation).,"Common acute GvHD sites: skin, GI tract, liver.",Peripheral blood hematopoietic stem cell collection in healthy don or: using G-CSF and leukapheresis.,"Related molecules of hematopoietic stem cell homing to bone mar row: CXCR4, CXCL12",A,（A)老師上課強調cyclosporine和Methotrexate是較常使用的藥物,造血幹細胞移植概論,邱世欣,
+35,Which of the following is incorrect about hematopoietic stem cell trans plantation?,Allogeneic hematopoietic stem cell transplantation is associated wi th higher treatment-related mortality compared to that in autologous stem cell transplantation.,"In healthy donor, the amount of CD34(+) cells in white blood cells of peripheral blood is about 0.001%",Peripheral blood hematopoietic stem cell transplantation is less like ly to cause graft-to-host disease compared to that in umbilical cord bl ood transplantation.,Peripheral blood hematopoietic stem cell transplantation has faster neutrophil recovery compared to that in bone marrow hematopoietic s tem cell transplantation and umbilical cord blood transplantation.,C,"(C) 周邊血液(PB)的GVHD風險比臍帶血(UCB)還高，風險排名：PBSC>BM
+>UCB，故(C)錯。",輸血醫學,蕭惠樺,
+36,Which of the followings is incorrect regarding the preparation process for hematotopoietic stem cell transplantation?,"Commomly used 10 HLA matches include Class I：HLA-A, B,C and Class ll：HLA-DR,DQ.","HLA-A,B,and DR from father or mother are inherited together as an overall manner(en bloc) haplotype.","Hematopoietic stem cell transplantation from unrelated donor requ ires high resolution HLA matching,such as HLA-A：02：10.",Umbilical cord blood transplantation has higher HLA matching req uirement compared to that in peripheral blood hematopoietic stem cel l transplantation and bone marrow hematopoietic stem cell transplant ation.,D,臍帶血的限制較寬～,造血幹細胞移植概論,邱世欣,
+37,Which of the following is true about the disease characteristics of imm une thrombocytopenic purpura (ITP)?,Eighty percent of cases of acute immune thrombocytopenic purpur a (ITP) in children will become chronic immune thrombocytopenic pur pura (ITP),Thrombopoietin receptor agonist (TPO-RA) is not helpful in the trea tment of immune thrombocytopenic purpura,Eighty percent of adult acute immune thrombocytopenic purpura c ases resolve spontaneously,Steroids or immunoglobulin infusions are the first-line treatment fo r acute immune thrombocytopenic purpura,D,"(A)(C) 兒童ITP約80%為急性，20%為慢性，其中兒童急性ITP約有80%可自
+行緩解；成人ITP則急性、慢性各佔50%
+(B)(D) ITP的治療選項包含觀察、類固醇、IVIG、免疫抑制療法、脾臟切除
+及TPO receptor agonist，且類固醇及IVIG列為血小板低於20000時的初始
+治療選項",血液凝固疾病,林佩瑾,
+38,Which of the following conditions is considered a congenital platelet d ysfunction,Essential thrombocythaemia,von-Willebrand disease,Congenital hemopilia,Glanzmann Thrombasthenia,D,"(A)血小板過多症但功能正常，造成過度凝血
+(B)(C)是凝血因子異常
+(D)先天是血小板功能不全",血液凝固疾病,林佩瑾,
+39,"A 58-year-old woman who is on postmenopausal hormone therapy an d has no history of hypertension or diabetes. Hospitalized with a broke n thigh in a car accident, and suddenly having difficulty breathing on th e third day of bed rest after surgery, followed by coughing up blood, w hich is the most likely cause and the right management?","Asthma attacks, inhaled steroids should be given immediately.","Acute pulmonary embolism, vital signs should be measured immedi ately and CT or echocardiography should be scheduled as soon as pos sible.","Lobar pneumonia, she should be given immediately with broad-spe ctrum antibiotics.","Acute pulmonary embolism, blood should be drawn immediately f or D-dimer, and if normal, acute pulmonary embolism can be exclude
+d.",B,"考古微改編之老師人好好Ｔ Ｔ。
+＿
+已知病人因車禍住院臥床，第三天時突然喘起來，隨之而來是咳血。由病史
+來判斷，相對於氣喘或是pneumonia，應該是VTE的機會比較高。因此我們
+可以先往pulmonary embolism的方向去思考。以下是老師上課ppt的思考
+流程圖，並且把與本題case相關的項目圈起來如下：
+又加上上課講義提及「D-Dimer is unlikely to be useful in very elderly pat
+ients or in hospitalized patients with suspected VTE」（引用如下圖），
+所以病人最好的下一步處置就是做進一步的影像檢查。",血液凝固疾病,林佩瑾,
+40,"According to Ann-Arbor staging system, which stage is it for a 52 years old male patient of diffuse large B cell lymphoma only neck nodes and bone marrow involvement?",I,II,III,IV,D,keyword是bone marrow involvement，選Ｄ,惡性淋巴瘤及多發性骨髓瘤,蕭惠樺,
+41,"With good performance, which induction treatment protocol is best fo r this patient?",supportive care only,systemic chemotherapy with CHOP,Rituximab plus chemotherapy,stem cell transplant,C,,惡性淋巴瘤及多發性骨髓瘤,蕭惠樺,
+42,Which symptom is not the common presentation of multiple myelom a?,Frequent infection,Anemia,Bone pain,Leukocytosis,D,"(A)(D)在上面沒有提到，需要自己去判斷。Multiple myeloma屬於Maligna
+nt proliferation of plasma cell，因此會造成患者免疫不佳，容易反覆感
+染，因此(A)選項正確，而Mutiple myeloma增加的是 Plasma cell，屬於Ly
+mpocyte，所以Leukocytosis應改為Lymphocytosis。",惡性淋巴瘤及多發性骨髓瘤,蕭惠樺,
+43,Which statement about TRALI is wrong?,By anti-leukocytes antigen,always happens within 1 day transfusion,mostly induced by blood product with plasma,associated with special ABO blooding typing,D,"(A) 講義上有說是因為leukoagglutinin反應造成
+(D) 應改為specific HLA typing
+(B) 此選項有人申覆，認為選項的1天內範圍有點廣，不符合ppt中的<6hr內
+100%發生，所以要看老師後續回覆
+蕭惠樺老師回覆：
+講義上寫的大都發生在六小時內, 因此選項中B: 發生在一天內,應屬正確,因此
+答案應該還是維持D
+(C) 從下圖也可看到大部分是因為plasma輸注所引起的現象",輸血醫學,蕭惠樺,
+44,Which type of transmitted disease is the most in recent transfusion me dicine?,HBV,HCV,HIV,bacteria,D,從圖表可以看出bacteria的發生機會是四個選項中最高的,輸血醫學,蕭惠樺,
+45,Which method is used to prevent contamination of blood product?,Stop transfusion and remove transfusion iv set,Close monitor vital sign,Return remained blood to blood bank for survey,Alert urine color,A,,輸血醫學,蕭惠樺,
+46,Which of the following is incorrect regarding B symptoms of lymphom a?,Fever > 37.8°C,Pel-Ebstein fever is a fever pattern associated with lymphoma,Night sweating,Body weight loss: a weight loss exceeding 10% of body weight with in six months.,A,"考古題 M107,M108 考過，M108 還寫錯老師名字。
+(A)B symptoms: 不明原因發燒超過38°C、夜間盜汗、6個月體重降超過10
+%
+(B)上課沒提。補充: 特異型的發燒型態，多在 hodgkin lymphoma 的患者
+上出現，以一周或更長的時間體溫高低變化為特徵，兒童常可以看到高溫一
+周緊接著又低溫一周。",臨床技能：病史問診及理學檢查,王慧晶,
+47,Which of the following statements is incorrect?,Significant lymph node enlargement is defined as greater than one centimeter.,"Infectious or inflammatory conditions often cause lymph node enla rgement with redness, warmth, and pain.",Virchow’s node refers to lymph node enlargement below the clavi cle and is commonly caused by lung cancer,Enlargement of neck lymph nodes most commonly indicates head and neck cancer,C,老師投影片還有共筆都沒有，參考醫學系M108期中考古題,臨床技能：病史問診及理學檢查,王慧晶,
+48,Which of the following statements is incorrect?,Koilonychia is a skin manifestation of iron deficiency anemia.,Chronic leg ulcer is a skin manifestation of sickle cell anemia.,Atrophic glossitis is a tongue manifestation of magnesium deficien cy.,Facial plethora is a skin manifestation of Polycythemia Vera.,C,Atrophic glossitis常見於惡性貧血,Clinical skills：血液及生化數值分析,陳昭儒,
+49,Which of the following statements is correct?,Plasma lacks clotting factors.,Serum lacks clotting factors.,Serum samples should not be used for testing blood electrolytes.,Serum samples can be used for coagulation tests like PT and aPTT.,B,,Clinical skills：血液及生化數值分析,陳昭儒,
+50,Which of the following blood cell types cannot be directly reported by automated blood analyzers and requires manual microscopic confirma tion?,Neutrophil,Lymphocyte,Eosinophil,Blast,D,,Clinical skills：血液及生化數值分析,陳昭儒,
+51,Which one is the most correct regarding PET?,"Positron and electron undergo photoelectric effect, then 511 keV p hoton and electron emit in a opposite direction.","Nowadays, the most used radiopharmaceutical is C-11 choline.","FDG is specific to cancer cells, thus it can differentiate malignancy fr om inflammatory status clearly.","The ""CT"" in PET/CT scan can provide anatomical localization and att enuation correction.",D,"- Function of CT:
+- Attenuation correction: CT can distinguish between differ
+ent types of tissues, such as bones, soft tissues, and air-fill
+ed spaces. Each of these tissues attenuates photons differ
+ently.
+- Anatomical localization: The CT images provide detailed a
+natomical information that helps in precisely localizing ar
+eas of increased metabolic activity detected by the PET sc
+an.",Clinical skills：血液及生化數值分析,陳昭儒,
+52,Which of the following tests cannot be performed with a serum sampl e?,Creatinine,Complete Blood Count (CBC),Sodium(Na),Bilirubin,B,"(A)(C)(D)是生化檢驗項目，可以用緊急生化血漿(綠色管)或血清(黃色管)
+(B) CBC只能用全血(紫色管)，不然就看不到血球了",Clinical skills：血液及生化數值分析,陳昭儒,
+53,Which of the following tests cannot be performed with a serum sampl e?,Creatinine,Complete Blood Count (CBC),Sodium (Na),Bilirubin,B,Serum內沒有血球，所以不能測CBC,Clinical skills：血液及生化數值分析,陳昭儒,
+54,Which of the following tests belongs to the category of biochemical te sting?,Sodium(Na),Bilirubin,Creatinine,All of the above,D,經過那麼多次PBL，這幾個應該不陌生吧,Clinical skills：血液及生化數值分析,陳昭儒,
+55,Which of the following peripheral blood test can reflect whether an an emic patient’s bone marrow is compensating normally?,haptaglobin,Hb level,reticulocyte count,indirect bilirubin,C,網狀紅血球可以用來判斷骨髓代償能力,實驗室檢查要點：貧血疾病/凝血疾病/白血病,黃莉文,
+56,Which of the following test results is most consistent with the characte ristics of β-thalassemia minor?,MCV less than normal，Hb A2 greater than normal,MCV less than normal，Hb A2 less than normal,MCV greater than normal，Hb A2 greater than normal,MCV greater than normal，Hb A2 less than normal,A,"β-thalassemia屬於小球性貧血(MCV<80fL)
+β-thalassemia minor血紅素電泳顯示HbF和HbA2輕微上升",實驗室檢查要點：貧血疾病/凝血疾病/白血病,黃莉文,
+57,"A patient has an inflammatory disease(e.g. rheumatoid arthritis) and n ow CBC data shows microcytic anemia. In order to correctly diagnose whether iron deficiency anemia (IDA) occurs at the same time, which te st will show the most accurate results?(If necessary, the physician need s to do that.)",red cell morphology,serum iron level,serum ferritin,bone marrow iron stain,D,,實驗室檢查要點：貧血疾病/凝血疾病/白血病,黃莉文,
+58,"Regarding the symptoms and test results related to coagulation factor 12 deficiency, which of the following statements is wrong?",Patients often experience heavy bleeding during tooth extraction,PT normal,PTT prolonged,Thrombin time normal,A,(A) 不會出血,實驗室檢查要點：貧血疾病/凝血疾病/白血病,黃莉文,
+59,"Based on the intravascular half-life of each coagulation factor, if patien ts with chronic liver disease want to monitor their risk of bleeding, whic h of the following test can be displayed earliest?",platelet count,PT,PTT,Thrombin time,B,"一個慢性肝病病人的APTT和PT均會延長，然而檢測PT會更靈敏，因為第七
+因子的半衰期短（五小時）。",實驗室檢查要點：貧血疾病/凝血疾病/白血病,黃莉文,
+60,"The APTT mixing (correction) test helps differentiate between hemophi lia A and Christmas disease. According to the fact, which plasma addin g to this tef in patients with Christmas disease will show normal result s?",fresh normal plasma,fresh normal serum,absorbed plasma,aged plasma,D,,實驗室檢查要點：貧血疾病/凝血疾病/白血病,黃莉文,
+61,Which of the following tests is most suitable as a screening test for leu kemia?,) CBC shows: hemoglobin decreased,CBC shows: platelet decreased,CBC shows: WBC increased,PB smear showing blasts,D,莉文老師上課說一開始會先用周邊抹片有沒有發現blast來做檢查,實驗室檢查要點：貧血疾病/凝血疾病/白血病,黃莉文,
+62,"A 35-year-old female patient came to the emergency department with fever and skin bruising. CBC showed Hb 7.8 g/dL, PLT 22k/uL, WBC 180 600/uL. Bone marrow differential counting showed blast 70%, segment ed neutrophil 14%, lymphocyte 5%.Bone marrow smear showed: Blasts account for 55% of all nucleated ce lls. Promyelocytes and other more mature cells account for 35% of all n ucleated cells. Bone marrow myeloperoxidase staining(+).Which of the following leukemias does this patient most likely have?",AML M2,AML M1,AML M0,ALL,A,"MPO staining(+)就先刪掉ALL、AML M0，其他兩個選項參考共筆的FAB
+分型，高於10%比較成熟的就算是M2，本題有35%。",實驗室檢查要點：貧血疾病/凝血疾病/白血病,黃莉文,
+63,Which of the following tests has the favorable prognosis for patients wi th leukemia?,"t(6,9)","t(15,17)",del(16q),del(6q),B,"根據黃莉文老師的表格，
+AML中好的預後有t(15,17)、t(8,21)、inv(16)
+ALL中好的預後有 normal karyotype、hyperdiploid、t(12,21)
+CML中好的預後有費城染色體t(9,22)",實驗室檢查要點：貧血疾病/凝血疾病/白血病,黃莉文,
+64,Which of the following statements is incorrect?,Liver produces and secretes hepcidin to regulate iron constant.,Erythroferrone inhibits hepcidin action.,Anemia can be treated with Ferrous carboxymaltose injections.,Deferiprone can be taken orally to treat excess iron.,C,注射的為ferric carboxymaltose。,貧血藥物,葉竹來,
+65,Which one can promote the proliferation and differentiation of red blo od cells?,Darbopoietin alfa,Hepcidin,Oprelvekin,Pegfilgrastim,A,"(A) Darbopoietin alfa -> Erythropoietin
+(B) Hepcidin ->鐵調素，抑制ferroportin減少鐵的吸收
+(C) Oprelvekin -> IL-11
+(D) Pegfilgrastim -> 長效型G-CSF",貧血藥物,葉竹來,
+66,"Regarding Sargramostim, which of the following is correct?",It can increase the number of neutrophils,Its structure is non-glycosylated peptides,It become Lenograstim through glycosylations,It reduces episodes of febrile neutropenia,A,,貧血藥物,葉竹來,
+67,Which one can be bound and reverse the anticoagulant effect by Idaru cizumab?,Argatroban,Bivalirudin,Dabigatran,Hirudin,C,"Dabigatran為口服型之直接凝血酶抑制劑（DTI），其解毒劑即為Idarucizu
+mab。其餘選項皆為注射型之直接凝血酶抑制劑。",凝血疾病治療藥物,葉竹來,
+68,Which one can induce life-threatening bleeding in patients? This side e ffect be suppressed by Andexanet alfa?,Apixaban,Cilostazol,Streptokinase,Warfarin,A,"DOAC類藥物有出血風險，解藥的部分提示的很明顯，Andexanet alfa是專
+門在DOAC類使用的解藥。 抗凝血藥物務必把每一類藥物的解藥記熟喔～",凝血疾病治療藥物,葉竹來,
+69,"When using fibrinolytic drugs, which drug is most likely to cause allergi es and fever?",Alteplase,Aminocaproic acid,Streptokinase,Tenecteplase,C,,凝血疾病治療藥物,葉竹來,
+70,Which of the following drugs inhibits Factor VII the most?,Apixaban,Cilostazol,Warfarin,Streptokinase,C,"Warfarin抑制凝血因子2、7、9、10和protein C/protein S
+其中凝血因子7因為半衰期最短，故監測凝血功能最敏感，常是監測指標。",凝血疾病治療藥物,葉竹來,
+71,"Which of the following drugs does not require monitoring of activated partial thromboplastin time (aPTT)
+
+https://raw.githubusercontent.com/jimmy0922236561-cmd/my-quiz-website/main/quize_image/Block11_111_Mid_71.jpg",Argatroban,Bivalirudin,Dabigatran,Heparin,C,"heparin、argatroban、bivalirudin需監測aPTT，僅dabigatran無須監測a
+PTT
+（原詳解答案標為「老師給(D)，等待申覆(C)」，已更正為 C）",凝血疾病治療藥物,葉竹來,
+72,"Which one is a novel bispecific monoclonal antibody to factor IXa and X, thereby restoring the function of activated coagulation factor VIII an d achieving effective hemostasis?",Cryoprecipitate,Desmopressin,Eloctate,Emicizumab,D,(A)~(C) 皆是factor VIII,凝血疾病治療藥物,葉竹來,
+73,Which of the following lymphomas arises from germinal centre B cells?,B lymphoblastic lymphoma,Follicular lymphoma,Small lymphocytic lymphoma,Lymphoplasmacytic lymphoma,B,"這邊當初是參考筆記筆記大學長的淋巴瘤表格背起來的，位置在淋巴結的ge
+rminal centre的，其細胞型態是Centroblast, Centrocyte,而腫瘤有BL, FL就
+是Follicular lymphoma, DLBCL, Hodgkin lymphoma。",血液病理學(II) (白血球及淋巴結疾病),吳俊杰,
+74,A 65-year-old woman came to the hospital for treatment due to stoma ch discomfort. The gastroscopy revealed local thickening of the gastric mucosa. The gastric biopsy revealed diffuse lymphocytes infiltration wi th glandular destruction. Test for Helicobacter pylori was positive. Whi ch of the following lymphomas is the most likely diagnosis for this pati ent?,"Peripheral T-cell lymphoma, unspecified",Follicular lymphoma,Anaplastic large cell lymphoma,MALT lymphoma,D,,血液病理學(II) (白血球及淋巴結疾病),吳俊杰,
+75,"A12-year-old boy developed generalized lymphadenopathy. Lymph n ode biopsy showed diffuse infiltration of large lymphoid with irregular nuclei and abundant pink cytoplasm. Some cells have horseshoe-shap ed nuclei, and chromosome analysis found that tumor cells have t(2;5).Which of the following statements about this boy’s disease is correc t?",The tumor cells express CD30.,TdT (terminal deoxynucleotidyl transferase) is positive for tumor cel ls.,This tumor is one kind of B-cell lymphoma.,The tumor cells are associated with EBV.,A,"老師的上課口頭多少有提到以下線索可以診斷為anaplastic large-cell lymp
+homa。
+: children and young adults with lymph node disease, horseshoe-shape
+d nuclei ((hallmark cells), t(2;5).
+僅有A 選項的敘述符合anaplastic large-cell lymphoma.
+這邊提供以下連結供參考~
+https://pubmed.ncbi.nlm.nih.gov/8605362/
+“The t(2;5) chromosomal translocation is highly associated with prima
+ry CD30+ ALCL of nodal origin. “",血液病理學(II) (白血球及淋巴結疾病),吳俊杰,
+76,"A 10-year-old boy had an abdominal tumor. The biopsy of the tumor s howed diffuse infiltration of medium-sized lymphoid cells. These tumo r cells had round nuclei and scant to moderate cytoplasm. The cytoplas m contained vacuoles and some oil droplets. There are many mitotic a nd apoptotic bodies, and chromosomal examination shows that tumor cells have t(2;8) involving MYC-IGK fusion. Which of the following state ments is most likely correct?",The tumor cells express CD30.,TdT (terminal deoxynucleotidyl transferase) is positive for tumor cel ls.,This tumor is one kind of T-cell lymphoma.,The tumor cells may be associated with EBV.,D,,血液病理學(II) (白血球及淋巴結疾病),吳俊杰,
+77,Which of the following statements about Hodgkin lymphoma is correc t?,"The tumor is mainly composed of malignant small lymphocytes, mi xed with Reed-Sternberg cells transformed from small lymphocytes",Tumors often manifest as systemic enlargement of multiple lymph node groups,It is a highly malignant tumor that does not respond well to radiatio n and chemotherapy,Lymphocyte depletion subtype is most related to Epstein-Barr virus,D,,血液病理學(II) (白血球及淋巴結疾病),吳俊杰,
+78,"Regarding the pairing of lymphoma or leukemia with its cell of origin,which of the following is incorrect?",Burkitt lymphoma - germinal-center B cell,Multiple myeloma - post-germinal-center bone marrow plasma cell,Anaplastic large cell lymphoma - T cell,B-cell acute lymphoblastic leukemia - bone marrow mature B cell,D,(D) ALL 主要是由未成熟的前驅細胞衍生而來，又稱為lymphoblast。,血液病理學(II) (白血球及淋巴結疾病),吳俊杰,
+79,Which of the following statements about Langerhans cells is incorrect?,They are dendritic cells of the epidermis,"When tumors form, the most severe illness is called Letterer-Siwe di sease",Birbeck granules are present in the cytoplasm.,Tumor is often admixed with infiltration of neutrophils,D,,血液病理學(II) (白血球及淋巴結疾病),吳俊杰,
+80,Which of the following statements about leukemia and myelodysplasti c syndrome is incorrect?,The Philadelphia chromosome can be detected in most chronic my eloid leukemia(CML).,The changes in acute leukemia are due to the monocytic proliferati on of stem cells，but also differentiation blocks.,CML is a monoclonal proliferation of myeloid stem cells,Myelodysplastic syndrome is a preleukemia that will definitely deve lop into acute leukemia.,D,此題為老師上課的國考題。(D)definitely是錯誤的，是高機率並非百分百。,血液病理學(II) (白血球及淋巴結疾病),吳俊杰,
+81,"Which of the following pairings of special cells and diseases is the most correct?
+
+https://raw.githubusercontent.com/jimmy0922236561-cmd/my-quiz-website/main/quize_image/Block11_111_Mid_81.jpg",Smudge cell—Chronic lymphocytic leukemia/small lymphocytic ly mphoma,Reed-Sternberg cell—Anaplastic large cell lymphoma,Mott cell—Hodgkin lymphoma,Hallmark cell—Myelodysplastic syndrome,A,"要記得這幾種疾病的特色～
+Reed-Sternberg cell—Hodgkin lymphoma
+Hallmark cell—Anaplastic large cell lymphoma
+Mott cell—Myelodysplastic syndrome",血液病理學(II) (白血球及淋巴結疾病),吳俊杰,
+82,Figure 1 shows the tissue morphology of normal lymph nodes. Where does metastatic tumor most often appear?,A,B,C,D,B,,血液病理學(II) (白血球及淋巴結疾病),吳俊杰,
+83,"A25-year-old man had an enlarged lymph node in his neck. The morph ology of the lymph node biopsy under the microscope is shown in figu re 2. The immunostaining of the cells pointed by the arrows revealed th at these cells express CD15 and CD30 but not CD20, CD3. Which of the following statements about the disease is most correct?",The most common subtype is nodular sclerosis,Popcorn cells (lymphohistiocytic cells) are most likely to appear in nodular sclerosis subtype,The disease is completely unrelated to Epstein-Barr virus,This diagnosis is most likely lymphocyte predominant subtype,A,(D)此圖同老師講義，為RS cell,血液病理學(II) (白血球及淋巴結疾病),吳俊杰,
+84,"A 65-year-old man came to the hospital for treatment because of multi ple swollen lymph nodes for his body. The morphology of lymph node biopsy under the microscope is shown in Figure 3. The atypical lympho id cells are 4-5 times larger than normal lymphocytes and diffusely infil trated in the lymph nodes. Immunostains revealed that these large lym phoid expressed CD20 but not CD3. Regarding the most likely diagnos is of enlarged lymph nodes, which of the following is correct?",It is also the most common lymphoma in immunocompromised pat ients.,Immunostaining will show positive TdT (Terminal deoxynucleotidyl transferase).,It mostly occurs in adults and definitely is related to Epstein-Barr vir us.,It is a kind of T cell lymphoma.,A,"圖片為Diffuse large B-cell lymphoma
+(A)正確，目前所有lymphoma中最常見
+(B)為成熟B細胞衍生出的lymphoma，TdT應為negative
+(C)發生年齡層廣(平均60歲)，但和EBV並非definitely related
+(D)屬於B cell lymphoma",血液病理學(II) (白血球及淋巴結疾病),吳俊杰,
