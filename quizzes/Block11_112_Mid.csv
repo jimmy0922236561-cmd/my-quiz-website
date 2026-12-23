@@ -1,15 +1,50 @@
 ﻿id,question,option_a,option_b,option_c,option_d,correct_answer,explanation,category,teacher,ai_explanation
 1,Which component of blood is primarily responsible for the immune response?,Plasma,Red blood cells,White blood cells,Platelets,C,WBC是負責免疫反應的,血液生理學(I) (紅血球及白血球),鄭琮霖,
-2,What is the main protein found in plasma that helps maintain osmotic pressure?,Hemoglobin,Albumin,Fibrinogen,Globulin,B,,血液生理學(I) (紅血球及白血球),鄭琮霖,
+2,What is the main protein found in plasma that helps maintain osmotic pressure?,Hemoglobin,Albumin,Fibrinogen,Globulin,B,,血液生理學(I) (紅血球及白血球),鄭琮霖,"【核心考點】血漿蛋白的組成比例與維持膠體滲透壓的主要蛋白質。
+【逐項解析】
+(A) Hemoglobin（血紅素）存在於紅血球內部負責攜帶氧氣，並非血漿蛋白。
+(B) 正確。Albumin（白蛋白）約佔血漿蛋白總量的 60% 至 80%，是維持血液膠體滲透壓（colloid osmotic pressure）最主要的蛋白質，能將組織液水分拉回微血管以維持血容量。
+(C) Fibrinogen（纖維蛋白原）約佔血漿蛋白 4%，為凝血因子第一因子（Factor I），主要功能為轉變為纖維蛋白參與血液凝固。
+(D) Globulin（球蛋白）約佔血漿蛋白 22%，依亞型分別參與抗凝血（alpha）、鐵質運輸（beta，如 transferrin）及免疫抗體反應（gamma）。"
 3,Which type of white blood cell is primarily involved in the allergic response?,Neutrophils,Basophils,Lymphocytes,Monocytes,B,應該不用多說吧，這個入學考就該會了！,血液生理學(I) (紅血球及白血球),鄭琮霖,
 4,What is the role of platelets in the blood?,Transporting nutrients,Clotting blood,Fighting infections,Carrying oxygen,B,血小板用來凝血.....,血液生理學(I) (紅血球及白血球),鄭琮霖,
-5,Which hormone regulates red blood cell production in the bone marrow?,Insulin,Erythropoietin,Cortisol,Thyroxine,B,,血液生理學(I) (紅血球及白血球),鄭琮霖,
-6,Which type of white blood cell is primarily responsible for fighting bacterial infections?,Lymphocytes,Eosinophils,Neutrophils,Basophils,C,,血液生理學(I) (紅血球及白血球),鄭琮霖,
-7,Which type of anemia is characterized by a deficiency of vitamin B12?,Iron-deficiency anemia,Aplastic anemia,Hemolytic anemia,Megaloblastic anemia,D,,血液生理學(I) (紅血球及白血球),鄭琮霖,
-8,Which factor is essential for the coagulation cascade to occur?,Calcium ions,Sodium ions,Potassium ions,Magnesium ions,A,,血液生理學(I) (紅血球及白血球),鄭琮霖,
+5,Which hormone regulates red blood cell production in the bone marrow?,Insulin,Erythropoietin,Cortisol,Thyroxine,B,,血液生理學(I) (紅血球及白血球),鄭琮霖,"【核心考點】紅血球生成（erythropoiesis）的主要荷爾蒙調控因子。
+【逐項解析】
+(A) Insulin（胰島素）主要調控血糖與細胞對葡萄糖的攝取，並非骨髓造血的主要調節激素。
+(B) 正確。Erythropoietin（EPO，紅血球生成素）為醣蛋白荷爾蒙，約 85% 由腎臟間質細胞製造、15% 由肝臟製造，在缺氧或貧血時分泌增加，刺激骨髓紅血球前驅細胞分裂與成熟。
+(C) Cortisol（皮質醇）主要參與壓力反應、血糖調節與抗發炎（使中性球上升、淋巴球下降），並非專門調控紅血球生成的激素。
+(D) Thyroxine（甲狀腺素）主要調節全身基礎代謝率，雖可間接影響造血，但非直接主導紅血球生成的關鍵激素。"
+6,Which type of white blood cell is primarily responsible for fighting bacterial infections?,Lymphocytes,Eosinophils,Neutrophils,Basophils,C,,血液生理學(I) (紅血球及白血球),鄭琮霖,"【核心考點】各類白血球在免疫防禦中的主要分工，特別是對抗急性細菌感染的第一線細胞。
+【逐項解析】
+(A) Lymphocytes（淋巴球）主要負責專一性後天免疫反應與對抗病毒感染。
+(B) Eosinophils（嗜酸性球）主要釋放顆粒毒性物質對抗寄生蟲感染，亦參與部分過敏發炎反應。
+(C) 正確。Neutrophils（嗜中性球）為白血球中數量最多者（佔 50% 至 70%），具強大吞噬能力，透過活性氧自由基（ROS）與溶酶體酵素殺菌，是對抗急性細菌感染的第一線白血球。
+(D) Basophils（嗜鹼性球）不具吞噬能力，主要釋放組織胺（histamine）等介質參與過敏反應。"
+7,Which type of anemia is characterized by a deficiency of vitamin B12?,Iron-deficiency anemia,Aplastic anemia,Hemolytic anemia,Megaloblastic anemia,D,,血液生理學(I) (紅血球及白血球),鄭琮霖,"【核心考點】維生素 B12 缺乏影響 DNA 合成所引起的貧血形態分類。
+【逐項解析】
+(A) Iron-deficiency anemia（缺鐵性貧血）因血基質合成不足，表現為小球性低色素性貧血（MCV < 80 fL），與鐵缺乏有關。
+(B) Aplastic anemia（再生不良性貧血）因骨髓造血幹細胞受損導致全血球低下與低細胞密度骨髓，通常為正球性或非巨芽球性大球性貧血。
+(C) Hemolytic anemia（溶血性貧血）因紅血球過早破壞所致，非維生素 B12 缺乏的典型分類。
+(D) 正確。Vitamin B12 與葉酸皆為 DNA 合成不可或缺的輔酶，缺乏時會造成細胞核成熟延遲與核質發育不同步（cyto-nuclear dissociation），形成巨芽球性貧血（Megaloblastic anemia，MCV > 100 fL）。"
+8,Which factor is essential for the coagulation cascade to occur?,Calcium ions,Sodium ions,Potassium ions,Magnesium ions,A,,血液生理學(I) (紅血球及白血球),鄭琮霖,"【核心考點】凝血級聯反應（coagulation cascade）中不可或缺的無機離子輔助因子。
+【逐項解析】
+(A) 正確。鈣離子（Ca2+）即凝血第四因子（Factor IV），是所有凝血因子中唯一非蛋白質的無機金屬離子，在內在路徑、外在路徑及共同路徑的多個步驟中皆不可或缺；體外抗凝血劑（如 citrate、oxalate）即透過螯合鈣離子來阻止凝血。
+(B) Sodium ions（鈉離子）主要維持細胞外液滲透壓與神經動作電位，不直接參與凝血級聯催化。
+(C) Potassium ions（鉀離子）主要維持細胞靜止膜電位，不參與凝血級聯反應。
+(D) Magnesium ions（鎂離子）為多種細胞內酵素輔因子，但並非凝血級聯反應的核心必需因子。"
 9,Which test is commonly used to assess the clotting ability of blood?,Complete Blood Count (CBC),Prothrombin Time (PT),Blood Glucose Test,Lipid Panel,B,prothrombin time 可以用來評估凝血能力,血液生理學(I) (紅血球及白血球),鄭琮霖,
-10,Which blood type is considered the universal recipient?,A,B,AB,O,C,,血液生理學(I) (紅血球及白血球),鄭琮霖,
-11,What is the primary reason for blood typing before a transfusion?,To ensure compatibility between donor and recipient blood types,To determine the blood type of the recipient,To assess the overall health of the recipient,To measure the volume of blood needed for the transfusion,A,,血液生理學(I) (紅血球及白血球),鄭琮霖,
+10,Which blood type is considered the universal recipient?,A,B,AB,O,C,,血液生理學(I) (紅血球及白血球),鄭琮霖,"【核心考點】ABO 血型系統的紅血球抗原、血漿抗體與萬能受血者（universal recipient）判定。
+【逐項解析】
+(A) A 型紅血球具 A 抗原，血漿中含 anti-B 抗體，無法接受 B 型或 AB 型紅血球。
+(B) B 型紅血球具 B 抗原，血漿中含 anti-A 抗體，無法接受 A 型或 AB 型紅血球。
+(C) 正確。AB 型紅血球表面同時具有 A 與 B 抗原，血漿中不含 anti-A 與 anti-B 抗體，因此輸入其他 ABO 血型的紅血球時不易發生受血者抗體凝集供血者紅血球的反應，被稱為萬能受血者（universal recipient）。
+(D) O 型紅血球表面無 A、B 抗原，被稱為萬能供血者（universal donor），但其血漿同時含有 anti-A 與 anti-B 抗體，僅能接受 O 型紅血球。"
+11,What is the primary reason for blood typing before a transfusion?,To ensure compatibility between donor and recipient blood types,To determine the blood type of the recipient,To assess the overall health of the recipient,To measure the volume of blood needed for the transfusion,A,,血液生理學(I) (紅血球及白血球),鄭琮霖,"【核心考點】輸血前進行血型鑑定（blood typing）與相容性測試的主要臨床目的。
+【逐項解析】
+(A) 正確。輸血前血型鑑定最主要的目的，是確保捐血者與受血者之間的血型相容（compatibility），避免受血者體內預先存在的抗體（如 IgM anti-A 或 anti-B）結合供血者紅血球並活化補體，引發致命的急性溶血性輸血反應（IHTR）。
+(B) 單純得知受血者血型只是中間步驟，最終目的是為了配對捐血者與受血者的相容性。
+(C) 評估受血者整體健康狀況須透過病史、理學檢查與其他常規檢驗，而非血型鑑定。
+(D) 計算所需輸血體積是依據失血量、血紅素（Hb）與臨床生命徵象決定，與血型鑑定無關。"
 12,"Regarding the regulatory mechanism of Hemostasis, which of the following can achieve anticoagulant effects by combining with Thrombin?",Factor VIII,Plasmin,CD39,Thrombomodulin,D,"thrombomodulin會結合thrombin後活化protein C, protein C會再去抑制
 factor VIIIa跟Va來達到anticoagulanting效果",血液生理學(I) (紅血球及白血球),鄭琮霖,
 13,Which of the following features is MOST likely present in hereditary spherocytosis?,the spleen is markedly decreased in size,the peripheral blood is lack of reticulocytes,the involved red blood cells are smaller in size,bone marrow shows marked erythroid hypoplasia,C,"反正紅血球會變小，然後容易被脾臟破壞，脾臟就變大
@@ -21,8 +56,18 @@ factor VIIIa跟Va來達到anticoagulanting效果",血液生理學(I) (紅血球�
 hereditary spherocytosis, sickle cell disease, and thalassemia等疾病會導
 致血管外溶血，正是因為紅血球的柔韌性較差，會被困在脾臟中。",血液病理學(II) (白血球及淋巴結疾病),吳俊杰,
 15,Intravascular hemolysis is MOST likely manifested by:,lack of hemosiderinuria,lack of hemoglobinemia,serum haptoglobin is depleted,the spleen is always markedly enlarged in size,C,Hb被釋放在血液中之後，haptoglobin會迅速與之結合並被消耗,血液病理學(I) (紅血球及凝血疾病),蔡志仁,
-16,"In folic acid deficiency anemia, the morphology of blood cells in peripheral blood is MOST likely manifested by:",most of the red blood cells are smaller in size (microcytic),most of the red blood cells are with prominent central pallor,reticulocytes are markedly increased,presence of hypersegmented neutrophils,D,,血液病理學(I) (紅血球及凝血疾病),蔡志仁,
-17,The Heinz body is a:,lead precipitate,denatured globin,zinc precipitate,denatured DNA,B,,血液病理學(I) (紅血球及凝血疾病),蔡志仁,
+16,"In folic acid deficiency anemia, the morphology of blood cells in peripheral blood is MOST likely manifested by:",most of the red blood cells are smaller in size (microcytic),most of the red blood cells are with prominent central pallor,reticulocytes are markedly increased,presence of hypersegmented neutrophils,D,,血液病理學(I) (紅血球及凝血疾病),蔡志仁,"【核心考點】葉酸缺乏性貧血（巨芽球性貧血）的周邊血液抹片典型形態特徵。
+【逐項解析】
+(A) 錯誤。小球性紅血球（microcytic RBCs）見於缺鐵性貧血、海洋性貧血或鐵粒幼紅細胞性貧血；葉酸缺乏屬於大球性貧血（MCV > 100 fL，可見 oval macrocytes）。
+(B) 錯誤。紅血球中央淡染區（central pallor）明顯擴大屬於低色素性貧血（如 IDA）；巨芽球性貧血的紅血球體積大且中央淡染區常較不明顯。
+(C) 錯誤。因骨髓內巨芽球發生無效造血（ineffective erythropoiesis）與凋亡，周邊血液網狀紅血球（reticulocytes）數目通常偏低，不會顯著增加。
+(D) 正確。葉酸缺乏導致 DNA 合成受阻，除紅血球變大外，亦影響顆粒球成熟，周邊血液抹片典型可見多分葉嗜中性球（hypersegmented neutrophils，細胞核分葉達 5 至 6 葉以上）。"
+17,The Heinz body is a:,lead precipitate,denatured globin,zinc precipitate,denatured DNA,B,,血液病理學(I) (紅血球及凝血疾病),蔡志仁,"【核心考點】Heinz body 的成分本質與常見關聯疾病。
+【逐項解析】
+(A) 錯誤。鉛中毒可在紅血球內看到嗜鹼性點彩（basophilic stippling，為殘留 RNA 聚集），而非 Heinz body。
+(B) 正確。Heinz body 是紅血球遭遇氧化壓力時（特別見於 G6PD 缺乏症），血紅素受氧化變性後沉澱形成的變性球蛋白（denatured globin），須以 supravital new methylene blue 活體染色觀察，通過脾臟時會被巨噬細胞咬除形成 bite cells。
+(C) 錯誤。Heinz body 與鋅沉澱無關。
+(D) 錯誤。變性 DNA 或細胞核殘留物在紅血球中呈現的紫色小圓點稱為 Howell-Jolly body（見於脾臟切除或鐮刀型貧血晚期自體脾臟切除），而非 Heinz body。"
 18,The spleen in long-standing sickle cell anemia of adult patients usually shows:,fibrosis,markedly increased in size,prominent inflammatory reaction,prominent extramedullary hematopoiesis,A,autosplenectomy 晚期會fibrosis & infarction,血液病理學(I) (紅血球及凝血疾病),蔡志仁,
 19,Which of the following findings is MOST likely present in severeβ-thalassemia?,ineffective erythropoiesis,absence of extramedullary hematopoiesis,marked erythroid hypoplasia in the marrow,the spleen is markedly decreased in size,A,"(A) 正確，嚴重的β-地中海型貧血會造成骨髓中的紅血球生成效率低下，稱為
 無效造血。
@@ -84,9 +129,19 @@ Anagrelide是Essential Thrombocytosis的二線藥物",白血球疾病(III) (慢�
 29,Which of the following statements about hemolytic anemia is INCORRECT?,Glucose-6-phosphate dehydrogenase (G6PD) deficiency is inherited in an X-linked pattern. The prevalence of G6PD deficiency was 3%among males in Taiwan.,Echinocytes can be found in red blood cells in pyruvate kinase (PK)deficiency patients.,Howell-Jolly body can be found due to the formation of methemoglobin in G6PD deficiency patients.,Cold-type autoimmune hemolytic anemia can be related to mycoplasma infection,C,"選項C應改為Heinz body, 其餘選項皆對",紅血球疾病(II) (溶血性貧血),邱世欣,
 30,"Which of the following statements about hereditary spherocytosis is INCORRECT?
 
-https://raw.githubusercontent.com/jimmy0922236561-cmd/my-quiz-website/main/quize_image/Block11_112_Mid_30.jpg","Ankyrin, spectrin, or band3 protein defect","Clinical triad: anemia, jaundice and splenomegaly",Mostly Intravascular hemolysis,Abnormal osmotic fragility test and high red blood cell MCHC (mean corpuscular hemoglobin concentration) value,C,,紅血球疾病(II) (溶血性貧血),邱世欣,
+https://raw.githubusercontent.com/jimmy0922236561-cmd/my-quiz-website/main/quize_image/Block11_112_Mid_30.jpg","Ankyrin, spectrin, or band3 protein defect","Clinical triad: anemia, jaundice and splenomegaly",Mostly Intravascular hemolysis,Abnormal osmotic fragility test and high red blood cell MCHC (mean corpuscular hemoglobin concentration) value,C,,紅血球疾病(II) (溶血性貧血),邱世欣,"【核心考點】遺傳性球形紅血球症（HS）的膜蛋白缺陷、溶血位置與實驗室檢查特徵。
+【逐項解析】
+(A) 正確。HS 主因為紅血球膜骨架蛋白（如 ankyrin、spectrin、band 3 或 protein 4.2）基因缺陷，導致細胞膜不穩定與脂囊泡流失而形成球形紅血球。
+(B) 正確。HS 典型臨床三聯徵（triad）為貧血（anemia）、黃疸（jaundice）與中等程度脾腫大（splenomegaly）。
+(C) 錯誤（本題正確選項）。球形紅血球因可塑性下降，滯留於脾臟微血管並被巨噬細胞吞噬破壞，屬於脾臟內的「血管外溶血」（extravascular hemolysis），而非血管內溶血。
+(D) 正確。HS 紅血球在較高濃度食鹽水即開始溶血（osmotic fragility test 異常且曲線右移），且因細胞體積縮小但血紅素總量不變，約 50% 病人可見 MCHC 升高（> 36%）。"
 31,Which of the following statements has the least association with leukocyte change?,"Neutrophil leukocytosis in an adult: WBC 18,000/uL, segment 85%",20% atypical lymphocytes in peripheral blood: EB virus infection,Corticosteroid treatment: increased lymphocyte count (lymphocytosis)in peripheral blood,Bacterial infection: high leukocyte alkaline phosphatase (LAP) score in peripheral white blood cells,C,(C) Corticosteroid 會造成 lymphocytopenia,白血球疾病(I) (白血球良性異常),邱世欣,
-32,Which of the following has the least association with severe congenital neutropenia?,ELANE gene defect,ANC (absolute neutrophil count) ≤ 0.5 x 109/L,Myelocyte maturation arrest in bone marrow,Disease cured by antibiotics prophylaxis,D,,白血球疾病(I) (白血球良性異常),邱世欣,
+32,Which of the following has the least association with severe congenital neutropenia?,ELANE gene defect,ANC (absolute neutrophil count) ≤ 0.5 x 109/L,Myelocyte maturation arrest in bone marrow,Disease cured by antibiotics prophylaxis,D,,白血球疾病(I) (白血球良性異常),邱世欣,"【核心考點】嚴重先天性嗜中性球低下（SCN）的致病基因、診斷標準、骨髓表現與根本治療。
+【逐項解析】
+(A) 正確。SCN 最常見的致病基因為 ELANE（neutrophil elastase，體染色體顯性遺傳約佔 55%），另有 AR 的 HAX1（Kostmann syndrome）等。
+(B) 正確。SCN 臨床表現為極低嗜中性球計數，ANC 常持續低於 0.5 x 10^9/L（500/μL，甚至 < 200/μL）。
+(C) 正確。因 ELANE 突變造成前驅細胞凋亡，骨髓檢查典型呈現髓細胞成熟停滯（myelocyte maturation arrest）。
+(D) 錯誤（本題正確選項）。預防性抗生素僅能降低嚴重細菌感染風險，無法治癒 SCN；且多數 SCN 對 G-CSF 反應不佳或有轉化為 MDS/AML 風險，唯一能根治的方式為異體造血幹細胞移植（骨髓移植 BMT/HSCT）。"
 33,Which of the following has the least association with leukocyte change/disease?,"Increased atypical lymphocyte: EB virus, cytomegalovirus (CMV),hepatitis A virus infection","Hyperimmunoglobin E syndrome: leukocyte chemotaxis defect,eosinophilia","Chediak-Higashi syndrome: leukocyte lysosome function defect,no granules in leukocyte cytoplasm","Chronic granulomatous disease (CGD): leukocyte NADPH oxidase pathway defect, checked by nitroblue tetrazolium test (NBT)",C,"(C) Chediak-Higashi syndrome: leukocyte lysosome function defect,
 no granules in leukocyte cytoplasm",白血球疾病(I) (白血球良性異常),邱世欣,
 34,"Which of the following about hematopoietic stem cell transplantation is INCORRECT?
@@ -104,15 +159,30 @@ TPO receptor agonists、rituximab，必要時才會考慮splenectomy。
 will achieve spontaneous remission.",血液凝固疾病,林佩瑾,
 38,"Regarding the management of Deep Vein Thrombosis (DVT), which of the following treatment options can be considered?",Intravenous heparin infusion,Subcutaneous injection of low molecular weight heparin (LMWH),Oral anticoagulants (OACs),All of the above,D,"由這張圖可見治療DVT及PE可使用LMWH,vitamin K antagonist和DOACs。
 所以A,B,C都有喔！",血液凝固疾病,林佩瑾,
-39,"A 3-year-old girl presents with frequent nosebleeds and is brought to the clinic. Physical examination reveals bruising on her body. The mother states that the girl has been prone to bruising since infancy, but there is no family history of bleeding disorders. Blood tests show normal complete blood count (CBC), prothrombin time (PT), and activated partial thromboplastin time (aPTT). What is the most likely diagnosis for this girl?",Immune Thrombocytopenic Purpura (ITP),Congenital hemophilia (Factor VIII or IX deficiency),Acute leukemia,Glanzmann thrombasthenia,D,,血液凝固疾病,林佩瑾,
+39,"A 3-year-old girl presents with frequent nosebleeds and is brought to the clinic. Physical examination reveals bruising on her body. The mother states that the girl has been prone to bruising since infancy, but there is no family history of bleeding disorders. Blood tests show normal complete blood count (CBC), prothrombin time (PT), and activated partial thromboplastin time (aPTT). What is the most likely diagnosis for this girl?",Immune Thrombocytopenic Purpura (ITP),Congenital hemophilia (Factor VIII or IX deficiency),Acute leukemia,Glanzmann thrombasthenia,D,,血液凝固疾病,林佩瑾,"【核心考點】以正常 CBC、PT、aPTT 合併嬰幼兒期黏膜瘀青出血表現，鑑別遺傳性血小板功能異常。
+【逐項解析】
+(A) Immune Thrombocytopenic Purpura (ITP) 會導致血小板數目明顯下降，與本題「CBC 正常」不符。
+(B) Congenital hemophilia（A 型或 B 型血友病）屬於 X 染色體性聯隱性遺傳，極少見於女童，且會造成內在路徑指標 aPTT 延長，亦多以深部關節血腫表現。
+(C) Acute leukemia（急性白血病）會造成貧血、血小板低下或白血球異常（CBC 異常），與本題不符。
+(D) 正確。Glanzmann thrombasthenia 為體染色體隱性遺傳（常無家族史），因血小板膜醣蛋白 GPIIb-IIIa 缺陷導致血小板凝集異常；患者自嬰幼兒期即常出現反覆流鼻血、皮膚瘀斑等黏膜出血，且血小板數目（CBC）、PT 及 aPTT 皆正常，僅出血時間（bleeding time）延長與血小板凝集試驗異常。"
 40,"According to Ann-Arbor staging system, which stage is it for a 40 years old male patient of diffuse large B cell lymphoma only neck and abdominal lymph nodes involvement, ECOG: 1, LDH: 560 IU/L (reference range 125-220 IU/L), B2-microglobulin: 315 ug/dl (normal range 60-216 ug/dl)?",I,II,III,IV,C,"involve neck and abdominal lymph nodes
   both sides of diaphragm
   stage III",惡性淋巴瘤及多發性骨髓瘤,蕭惠樺,
 41,What is the IPI score for this patient?,1,2,3,4,A,此題申覆中,惡性淋巴瘤及多發性骨髓瘤,蕭惠樺,
-42,Which symptom is not the common presentation of multiple myeloma?,Leukocytosis,anemia,bone pain,renal function impairment,A,,惡性淋巴瘤及多發性骨髓瘤,蕭惠樺,
+42,Which symptom is not the common presentation of multiple myeloma?,Leukocytosis,anemia,bone pain,renal function impairment,A,,惡性淋巴瘤及多發性骨髓瘤,蕭惠樺,"【核心考點】多發性骨髓瘤（Multiple Myeloma）的 CRAB 典型臨床表現。
+【逐項解析】
+(A) 錯誤（本題正確選項）。Leukocytosis（白血球增多症）並非多發性骨髓瘤的常見表現；骨髓瘤細胞主要侵犯骨髓抑制正常造血，反而較常出現貧血或血球低下。
+(B) 正確。Anemia（貧血，CRAB 中的 A）是 MM 極常見表現，因單株漿細胞大量增生浸潤骨髓並抑制紅血球生成所致。
+(C) 正確。Bone pain（骨痛，CRAB 中的 B）為 MM 最常見症狀之一，源於腫瘤刺激破骨細胞造成溶骨性病灶（punched-out lesions）與病理性骨折。
+(D) 正確。Renal function impairment（腎功能受損，CRAB 中的 R）常因大量單株免疫球蛋白輕鏈（Bence-Jones protein）沉積於腎小管及高血鈣所致。"
 43,Which statement about TRAIL (transfusion-associated acute lung injury) is wrong?,Associated with anti-platelet antigen,always happens within 1 day transfusion,mostly induced by blood product with plasma,associated with special HLA typing,A,"(A)Due to the reaction of leukoagglutinin from the donor to recipient
 leukocytes",輸血醫學,蕭惠樺,
-44,Which type of transmitted disease is the most common in recent transfusion medicine?,HBV,HCV,HIV,bacteria,D,,輸血醫學,蕭惠樺,
+44,Which type of transmitted disease is the most common in recent transfusion medicine?,HBV,HCV,HIV,bacteria,D,,輸血醫學,蕭惠樺,"【核心考點】現代輸血醫學中最常見的輸血傳播感染病原。
+【逐項解析】
+(A) HBV（B 型肝炎病毒）經由現代捐血篩檢（含 NAT 核酸檢測）後，輸血感染率已大幅下降。
+(B) HCV（C 型肝炎病毒）經嚴格篩檢後，輸血傳播風險極低。
+(C) HIV（人類免疫缺乏病毒）經抗體與核酸篩檢後，現今經輸血傳播極為罕見。
+(D) 正確。細菌（bacteria）是目前輸血醫學中最常見的傳染併發症病原，特別是因為血小板濃厚液必須保存在室溫（20 至 24°C）持續震盪以維持功能，極易造成細菌滋生與污染。"
 45,Which step should not be avoided in the transfusion reaction?,Stop transfusion and remove transfusion IV set,Close monitor vital signs,Return remained blood to the blood bank for survey,Alert urine color,"B,C,D","題目為should not be avoided，翻譯為不應該避免，雙重否定下表示
 要一定要做的事項，故(B)(C)(D)都是。
 相對的(A)才是要避免的事項，在停止輸血的同時，IV set要留在病人身上不
@@ -141,10 +211,30 @@ factors
 (B) Plasma is the preferred sample type for coagulation tests.
 (C) Plasma is the preferred sample type for urgent biochemical tests.
 (D) Serum is suitable for biochemical testing.",Clinical skills：血液及生化數值分析,陳昭儒,
-50,Which of the following tests cannot be performed using a plasma sample?,Creatinine (Cr).,Potassium (K) measurement.,Differential count (DC) of WBCs.,Liver enzyme tests (GOT/GPT),C,,Clinical skills：血液及生化數值分析,陳昭儒,
-51,The test for triglycerides (TG) falls under which category?,Hematology.,Biochemistry.,Coagulation.,Microbiology.,B,,Clinical skills：血液及生化數值分析,陳昭儒,
-52,Which of the following requires a whole blood sample for accurate testing?,Sodium (Na).,Platelet count.,Bilirubin.,Blood urea nitrogen (BUN).,B,,Clinical skills：血液及生化數值分析,陳昭儒,
-53,Which type of blood cell is best identified using manual microscopic examination after an abnormal flag in automated blood analysis?,Platelets.,Lymphocytes.,Blast cells.,Monocytes.,C,,Clinical skills：血液及生化數值分析,陳昭儒,
+50,Which of the following tests cannot be performed using a plasma sample?,Creatinine (Cr).,Potassium (K) measurement.,Differential count (DC) of WBCs.,Liver enzyme tests (GOT/GPT),C,,Clinical skills：血液及生化數值分析,陳昭儒,"【核心考點】血漿（plasma）與全血（whole blood）檢體在臨床檢驗項目的適用性區分。
+【逐項解析】
+(A) Creatinine（肌酸酐）屬於血中溶解的生化代謝物，可使用血漿或血清檢體測定。
+(B) Potassium（鉀離子）可使用肝素抗凝血漿（plasma）或血清測定（且血漿較不易受凝血過程血小板釋放鉀離子影響）。
+(C) 正確（本題所選不可行項目）。Differential count (DC) of WBCs（白血球分類計數）必須觀察並計數血液中的白血球細胞，而血漿經過離心後已將血球沉澱移除，不含白血球，因此無法用血漿檢體進行 DC（須使用含抗凝劑的全血檢體）。
+(D) Liver enzyme tests（GOT/GPT）屬於血清或血漿中的酵素活性測定，可使用血漿檢體執行。"
+51,The test for triglycerides (TG) falls under which category?,Hematology.,Biochemistry.,Coagulation.,Microbiology.,B,,Clinical skills：血液及生化數值分析,陳昭儒,"【核心考點】臨床檢驗醫學中各項常見檢驗的科別分類。
+【逐項解析】
+(A) Hematology（血液學）主要檢測血球計數（CBC）、血液抹片形態、血紅素電泳及骨髓檢查等。
+(B) 正確。Triglycerides（TG，三酸甘油酯）屬於脂質代謝與生化分析指標，歸類於臨床生化學（Biochemistry）檢查。
+(C) Coagulation（凝血學）主要檢測 PT、aPTT、TT、Fibrinogen 及凝血因子活性等。
+(D) Microbiology（微生物學）主要進行細菌培養、革蘭氏染色、抗生素敏感性試驗及病毒檢測等。"
+52,Which of the following requires a whole blood sample for accurate testing?,Sodium (Na).,Platelet count.,Bilirubin.,Blood urea nitrogen (BUN).,B,,Clinical skills：血液及生化數值分析,陳昭儒,"【核心考點】必須使用全血（whole blood）檢體而非血清或血漿進行準確測定的檢驗項目。
+【逐項解析】
+(A) Sodium（鈉離子）屬於電解質生化檢查，通常使用血清或血漿檢體測定。
+(B) 正確。Platelet count（血小板計數）屬於全血球計數（CBC）項目，必須使用含抗凝劑（如 EDTA）的全血（whole blood）檢體直接上機或鏡檢計數，若離心成血清或血漿則會失去血小板或造成血小板消耗。
+(C) Bilirubin（膽紅素）屬於肝膽生化檢查，使用血清或血漿檢體測定。
+(D) Blood urea nitrogen（BUN，血中尿素氮）屬於腎功能生化檢查，使用血清或血漿檢體測定。"
+53,Which type of blood cell is best identified using manual microscopic examination after an abnormal flag in automated blood analysis?,Platelets.,Lymphocytes.,Blast cells.,Monocytes.,C,,Clinical skills：血液及生化數值分析,陳昭儒,"【核心考點】自動血液分析儀出現異常旗標（abnormal flag）時須以人工顯微鏡抹片確認的細胞類型。
+【逐項解析】
+(A) Platelets（血小板）可由自動血液分析儀直接計數並常規報告（僅在疑似巨大血小板或血小板凝集時輔助鏡檢）。
+(B) Lymphocytes（淋巴球）為正常成熟白血球，可由自動分析儀直接進行分類報告。
+(C) 正確。Blast cells（芽細胞）屬於不成熟的前驅血球，自動血液分析儀無法精確辨識並直接作為常規報告，僅會發出異常旗標（abnormal flag）警示，必須製作周邊血液抹片並經由人工顯微鏡檢查（manual microscopic examination）確認其形態與比例。
+(D) Monocytes（單核球）為正常成熟白血球，可由自動分析儀直接分類報告。"
 54,Which of the following tests requires precise adherence to the blood-to-anticoagulant ratio during collection?,Serum sodium (Na),Prothrombin time (PT),Cholesterol,Red blood cell count (RBC),B,"測量coagulation testing相關數值需要將血液與sodium citrate(抗凝劑)以9:1
 的比例混合",Clinical skills：血液及生化數值分析,陳昭儒,
 55,What kind of inspection item is the most useful tool for diagnosing hereditary spherocytosis (HS)?,Hemoglobin electrophoresis,Direct antiglobulin (Coombs’ test),Indirect bilirubin test,Erythrocyte fragility test,D,"(A) hemoglobin electrophoresis 是用來檢查有沒有thalassemia
@@ -162,8 +252,18 @@ IDA檢查有3個主要項目：
 此外，
 RDW正常-> 確認Serum ferritin
 Serum ferritin正常-> 高機率是Thalassemia",實驗室檢查要點：貧血疾病/凝血疾病/白血病,黃莉文,
-58,What is the detection sensitivity for the APTT test？,less than 10%,30%,50%,80%,B,,實驗室檢查要點：貧血疾病/凝血疾病/白血病,黃莉文,
-59,The intravascular half-life of clotting factor VII is about 5 hours. Which test is directly correlated with this fact?,Bleeding time ( BT),Prothrombin time (PT),Thrombin time (TT),Activated partial thromboplastin time (APTT),B,,實驗室檢查要點：貧血疾病/凝血疾病/白血病,黃莉文,
+58,What is the detection sensitivity for the APTT test？,less than 10%,30%,50%,80%,B,,實驗室檢查要點：貧血疾病/凝血疾病/白血病,黃莉文,"【核心考點】活化部分凝血活酶時間（aPTT）試劑對凝血因子缺乏的偵測敏感度。
+【逐項解析】
+(A) 錯誤。低於 10% 屬於極重度缺乏，實際上不須低至 10% 就會造成 aPTT 延長。
+(B) 正確。aPTT 檢查的偵測敏感度約為 30%，意即當內在路徑（XII、XI、IX、VIII）或共同路徑（X、V、II、I）任一凝血因子活性降至約 30% 以下時，aPTT 才會出現延長；輕度缺乏（如活性 40% 至 50%）時 aPTT 可能仍維持正常。
+(C) 錯誤。50% 以上的凝血因子活性通常足以維持正常凝血時間。
+(D) 錯誤。80% 屬於正常凝血因子活性範圍，不會引起 aPTT 延長。"
+59,The intravascular half-life of clotting factor VII is about 5 hours. Which test is directly correlated with this fact?,Bleeding time ( BT),Prothrombin time (PT),Thrombin time (TT),Activated partial thromboplastin time (APTT),B,,實驗室檢查要點：貧血疾病/凝血疾病/白血病,黃莉文,"【核心考點】凝血因子 VII 極短的血管內半衰期（約 5 小時）與對應的凝血篩檢指標。
+【逐項解析】
+(A) Bleeding time (BT) 評估血管壁與血小板的初級止血功能，與 Factor VII 無關。
+(B) 正確。Factor VII 屬於外在路徑凝血因子，其半衰期在所有凝血因子中最短（僅約 5 小時）。由於 Prothrombin time (PT) 專門評估外在路徑（Factor VII）與共同路徑，因此肝臟合成功能受損早期或使用 Warfarin 抑制維生素 K 時，Factor VII 最快消耗下降，PT 會最先出現延長並直接反映此特性。
+(C) Thrombin time (TT) 僅測試最後一步 Fibrinogen 轉變為 Fibrin 的過程，與 Factor VII 無關。
+(D) Activated partial thromboplastin time (APTT) 評估內在路徑與共同路徑，不包含外在路徑的 Factor VII。"
 60,"The APTT mixing (correction) test helps differentiate between hemophilia A and Christmas disease.According to the fact, which plasma added to this test in patients with hemophilia A will show normal results？",fresh normal plasma,aged plasma,absorbed plasma,fresh normal serum,C,"- Hemophilia A：缺少factor 8
 - Hemophilia B (Christmas disease)：缺少factor 9
 - Absorbed plasma吸收血漿：缺乏factor 2, 7, 9, 10
@@ -181,14 +281,49 @@ Serum ferritin正常-> 高機率是Thalassemia",實驗室檢查要點：貧血�
 63,Which of the following tests show an unfavorable prognosis for patients with leukemia?,t(12;21),t(15;17),t(8;21),t(6;9),D,"(A)在ALL是favorable
 (B)在AML是最favorable的APL
 (C)在AML也是相對favorable的",實驗室檢查要點：貧血疾病/凝血疾病/白血病,黃莉文,
-64,Which of the following can inhibit hepcidin and enhance iron absorption via ferroportin？,Erythroferrone,Deferoxamine,Deferasirox,Heparin,A,,貧血藥物,葉竹來,
-65,"Lenograstim, used in Europe, is a glycosylated product of which of the following?",Sargramostim,Fostamatinib,Filgrastim,Pegfilgrastim,C,,貧血藥物,葉竹來,
-66,Which of the following can inhibit the polymerization of hemoglobin S(HbS)?,Dabigatran,Eltrombopag,Hydroxyurea,Plerixafor,C,,貧血藥物,葉竹來,
-67,Which drug's mechanism of action is independent of the endogenous anticoagulant antithrombin?,Apixaban,Dalteparin,Fondaparinux,Heparin,A,,凝血疾病治療藥物,葉竹來,
-68,Which of the following is used to competitively inhibit plasminogen activation？,Abciximab,Aminocaproic acid,Emicizumab,Tirofiban,B,,凝血疾病治療藥物,葉竹來,
+64,Which of the following can inhibit hepcidin and enhance iron absorption via ferroportin？,Erythroferrone,Deferoxamine,Deferasirox,Heparin,A,,貧血藥物,葉竹來,"【核心考點】鐵代謝調控軸（Erythroferrone - Hepcidin - Ferroportin）的生理機轉。
+【逐項解析】
+(A) 正確。Erythroferrone 由骨髓紅血球前驅細胞（特別是在促紅血球生成增加或重型海洋性貧血無效造血時）分泌，能抑制肝臟分泌 Hepcidin，進而解除 Hepcidin 對腸道上皮細胞與巨噬細胞膜上 Ferroportin 的抑制，使腸道鐵質吸收與循環釋鐵大幅增加。
+(B) Deferoxamine 為注射型鐵螯合劑（排鐵劑），用於結合過多鐵離子排出體外，不會抑制 Hepcidin。
+(C) Deferasirox 為口服鐵螯合劑（排鐵劑），機轉同上。
+(D) Heparin 為抗凝血劑（活化 Antithrombin III），並非透過抑制 Hepcidin 來促進鐵吸收的主要生理調控因子。"
+65,"Lenograstim, used in Europe, is a glycosylated product of which of the following?",Sargramostim,Fostamatinib,Filgrastim,Pegfilgrastim,C,,貧血藥物,葉竹來,"【核心考點】顆粒球群落刺激因子（G-CSF）不同基因重組製劑的結構與分類。
+【逐項解析】
+(A) Sargramostim 為重組人類 GM-CSF（顆粒球巨噬細胞群落刺激因子），由酵母菌表現且具醣基化，與 Lenograstim 不同。
+(B) Fostamatinib 為口服脾酪胺酸激酶（Syk）抑制劑，用於治療慢性免疫性血小板低下紫斑症（ITP）。
+(C) 正確。Filgrastim 為大腸桿菌表現的「非醣基化」重組人類 G-CSF；而歐洲使用的 Lenograstim 則是由哺乳動物細胞（CHO 細胞）表現的「醣基化」重組人類 G-CSF 製劑。
+(D) Pegfilgrastim 為 Filgrastim 接上聚乙二醇（PEG）的長效型製劑，以延長半衰期。"
+66,Which of the following can inhibit the polymerization of hemoglobin S(HbS)?,Dabigatran,Eltrombopag,Hydroxyurea,Plerixafor,C,,貧血藥物,葉竹來,"【核心考點】鐮刀型血球貧血（SCD）治療藥物的作用機轉。
+【逐項解析】
+(A) Dabigatran 為口服直接凝血酶（Factor IIa）抑制劑，用於抗凝血預防血栓。
+(B) Eltrombopag 為口服血小板生成素受體（TPO-R）致效劑，用於治療慢性 ITP 與再生不良性貧血。
+(C) 正確。Hydroxyurea 可促進胎兒血紅素（HbF，α2γ2）生成，藉此降低紅血球內異常 HbS 的相對濃度並抑制缺氧環境下 HbS 的聚合（polymerization），減少紅血球鐮刀化與血管阻塞危象。
+(D) Plerixafor 為 CXCR4 趨化因子受體拮抗劑，用於促進骨髓造血幹細胞動員至周邊血液以利收集移植。"
+67,Which drug's mechanism of action is independent of the endogenous anticoagulant antithrombin?,Apixaban,Dalteparin,Fondaparinux,Heparin,A,,凝血疾病治療藥物,葉竹來,"【核心考點】直接作用型口服抗凝血劑（DOACs）與肝素類藥物是否依賴 Antithrombin 的機轉區分。
+【逐項解析】
+(A) 正確。Apixaban 為口服直接 Factor Xa 抑制劑，可直接結合並抑制游離及與血栓結合的 Factor Xa 活性位點，其作用機轉完全不依賴內源性抗凝血蛋白 Antithrombin。
+(B) Dalteparin 為低分子量肝素（LMWH），必須與 Antithrombin 結合以增強對 Factor Xa 的間接抑制作用。
+(C) Fondaparinux 為合成的五醣體，須透過結合並活化 Antithrombin 來專一性間接抑制 Factor Xa。
+(D) Heparin（UFH）須與 Antithrombin III 結合，大幅加速其對 Thrombin（IIa）及 Factor Xa 等凝血因子的抑制。"
+68,Which of the following is used to competitively inhibit plasminogen activation？,Abciximab,Aminocaproic acid,Emicizumab,Tirofiban,B,,凝血疾病治療藥物,葉竹來,"【核心考點】抗纖維蛋白溶解藥物（antifibrinolytics）的作用機轉。
+【逐項解析】
+(A) Abciximab 為單株抗體類血小板 GPIIb/IIIa 受體抑制劑，用於抑制血小板凝集。
+(B) 正確。Aminocaproic acid（離胺酸類似物）為抗纖溶藥物，可競爭性結合於胞漿素原（Plasminogen）的離胺酸結合位，抑制 Plasminogen 活化為 Plasmin，進而阻止纖維蛋白分解以達到止血效果。
+(C) Emicizumab 為雙特異性單株抗體，可同時橋接 Factor IXa 與 Factor X，模擬 Factor VIII 的輔因子功能以治療 A 型血友病。
+(D) Tirofiban 為非胜肽類血小板 GPIIb/IIIa 受體抑制劑，用於抗血小板聚集。"
 69,Which of the following ADP receptor inhibitors will cause the side effects of leukopenia？,Clopidogrel,Cangrelor,Prasugrel,Ticlopidine,D,ticlopidine有白血球低下的副作用,凝血疾病治療藥物,葉竹來,
-70,Using Desmopressin acetate can increase the activity of which coagulation factor in the blood of mild hemophilia A？,Factor II,Factor VII,Factor VIII,Factor X,C,,凝血疾病治療藥物,葉竹來,
-71,Which of the following drugs requires monitoring of the international normalized ratio (INR)？,Abciximab,Argatroban,Heparin,Warfarin,D,,凝血疾病治療藥物,葉竹來,
+70,Using Desmopressin acetate can increase the activity of which coagulation factor in the blood of mild hemophilia A？,Factor II,Factor VII,Factor VIII,Factor X,C,,凝血疾病治療藥物,葉竹來,"【核心考點】Desmopressin acetate（DDAVP）治療輕度 A 型血友病的藥理機轉。
+【逐項解析】
+(A) Factor II（Prothrombin）由肝臟製造且為維生素 K 依賴性因子，不受 DDAVP 刺激釋放。
+(B) Factor VII 由肝臟製造且為維生素 K 依賴性因子，不受 DDAVP 調控。
+(C) 正確。Desmopressin acetate（DDAVP，合成抗利尿激素類似物）可作用於血管內皮細胞 V2 受體，促進內皮細胞儲存的 von Willebrand factor（vWF）與 Factor VIII 釋放入血，使輕度 A 型血友病（Mild hemophilia A）患者血中 Factor VIII 活性短暫提升至 2 至 5 倍（注意：對缺乏 Factor IX 的 B 型血友病無效）。
+(D) Factor X 亦為肝臟製造的維生素 K 依賴性因子，不受 DDAVP 影響。"
+71,Which of the following drugs requires monitoring of the international normalized ratio (INR)？,Abciximab,Argatroban,Heparin,Warfarin,D,,凝血疾病治療藥物,葉竹來,"【核心考點】不同抗凝血劑與抗血小板藥物在臨床上所需的實驗室監測指標（INR vs aPTT）。
+【逐項解析】
+(A) Abciximab 為靜脈注射血小板 GPIIb/IIIa 抑制劑，不需監測 INR。
+(B) Argatroban 為靜脈注射直接凝血酶抑制劑（經肝臟代謝，適用於腎衰竭病人），臨床主要監測 aPTT。
+(C) Heparin（UFH）主要影響內在與共同路徑，臨床主要監測 aPTT。
+(D) 正確。Warfarin 為口服維生素 K 拮抗劑，抑制 Factor II、VII、IX、X 合成，因 Factor VII 半衰期最短而使外在路徑指標 PT 最先延長，臨床必須定期監測國際標準化比值（INR）以調整安全治療劑量。"
 72,Which of the following is used to improve bleeding in patients taking apixaban or rivaroxaban?,Andexanet alfa,Darbepoetin alfa,Glycolepoetin beta,Drotrecogin alfa,A,"老師上課有特別強調這個解毒劑，講義上的敘述直接複製貼上: FDA
 approved [andexanet alfa] in 2018 for reversal of life-threatening
 bleeding in patients treated with apixaban or rivaroxaban",凝血疾病治療藥物,葉竹來,
@@ -210,7 +345,12 @@ T-cells, not B-cells.
 75,Which of the following statements about chronic myelogenous leukemia is most correct?,Chronic myelogenous leukemia mainly occurs in children and adolescents.,The bone marrow has significantly fewer cells than normal.,More than 20% of the white blood cells are myeloblasts.,"Chronic myelogenous leukemia tumor cells have a t(9;22)translocation, resulting in a BCR-ABL fusion gene.",D,"(A)主要在成年人
 (B)增生
 (C)AML的特徵",血液病理學(II) (白血球及淋巴結疾病),吳俊杰,
-76,What is the most correct characteristic feature of Hodgkin lymphoma?,The tumor mainly consists of a small number of malignant Reed-Sternberg cells mixed with many other inflammatory cells.,The tumor often presents as systemic multiple lymph node enlargement.,"It has poor response to radiation and chemotherapy, indicating high-grade malignancy.",Nodular lymphocyte-predominant type is closely related to Epstein-Barr virus.,A,,血液病理學(II) (白血球及淋巴結疾病),吳俊杰,
+76,What is the most correct characteristic feature of Hodgkin lymphoma?,The tumor mainly consists of a small number of malignant Reed-Sternberg cells mixed with many other inflammatory cells.,The tumor often presents as systemic multiple lymph node enlargement.,"It has poor response to radiation and chemotherapy, indicating high-grade malignancy.",Nodular lymphocyte-predominant type is closely related to Epstein-Barr virus.,A,,血液病理學(II) (白血球及淋巴結疾病),吳俊杰,"【核心考點】何杰金氏淋巴瘤（Hodgkin lymphoma）的病理細胞組成、臨床擴散方式與 EBV 關聯性。
+【逐項解析】
+(A) 正確。Hodgkin lymphoma 的腫瘤組織中，真正的惡性腫瘤細胞（Reed-Sternberg cells 及其變異型）僅佔極少數（約 1% 至 5%），其餘絕大多數為腫瘤細胞分泌細胞激素所吸引而來的反應性發炎細胞（如淋巴球、嗜酸性球、漿細胞與組織球）。
+(B) 錯誤。HL 通常從單一或局部淋巴結（如頸部、鎖骨上或縱膈腔）開始，沿相鄰淋巴結群連續性（contiguous）擴散，較少一開始就表現為全身多處淋巴結腫大（此為 NHL 較常見特徵）。
+(C) 錯誤。HL 對放射線治療與化學治療反應極佳，為治癒率最高的惡性淋巴瘤之一。
+(D) 錯誤。結節性淋巴球為主型（Nodular lymphocyte-predominant HL, NLPHL）表現為 CD20(+) 且與 EBV 無關；與 EBV 最密切相關的是經典型 HL 中的淋巴球缺乏型（Lymphocyte depletion）與混合細胞型（Mixed cellularity）。"
 77,"A 10-year-old boy has an abdominal mass, and the biopsy shows diffuse infiltration of medium-sized lymphoma cells with round nuclei and abundant cytoplasm containing vacuoles or oil droplets, and many mitotic figures and apoptotic bodies. The tumor cells have a t(2;8)translocation involving MYC-IGK fusion.Which of the following statements is most likely to be true?",The tumor cells express CD30.,TdT (terminal deoxynucleotidyl transferase) is positive for tumor cells.,This tumor is a type of T-cell lymphoma.,"The tumor microscopically presents a ""starry sky"" pattern in morphology.",D,"根據題幹中提到10-yo, abdominal mass, medium-sized lymphoma cells
 infiltration, many mitotic figures & apoptotic bodies, translocation, MYC 等
 資訊，可以判斷是 Burkitt lymphoma，而此淋巴瘤的特徵就是 starry sky。",血液病理學(II) (白血球及淋巴結疾病),吳俊杰,
@@ -316,7 +456,12 @@ anti-VEGF的藥物有: Bevacizumab, Ramucirumab (老師有特別介紹的兩
 (B) Drug 1: ipilimumab (CTLA-4 inhibitor) ; Drug 2: sunitinib (anti-VEGF)
 (C) Drug 1: ipilimumab (CTLA-4 inhibitor) ; Drug 2: cetuximab (EGFR
 inhibitor)",癌症標靶及免疫和細胞療法用藥,卓士峯,
-90,"(Following the previous question) What is the relatively common side effect to be aware of during the treatment, except?",Persistent hypertension despite antihypertensive therapy.,Worsening diarrhea and abdominal pain,Episodes of hypoglycemia with no clear explanation.,New-onset diffuse skin rash.,C,,癌症標靶及免疫和細胞療法用藥,卓士峯,
+90,"(Following the previous question) What is the relatively common side effect to be aware of during the treatment, except?",Persistent hypertension despite antihypertensive therapy.,Worsening diarrhea and abdominal pain,Episodes of hypoglycemia with no clear explanation.,New-onset diffuse skin rash.,C,,癌症標靶及免疫和細胞療法用藥,卓士峯,"【核心考點】癌症標靶藥物（如抗血管新生藥物或多重激酶抑制劑）及免疫檢查點抑制劑治療期間常見不良反應的鑑別。
+【逐項解析】
+(A) 正確（屬於常見副作用）。使用抗血管新生標靶藥物（如 VEGF/VEGFR 抑制劑或多重激酶抑制劑）時，因一氧化氮生成減少與微血管密度改變，常引發難治性或持續性高血壓。
+(B) 正確（屬於常見副作用）。無論是多重激酶標靶藥物（TKI）或免疫檢查點抑制劑（引發免疫性腸炎），皆常導致腹瀉與腹痛加劇。
+(C) 錯誤（本題所選除外項）。不明原因的反覆低血糖（hypoglycemia）並非此類癌症標靶或免疫療法的典型常見副作用（例如免疫療法偶見的內分泌毒性如自體免疫性第一型糖尿病反而多以高血糖或酮酸中毒表現）。
+(D) 正確（屬於常見副作用）。新發的廣泛性皮膚紅疹（skin rash）在標靶藥物（如 EGFR 抑制劑、TKI）與免疫檢查點抑制劑治療中皆非常常見。"
 91,"Regarding cancer cell therapy, which of the following is correct?
 (a) CIK (cytokine-induced killer) cells are enhanced autologous immune cells with high response rates in solid tumors.
 (b) Blinatumomab is a CD19/CD3 BiTE for chronic lymphoblastic leukemia.
