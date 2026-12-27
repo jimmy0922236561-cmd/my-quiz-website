@@ -4,6 +4,17 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>醫學系 Block / 國考 分類題庫系統</title>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-J2YDMV0XGV"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        const isLocalPreview = ["localhost", "127.0.0.1", ""].includes(location.hostname);
+        gtag("js", new Date());
+        if (!isLocalPreview) {
+            gtag("config", "G-J2YDMV0XGV");
+        }
+    </script>
     <style>
         @import url("https://cdn.jsdelivr.net/npm/@fontsource/iansui/index.css");
 
@@ -1025,6 +1036,11 @@
 const API_BASE_URL = (location.hostname === "localhost" || location.hostname === "127.0.0.1")
     ? "http://127.0.0.1:8000"
     : "https://jimmyishandsomeboy.onrender.com";
+
+function trackQuizEvent(eventName, params = {}) {
+    if (typeof gtag !== "function" || ["localhost", "127.0.0.1", ""].includes(location.hostname)) return;
+    gtag("event", eventName, params);
+}
 const GAS_EXPLANATION_API = "https://script.google.com/macros/s/AKfycbzzrNQZVsa9x5Lz5vOhS8pv60MkQZQafdy-Lzj1IIG_Ms7GJTW0bTUIe7kcHz28_qZE/exec";
 
 const BLOCK_META = {
@@ -1407,6 +1423,7 @@ function selectBlock(blockName, displayLabel) {
     selectedBlockHint.innerText = `已選擇：${displayLabel}`;
     modeSelectionZone.classList.remove("hidden");
     yearSelectionZone.classList.add("hidden");
+    trackQuizEvent("select_block", { block_name: blockName });
 }
 
 function formatYearLabelFallback(yearCode) {
@@ -1599,6 +1616,12 @@ function startLocalQuizSession(items, title, sessionKey) {
     setupFilterOptions();
     filterSelectionPanel.classList.remove("hidden");
     syncExplanationsFromSheet();
+    trackQuizEvent("start_quiz", {
+        block_name: sessionKey,
+        quiz_name: sessionKey,
+        practice_mode: practiceMode,
+        question_count: items.length
+    });
 }
 
 async function startQuizSession(fetchUrl, title, enableFilters, sessionKey, options = {}) {
@@ -1618,6 +1641,14 @@ async function startQuizSession(fetchUrl, title, enableFilters, sessionKey, opti
         if (options.autoSample && rawLoadedQuestions.length > options.autoSample) {
             rawLoadedQuestions = shuffleArray([...rawLoadedQuestions]).slice(0, options.autoSample);
         }
+
+        const resolvedBlock = currentBlockName || (currentQuizName ? currentQuizName.split("_")[0] : "all");
+        trackQuizEvent("start_quiz", {
+            block_name: resolvedBlock,
+            quiz_name: currentQuizName || currentSessionKey,
+            practice_mode: practiceMode,
+            question_count: rawLoadedQuestions.length
+        });
 
         if (enableFilters) {
             setupFilterOptions();
@@ -2196,6 +2227,19 @@ btnSubmitAll.addEventListener("click", () => {
     submitBar.classList.add("hidden");
     renderNavigatorDots();
     window.scrollTo({ top: 0, behavior: "smooth" });
+
+    const resolvedBlock = (currentSessionKey === "wrong_bank" || currentSessionKey === "bookmarks")
+        ? currentSessionKey
+        : (currentBlockName || (currentQuizName ? currentQuizName.split("_")[0] : "all"));
+    trackQuizEvent("submit_quiz", {
+        block_name: resolvedBlock,
+        quiz_name: currentQuizName || currentSessionKey || "unknown",
+        practice_mode: practiceMode,
+        total_count: totalCount,
+        answered_count: answeredCount,
+        correct_count: correctCount,
+        accuracy_pct: rate
+    });
 });
 
 document.getElementById("btn-show-wrong-only").addEventListener("click", () => {
