@@ -291,3 +291,32 @@ observed in solid tumors.
 84,Which of the following drug–target pairings is correct?,Lapatinib / HER-2 and EGFR,Elotuzumab / BCL-2,Daratumumab / CD19,Durvalumab / PD-1,A,"(B) Elotuzumab 的 target 為 CS1
 (C) Daratumumab 的 target 為 CD38
 (D) Durvalumab 的 target 為 PD-L1",癌症標靶及免疫和細胞療法用藥,卓士峯,選項A正確，Lapatinib 為同時抑制 HER-2 與 EGFR 的雙重酪胺酸激酶抑制劑；Elotuzumab 標靶 CS1 (SLAMF7)，Daratumumab 標靶 CD38，Durvalumab 標靶 PD-L1。
+85,有關desmopressin促進凝血作用的機轉，下列何者正確？,促進plasminogen活化,調節凝血因子factor VIII的釋放,增加cyclic AMP 的分解,活化ADP receptor,B,"來源：110-1 醫學國考 Q59（陳柏任老師講義 P.63）
+Desmopressin (DDAVP) 為血管加壓素（V2 受體）類似物，可刺激血管內皮細胞釋放儲存的 von Willebrand factor（vWF），進而增加血液中第八凝血因子（Factor VIII）濃度與活性，用於治療輕度 A 型血友病及 Type 1 vWD。",凝血疾病治療藥物,陳柏任,選項B正確，Desmopressin（DDAVP）藉由活化 V2 受體促使內皮細胞釋放 vWF 與 Factor VIII，常用於輕度 A 型血友病及第一型類血友病（vWD）之止血。
+86,有關血栓溶解藥物之敘述，下列何者錯誤？,streptokinase比tissue plasminogen activator（t-PA）易產生過敏反應,streptokinase與plasminogen形成複合物才將plasminogen轉換成plasmin,plasmin可經由全身性靜脈注射有效應用於血栓溶解,t-PA對結合fibrin的plasminogen有較高親和力,C,"來源：111-1 醫學國考 Q58（陳柏任老師講義 P.63）
+Plasmin 無法直接經由全身性靜脈注射用於臨床血栓溶解，因其在血液中會迅速被 α2-antiplasmin 中和抑制，且游離 plasmin 會無差別分解血漿纖維蛋白原造成嚴重全身性出血；臨床須使用 plasminogen 活化劑（如 t-PA、streptokinase）。",凝血疾病治療藥物,陳柏任,選項C錯誤，Plasmin 若直接靜脈輸注會迅速遭血漿中 α2-antiplasmin 抑制且引起全身性纖溶出血，無法作為血栓溶解劑；Streptokinase 抗原性高易致過敏且須先與 plasminogen 形成 1:1 複合物，t-PA 則對結合在 fibrin 上的 plasminogen 具較高專一性。
+87,Warfarin在人體內的代謝主要受到下列那兩種基因的多型性變異（polymorphism）影響？,CYP2C19 和 VKORC1,CYP2C9 和 VKORC1,CYP2D6 和 VKORC1,CYP2B6 和 CYP2C19,B,"來源：111-2 醫學國考 Q51（陳柏任老師講義 P.36、P.63）
+活性較強的 S-warfarin 主要由肝臟 CYP2C9 代謝，而 Warfarin 的藥效作用靶點為維生素 K 環氧化物還原酶複合物次單元 1（VKORC1），故此兩基因多型性最能決定個體對 Warfarin 的劑量需求與出血風險。",凝血疾病治療藥物,陳柏任,選項B正確，Warfarin 臨床反應與劑量差異主要受代謝酵素基因 CYP2C9 與作用靶點基因 VKORC1 的基因多型性影響。
+88,抗血小板凝集的藥物中，下列何者可阻斷血小板上的ADP受體？,Aspirin,ticlopidine,tirofiban,dipyridamole,B,"來源：111-2 醫學國考 Q56（陳柏任老師講義 P.50、P.63）
+Ticlopidine 屬於 Thienopyridine 類 P2Y12（ADP 受體）不可逆抑制劑。
+(A) Aspirin 不可逆抑制 COX-1。
+(C) Tirofiban 為 GP IIb/IIIa 受體拮抗劑。
+(D) Dipyridamole 抑制 PDE3/PDE5 與 adenosine 再攝取。",凝血疾病治療藥物,陳柏任,選項B正確，Ticlopidine 抑制血小板 ADP P2Y12 受體（需注意白血球缺乏與 TTP 副作用）；Aspirin 抑制 COX-1，Tirofiban 阻斷 GP IIb/IIIa，Dipyridamole 抑制 PDE。
+89,有關預防性抗血栓藥物（antithrombotic drug）rivaroxaban之相關敘述，下列何者錯誤？,主要機制為抑制凝血因子Xa作用,可用於治療靜脈血栓症,年長者使用時，應注意此藥物之半衰期會縮短,目前andexanet alfa為直接性解毒劑,C,"來源：112-1 醫學國考 Q56（陳柏任老師講義 P.64）
+Rivaroxaban 屬口服直接 Factor Xa 抑制劑（DOAC），因年長者腎臟清除率通常下降，藥物排除變慢，其半衰期會「延長」而非縮短。",凝血疾病治療藥物,陳柏任,選項C錯誤，Rivaroxaban 在年長者體內因腎功能隨年齡下降，半衰期會延長（約由 5–9 小時增至 11–13 小時），並非縮短；其主要直接抑制 Factor Xa，可用於 VTE 治療，專一反轉劑為 Andexanet alfa。
+90,抗血小板藥物abciximab的相關敘述，下列何者錯誤？,屬於單株抗體藥物,作用點在於抗glycoprotein IIIb/IIa,抑制fibrinogen相關血小板凝集反應,與tirofiban作用機制類似,B,"來源：112-2 醫學國考 Q57（陳柏任老師講義 P.50、P.64）
+Abciximab 為嵌合單株抗體 Fab 片段，作用靶點是血小板表面的「glycoprotein IIb/IIIa」（αIIbβ3 整合素），而非 IIIb/IIa；藉此阻斷 fibrinogen 橋接血小板聚集，作用機制與 eptifibatide、tirofiban 類似。",凝血疾病治療藥物,陳柏任,選項B錯誤，Abciximab 標靶的整合素為 glycoprotein IIb/IIIa（不是 IIIb/IIa），屬於抗 GP IIb/IIIa 單株抗體，可阻斷 fibrinogen 媒介之血小板聚集，機制與小分子拮抗劑 Tirofiban 類似。
+91,下列直接性凝血酶抑制劑（direct thrombin inhibitors）中，何者可口服方式給藥，以降低非瓣膜性心房顫動併發腦中風及系統性栓塞之風險？,lepirudin,bivalirudin,dabigatran,argatroban,C,"來源：113-1 醫學國考 Q58（陳柏任老師講義 P.64）
+Dabigatran（dabigatran etexilate 之前驅藥）為臨床上唯一可口服的直接凝血酶（Factor IIa）抑制劑，適用於非瓣膜性心房顫動預防中風與全身性栓塞；lepirudin、bivalirudin 與 argatroban 皆為靜脈注射（IV）製劑。",凝血疾病治療藥物,陳柏任,選項C正確，四者皆為直接凝血酶抑制劑（DTI），僅 Dabigatran 為口服製劑（且具專一性解毒劑 Idarucizumab），Lepirudin、Bivalirudin 與 Argatroban 均須經靜脈注射給藥。
+92,下列藥物中，何者為長效型凝血因子IX的製劑，用以預防或治療B型血友病（hemophilia B）病人出血的問題？,eloctate,idelvion,humate-P,vonicog alfa,B,"來源：114-1 醫學國考 Q56（陳柏任老師講義 P.58、P.65）
+(B) Idelvion（albutrepenonacog alfa）為重組第九凝血因子（Factor IX）與白蛋白（albumin）融合之長效製劑，用於 B 型血友病。
+(A) Eloctate 為長效 Factor VIII-Fc（A 型血友病）。
+(C) Humate-P 為 vWF + Factor VIII（A 型血友病 / vWD）。
+(D) Vonicog alfa 為重組 vWF 製劑（vWD）。",凝血疾病治療藥物,陳柏任,選項B正確，Idelvion 是 Factor IX 與白蛋白結合的長效製劑，用於 B 型血友病；Eloctate 與 Humate-P 補充 Factor VIII（用於 A 型血友病），Vonicog alfa 則為重組 vWF 製劑。
+93,下列藥物中，何者與warfarin合併使用時，最可能產生出血的風險？,cholestyramine,chlorthalidone,benzodiazepines,amiodarone,D,"來源：115-1 醫學國考 Q56（陳柏任老師講義 P.36、P.65）
+(D) Amiodarone 強力抑制 CYP2C9（且半衰期極長，停藥後影響可持續數週），會大幅減少 Warfarin 代謝而拉高 PT/INR 與出血風險。
+(A) Cholestyramine 會在腸道吸附 Warfarin 減少吸收，降低抗凝效果。
+(B) Chlorthalidone（利尿劑）會因血液濃縮而使 Warfarin 藥效相對減弱。",凝血疾病治療藥物,陳柏任,選項D正確，Amiodarone 抑制肝臟 CYP2C9 減緩 Warfarin 代謝，併服會顯著升高 INR 與嚴重出血風險；Cholestyramine 與利尿劑（Chlorthalidone）則會減弱 Warfarin 效果。
+94,下列藥物中，何者最適合用於治療第八凝血因子缺乏之血友病（hemophilia A）？,deferoxamine,desmopressin,oprelvekin,ferumoxytol,B,"來源：115-1 醫學國考 Q57（陳柏任老師講義 P.58、P.65）
+(B) Desmopressin (DDAVP) 可促使血管內皮釋放 vWF 與 Factor VIII，用於輕度 A 型血友病及 Type 1 vWD。
+(A) Deferoxamine 為鐵螯合劑；(C) Oprelvekin 為重組 IL-11（促血小板生成）；(D) Ferumoxytol 為注射型氧化鐵奈米顆粒鐵劑。",凝血疾病治療藥物,陳柏任,選項B正確，Desmopressin（DDAVP）可促進內皮釋放 vWF 並提升血中第八凝血因子（Factor VIII）濃度，適用於輕度 A 型血友病；Deferoxamine 為鐵螯合劑，Oprelvekin 為 IL-11 血小板生長因子，Ferumoxytol 為注射型鐵劑。
